@@ -1,0 +1,128 @@
+{
+  "line_id": "08af7e229a3b",
+  "num_linha": "VP11",
+  "headsign": "TERMINAL / HORTENCIAS",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "10b5ce01-4593-422c-b6be-e155a1bd7cea",
+      "stop_name": "Avenida Pedro Grecco Araraquara - São Paulo, 14808, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "cd280e72-e836-422f-a038-eb4ca8459359",
+      "stop_name": "Avenida Antônio Ferreira Luiz Filho Araraquara - São Paulo, 14808, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4b6bac43-09b3-4c61-9d0b-c05aff965188",
+      "stop_name": "Avenida Antônio Ferreira Luiz Filho Araraquara - São Paulo, 14808, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "2a95b05e-a205-4160-9722-df3fe1188746",
+      "stop_name": "Rua Synésio Wyss R. Barreto 502, Araraquara - São Paulo, 14808-500, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4721d19c-6f70-4d9e-a7c6-8272e687a198",
+      "stop_name": "Rua Synésio Wyss R. Barreto 244, Araraquara - São Paulo, 14800-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "5cc3e96f-48dd-4b2b-bc58-bb6dd5540679",
+      "stop_name": "Rua Ruben Botelho Araraquara - São Paulo, 14807, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d4e9058d-95a4-4b8c-a309-455452cfa5dc",
+      "stop_name": "Rua Ruben Botelho Araraquara - São Paulo, 14807, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "06129a09-2813-416d-b962-0cb0e1ccfd54",
+      "stop_name": "Rua Ruben Botelho Araraquara - São Paulo, 14807, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "1e184a31-cb69-489a-9aee-961a2b1db1db",
+      "stop_name": "Rua Major Antonio Mariano Borba 456, Araraquara - São Paulo, 14807-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "6fd22541-a704-4849-8cbb-2d73de8ea07d",
+      "stop_name": "Rua Major Antonio Mariano Borba 456, Araraquara - São Paulo, 14807-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "1561de3a-146f-4eb1-8182-ded8b04080fd",
+      "stop_name": "Rua Major Antonio Mariano Borba 120, Araraquara - São Paulo, 14807-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b0b22d60-2a1a-42d9-bc77-c936814594c4",
+      "stop_name": "Avenida José Fernandes Monteiro Filho 189, Araraquara - São Paulo, 14807-290, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "7f3f3620-2405-4d3e-95d8-01d7df2dc9ff",
+      "stop_name": "Avenida José Fernandes Monteiro Filho 88, Araraquara - São Paulo, 14807-290, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "60088a77-0001-4490-9d8d-a2141e4d71a5",
+      "stop_name": "Avenida Alberto Santos Dumont 53, Araraquara - São Paulo, 14807-200, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "dc17dc8f-8876-448f-a4cd-31c5e77fed48",
+      "stop_name": "Avenida Alberto Santos Dumont 1894, Araraquara - São Paulo, 14807-230, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4e091e59-1d05-40ce-addf-7fa26dc14704",
+      "stop_name": "Avenida Alberto Santos Dumont Araraquara - São Paulo, 14807-230, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "fde9b2d6-a807-48a7-ab92-3d33164bd5ec",
+      "stop_name": "Avenida Alberto Santos Dumont 872, Araraquara - São Paulo, 14807-230, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "42eb81b7-d2be-4629-b81b-c228c25433e1",
+      "stop_name": "Avenida Alberto Santos Dumont 686, Araraquara - São Paulo, 14807-230, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "911c697d-d36d-4221-a6ed-ff50389fbd37",
+      "stop_name": "Avenida Alberto Santos Dumont 296, Araraquara - São Paulo, 14807-230, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b726e5ae-9280-49ee-aaa7-54bcf651a7c7",
+      "stop_name": "Avenida Padre José Anchieta 881, Araraquara - São Paulo, 14807-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "2ee4d020-dfbd-4098-84c8-4e2f2d2f7ccf",
+      "stop_name": "Avenida Padre José Anchieta 470, Araraquara - São Paulo, 14807-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "05735a66-54d2-4b74-9158-642d78183561",
+      "stop_name": "Avenida Padre José Anchieta 427, Araraquara - São Paulo, 14807-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e0397d56-d2ca-4987-bf8d-431450b2fc13",
+      "stop_name": "Rua Antônio Prado 144, Araraquara - São Paulo, 14801-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": []
+    }
+  ]
+}

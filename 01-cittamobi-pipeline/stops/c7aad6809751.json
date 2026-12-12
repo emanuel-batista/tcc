@@ -1,0 +1,179 @@
+{
+  "line_id": "c7aad6809751",
+  "num_linha": "VC13",
+  "headsign": "RANDON/TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "e180e82f-fa12-44cc-afc0-51cfcd959ce4",
+      "stop_name": "Avenida Hercílio Randon Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "12:20",
+        "15:50",
+        "17:10"
+      ]
+    },
+    {
+      "stop_id": "7d6cb142-443f-48f3-bf88-f61f575349a7",
+      "stop_name": "Avenida Doutor Seth Hur Cardoso Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "12:20",
+        "15:50",
+        "17:10"
+      ]
+    },
+    {
+      "stop_id": "867fb09c-ff33-4a9b-9805-972eddcf00cd",
+      "stop_name": "Avenida Doutor Seth Hur Cardoso Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "12:21",
+        "15:51",
+        "17:11"
+      ]
+    },
+    {
+      "stop_id": "95bec527-a73d-4891-8e09-63f1404d5f2d",
+      "stop_name": "R. Pedro Sanches Alcaras",
+      "schedule": [
+        "12:21",
+        "15:51",
+        "17:11"
+      ]
+    },
+    {
+      "stop_id": "f7273e5c-7995-4ddf-a5af-f0aade25770b",
+      "stop_name": "Dispositivo Viário Clemente Marcolino Soares Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "12:22",
+        "15:52",
+        "17:12"
+      ]
+    },
+    {
+      "stop_id": "f69387cd-4854-4409-840d-78a6203c5b73",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "12:25",
+        "15:55",
+        "17:15"
+      ]
+    },
+    {
+      "stop_id": "15e57cbe-171d-4dd9-bdfb-265a5215c1a0",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "12:26",
+        "15:56",
+        "17:16"
+      ]
+    },
+    {
+      "stop_id": "13bfb6a5-877f-48f2-8b2d-71acc692947c",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "12:26",
+        "15:56",
+        "17:16"
+      ]
+    },
+    {
+      "stop_id": "b6118c1f-2254-4a87-85c8-60688b6d8c3e",
+      "stop_name": "Avenida João Baptista De Oliveira 889, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "12:27",
+        "15:57",
+        "17:17"
+      ]
+    },
+    {
+      "stop_id": "9ad22ba9-5674-4347-840b-7d2aef589f05",
+      "stop_name": "Avenida João Baptista De Oliveira 750, Araraquara - São Paulo, 14000-000, Brasil",
+      "schedule": [
+        "12:28",
+        "15:58",
+        "17:18"
+      ]
+    },
+    {
+      "stop_id": "3f1a2d66-63c3-487c-81f2-01920c4f74aa",
+      "stop_name": "Avenida Doutor Leite De Morais 1484, Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": [
+        "12:28",
+        "15:58",
+        "17:18"
+      ]
+    },
+    {
+      "stop_id": "91a49583-411b-41bc-b4dc-c533cf0cfb1d",
+      "stop_name": "Avenida Doutor Leite De Morais 1384, Araraquara - São Paulo, 14801-120, Brasil",
+      "schedule": [
+        "12:29",
+        "15:59",
+        "17:19"
+      ]
+    },
+    {
+      "stop_id": "33a60109-a7af-4c93-8b8a-1ac6e6b4b9be",
+      "stop_name": "Avenida Doutor Leite De Morais 1066, Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": [
+        "12:30",
+        "16:00",
+        "17:20"
+      ]
+    },
+    {
+      "stop_id": "bf345367-2e78-4e2a-a6a9-9e50d0d41240",
+      "stop_name": "Avenida Doutor Leite De Morais 892, Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": [
+        "12:30",
+        "16:00",
+        "17:20"
+      ]
+    },
+    {
+      "stop_id": "d4b5fe2b-8489-4310-bbc3-c919210cfef9",
+      "stop_name": "Avenida Doutor Leite De Morais 558, Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": [
+        "12:31",
+        "16:01",
+        "17:21"
+      ]
+    },
+    {
+      "stop_id": "2377d3af-bd34-482a-84b5-4a98959e58af",
+      "stop_name": "Avenida Doutor Leite De Morais 558, Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": [
+        "12:31",
+        "16:01",
+        "17:21"
+      ]
+    },
+    {
+      "stop_id": "a6f59c0b-4d37-4c04-8ad5-f4a4117e405a",
+      "stop_name": "Avenida Doutor Leite De Morais Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": [
+        "12:32",
+        "16:02",
+        "17:22"
+      ]
+    },
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": [
+        "12:33",
+        "16:03",
+        "17:23"
+      ]
+    },
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "12:39",
+        "16:09",
+        "17:29"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+
+<!DOCTYPE html>
+<html lang="en" >
+
+<head>
+    <meta charset="UTF-8">
+    <title>NovoCard</title>
+    <meta name="description" content="NovoCard">
+    <link rel="shortcut icon" href="images/favicon.jpg" /> 
+	<meta name="keywords" content="transporte urbano da cidade de Araraquara">
+    <meta name="viewport" content="width=device-width, initial-scale=1">    
+    <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css'>
+    <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css'> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+    <link rel="stylesheet" href="css/fontawesome/css/all.min.css">
+
+    <link href='https://fonts.googleapis.com/css?family=Source+Sans+Pro:300' rel='stylesheet' type='text/css'>
+	<link href='https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css' rel='stylesheet' type='text/css'>
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+
+<link rel="stylesheet" href="css/style.css">     
+<link rel="stylesheet" href="css/menu.css">   
+<link rel="stylesheet" href="css/mobile.css"> 
+<link rel="stylesheet" href="css/cookie.css">
+<script src='https://code.jquery.com/jquery-2.2.2.min.js'></script>      
+<script src='js/funcao.js'></script>  
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery.maskedinput/1.4.1/jquery.maskedinput.min.js"></script>
+
+
+<!-- Google tag (gtag.js) --> <script async
+src="https://www.googletagmanager.com/gtag/js?id=AW-10951342896"></script>
+<script> window.dataLayer = window.dataLayer || []; function
+gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW10951342896'); </script>
+</head>
+<body style="overflow-x:hidden;y:scroll;">
+<!-- partial:index.partial.html -->
+
+<div class="menu-container">
+        <div class="centro">
+            <div class="menu" >
+                <a href="index.php" class="logo"><img src="images/logo-200.png" alt=""></a>
+                <ul class="clearfix">
+                    <li><a href="#">Quem Somos</a>
+                        <ul>
+                            <li><a href="cat.php">CAT</a> </li>
+                            <li><a href="institucional.php">Institucional</a> </li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Seu NovoCard </a>
+                        <ul>
+                            <li><a href="cartoes-novocard.php">Cartões NovoCard</a> </li>
+                            <li><a href="dicas-de-uso.php">Dicas de Uso</a> </li>
+                            <li><a href="2a-via.php">2ª Via do Cartão</a> </li>
+                            <li><a href="linhas_horarios.php">Linhas e Horários </a></li>    
+                        </ul>
+                    </li>  
+                            
+                    <li><a href="https://atendimento.paratymobilidade.com.br/hc/pt-br/requests/new">Fale Conosco</a></li>            
+                </ul>
+            </div>
+
+            <div class="nacionalidade">
+                <a href="cadastro-estudante.php"><div class="cadastro">Cadastro/Recadastro <br>de Estudante <br><span>(clique aqui)</span></div></a>
+                <a href="compra-vale-transporte.php"><div class="recadastro">Recarga Vale <br>Transporte <br><span>(clique aqui)</span></div></a>
+                <a href="compra-escolar.php"><div class="escolar">Recarga  <br>Escolar <br><span>(clique aqui)</span></div></a>
+                <a href="compra-comum.php"><div class="comum">Recarga  <br>Comum <span><br>(clique aqui)</span></div></a>
+            </div>
+        </div>       
+    </div>
+
+    
+
+
+
+
+
+
+
+<style>
+    #exemplo2 {
+        display: none;
+    }
+
+    @media print {
+        body {
+            font-size: 16px;
+        }
+
+        p,
+        a,
+        span {
+            font-size: 16px;
+        }
+
+        table thead tr th {
+            box-shadow: 0 0 0 1000px red inset;
+            /* cor para impressão */
+        }
+    }
+</style>
+
+
+<div class="meio">
+<div class="linhas">
+        <div class="submenu">
+            <div><i class="fas fa-bus"></i> Linhas e Horários &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="compra-vale-transporte.php"><i class="fas fa-id-card"></i> Vale Transporte</a> </div>
+            <div class="ln"></div>
+        </div>
+
+        <form action="linhas_horarios.php" method="post">
+            <div class="opcao_submenu">
+                <div>
+                    <p>Escolha a linha que deseja consultar </p>
+                    <select name="linha"  class="cidade">
+                        <option value=""> --- </option>
+                                                    <option value="123">ASSENTAMENTO BELA VISTA</option>
+                                                    <option value="124">ATACADÃO</option>
+                                                    <option value="125">BIAGIONI (Via UPA Central)</option>
+                                                    <option value="126">BUENO (Via Chácara Flora)</option>
+                                                    <option value="136">CAMPUS VIA CAMPUS VILLE</option>
+                                                    <option value="130">CORUJÃO LESTE</option>
+                                                    <option value="131">CORUJÃO NORTE</option>
+                                                    <option value="132">CORUJÃO OESTE</option>
+                                                    <option value="133">CORUJÃO SUL</option>
+                                                    <option value="134">DISTRITO INDUSTRIAL III</option>
+                                                    <option value="135">DUMONT </option>
+                                                    <option value="137">FONTE / ALTOS DA VILA XAVIER</option>
+                                                    <option value="138">FONTE / JD DAS ESTAÇÕES (Via SESI)</option>
+                                                    <option value="139">FUNDAÇÃO CASA / CR</option>
+                                                    <option value="171">HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento)</option>
+                                                    <option value="122">IGUATEMI / CECAP</option>
+                                                    <option value="142">IMPERADOR</option>
+                                                    <option value="143">INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA</option>
+                                                    <option value="144">Jardim Indaiá via Serra Azul</option>
+                                                    <option value="147">MARIA LUIZA / VICTORIO DE SANTI</option>
+                                                    <option value="148">MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia)</option>
+                                                    <option value="140">MORUMBI (Via Áster)/ GRAMADO</option>
+                                                    <option value="150">PARQUE SÃO PAULO (Via Jatobás)</option>
+                                                    <option value="165">PINHEIRINHO / SHOPPING</option>
+                                                    <option value="151">RAFAELA (Via Oitis)</option>
+                                                    <option value="152">RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)</option>
+                                                    <option value="154">SACHS/ CERVEJARIA/ATACADÃO</option>
+                                                    <option value="156">SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy)</option>
+                                                    <option value="157">SELMIDEI</option>
+                                                    <option value="159">UNIVERSAL / AMÉRICA</option>
+                                                    <option value="160">VALE DO SOL (Via Damha)</option>
+                                                    <option value="161">VALLE VERDE (Via Roxo)</option>
+                                                    <option value="158">VILA DOS IBIRÁS/ SELMIDEI</option>
+                                                    <option value="166">VILA XAVIER SALTO GRANDE via santana</option>
+                                                    <option value="162">YOLANDA</option>
+                                            </select>
+                    <input type="submit" class="procurar" name="procurar" value="Procurar">
+                </div>
+            </div>
+        </form>
+
+        <form action="integracao.php" method="post">
+             
+            <div class="opcao_submenu">
+                <div>
+                   
+                    <p>Busca das Integrações </p>
+                    <select name="integracao"  class="cidade">
+                        <option value=""> --- </option>
+                                                    <option value="123">ASSENTAMENTO BELA VISTA</option>
+                                                    <option value="124">ATACADÃO</option>
+                                                    <option value="125">BIAGIONI (Via UPA Central)</option>
+                                                    <option value="126">BUENO (Via Chácara Flora)</option>
+                                                    <option value="136">CAMPUS VIA CAMPUS VILLE</option>
+                                                    <option value="130">CORUJÃO LESTE</option>
+                                                    <option value="131">CORUJÃO NORTE</option>
+                                                    <option value="132">CORUJÃO OESTE</option>
+                                                    <option value="133">CORUJÃO SUL</option>
+                                                    <option value="134">DISTRITO INDUSTRIAL III</option>
+                                                    <option value="135">DUMONT </option>
+                                                    <option value="137">FONTE / ALTOS DA VILA XAVIER</option>
+                                                    <option value="138">FONTE / JD DAS ESTAÇÕES (Via SESI)</option>
+                                                    <option value="139">FUNDAÇÃO CASA / CR</option>
+                                                    <option value="171">HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento)</option>
+                                                    <option value="122">IGUATEMI / CECAP</option>
+                                                    <option value="142">IMPERADOR</option>
+                                                    <option value="143">INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA</option>
+                                                    <option value="144">Jardim Indaiá via Serra Azul</option>
+                                                    <option value="147">MARIA LUIZA / VICTORIO DE SANTI</option>
+                                                    <option value="148">MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia)</option>
+                                                    <option value="140">MORUMBI (Via Áster)/ GRAMADO</option>
+                                                    <option value="150">PARQUE SÃO PAULO (Via Jatobás)</option>
+                                                    <option value="165">PINHEIRINHO / SHOPPING</option>
+                                                    <option value="151">RAFAELA (Via Oitis)</option>
+                                                    <option value="152">RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)</option>
+                                                    <option value="154">SACHS/ CERVEJARIA/ATACADÃO</option>
+                                                    <option value="156">SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy)</option>
+                                                    <option value="157">SELMIDEI</option>
+                                                    <option value="159">UNIVERSAL / AMÉRICA</option>
+                                                    <option value="160">VALE DO SOL (Via Damha)</option>
+                                                    <option value="161">VALLE VERDE (Via Roxo)</option>
+                                                    <option value="158">VILA DOS IBIRÁS/ SELMIDEI</option>
+                                                    <option value="166">VILA XAVIER SALTO GRANDE via santana</option>
+                                                    <option value="162">YOLANDA</option>
+                                            </select>
+                    <input type="submit" class="procurar" name="procurar" value="Procurar">
+                       
+                </div>
+            </div>
+             
+        </form>
+    </div>
+
+
+
+
+
+        
+        <h3 data-scrollreveal="enter left after 0.45s over 2s">LINHA: MORUMBI (VIA ÁSTER)/ GRAMADO</h3>
+        <div class="bordaA"></div>
+        <div class="bordaB"></div>
+        <div class="fim_borda"></div>
+
+
+        <button id="horario" class="horario">Horário</button>
+        <button id="itinerario" class="itinerario">Itinerário</button>
+        <a href="impressao.php?linha=140" target="_blank"><div class="impressao">Impressão</div></a>
+        <!--<button id="impressao" class="impressao" onclick="gerarPdf()">Impressão</button>-->
+        <div class="separa"></div>
+
+
+
+        
+        <div id="exemplo1">
+            <div class="linhas_horarios" id="divhorarios">
+            LINHA: MORUMBI (VIA ÁSTER)/ GRAMADO                <p style="text-align:center"><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:14.0pt">GRAMADO / MORUMBI</span></strong></span></span></span></p>
+
+<p style="text-align:right"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:11pt"><a name="_Hlk158901099"><span style="color:#000000"><strong><span style="font-size:10.0pt">LINHA OPERADA PELO CAT</span></strong></span></a></span></span></p>
+
+<p style="text-align:center"><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:10.0pt">DIAS &Uacute;TEIS</span></strong></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-size:13pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:12.0pt"><span style="font-family:&quot;Liberation Sans&quot;,serif">MORUMBI / CENTRO (AV. PORTUGAL)</span></span></strong></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-size:13pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:11.5pt"><span style="font-family:&quot;Liberation Sans&quot;,serif">06:00</span></span><strong><span style="font-size:11.5pt"><span style="font-family:&quot;Arial&quot;,sans-serif">AS</span></span></strong><span style="font-size:11.5pt"><span style="font-family:&quot;Arial&quot;,sans-serif"> / 07:25<strong>AS</strong> / 08:40 / 12:10 / 13:35 / 15:20 / 16:40<strong>AS</strong> / 18:25<strong>AS</strong> / 21:35 / 22:50 / </span></span></span></span></span></p>
+
+<p>&nbsp;</p>
+
+<p><span style="color:#000000"><span style="font-size:13pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:12.0pt"><span style="font-family:&quot;Liberation Sans&quot;,serif">CENTRO (AV. PORTUGAL) / GRAMADO</span></span></strong><strong><span style="font-size:12.0pt"><span style="font-family:&quot;Liberation Sans&quot;,serif">:</span></span></strong></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-size:13pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:11.5pt"><span style="font-family:&quot;Liberation Sans&quot;,serif">06:15 / 07:40 / 08:55 / 12:25 / 13:50 / 15?35 / 16:55 / 18:40 / 20:20 / 21:50 / 23:05</span></span></span></span></span></p>
+
+<p>&nbsp;</p>
+
+<p><span style="color:#000000"><span style="font-size:13pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:12.0pt"><span style="font-family:&quot;Liberation Sans&quot;,serif">GRAMADO</span></span></strong><strong><span style="font-size:12.0pt"><span style="font-family:&quot;Liberation Sans&quot;,serif"> / CENTRO (AV. S&Atilde;O PAULO)</span></span></strong></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-size:13pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:11.5pt"><span style="font-family:&quot;Liberation Sans&quot;,serif">05:00 / 06:35 / 08:00 / 09:15 / 11:15 / 12:45 / 14:10 / 15:55 / 12:45 / 14:10 / 15:55 / 17:15 / 19:00 / 20:40 / 22:10 / 23:25</span></span></span></span></span></p>
+
+<p>&nbsp;</p>
+
+<p><span style="color:#000000"><span style="font-size:13pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><strong><span style="font-size:12.0pt"><span style="font-family:&quot;Liberation Sans&quot;,serif">TERMINAL (AV.S&Atilde;O PAULO) / MORUMBI</span></span></strong></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-size:13pt"><span style="font-family:&quot;Times New Roman&quot;,serif"><span style="font-size:11.5pt"><span style="font-family:&quot;Liberation Sans&quot;,serif">05:40<strong>AS</strong> / 07:05<strong>AS</strong> / 08:20 / 11:35 / 13:10 / 15:00 / 16:20<strong>AS</strong> / 17:40<strong>AS</strong> / 21:00 / 22:30.</span></span></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:11.0pt">AS &ndash; Atendimento ao Condom&iacute;nio &Aacute;ster</span></strong></span></span></span></p>
+
+<p style="text-align:center"><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><u><span style="font-size:10.0pt">HOR&Aacute;RIOS DE ATENDIMENTO DO CORUJ&Atilde;O</span></u></strong></span></span></span><br />
+<span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><u><span style="font-size:10.0pt">REGI&Atilde;O MORUMBI ATENDIDA PELO CORUJ&Atilde;O OESTE, REGI&Atilde;O DO GRAMADO ATENDIDA PELO CORUJ&Atilde;O LESTE</span></u></strong><br />
+<span style="font-size:10.0pt"><strong>00:00H / 01:00H / 03:30H</strong></span></span></span></span></p>
+
+<p style="text-align:center"><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:10.0pt">S&Aacute;BADOS</span></strong></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong>&nbsp;</strong><br />
+<strong><span style="font-size:11.0pt">GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO)&nbsp;</span></strong><br />
+<span style="font-size:10.0pt">05:00 / 06:35 / 08:00 / 09:25 / 16:05 / 17:30 / 18:55</span><br />
+<br />
+<strong><span style="font-size:11.0pt">TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI</span></strong><br />
+<span style="font-size:10.0pt">05:40 / 06:55 / 08:20 / 15:10 / 16:30 / 17:55</span></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:11.0pt">MORUMBI/TERMINAL&nbsp;(AV PORTUGAL)</span></strong><br />
+<span style="font-size:10.0pt">06:00 / 07:25 / 08:50 / 15:30 / 16:55 / 18:20</span></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:11.0pt">TERMINAL (AV PORTUGAL) / GRAMADO</span></strong><br />
+<span style="font-size:10.0pt">06:15 / 07:40 / 09:05 / 15:45 / 17:10 / 18:35</span></span></span></span></p>
+
+<p style="text-align:center"><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><u><span style="font-size:10.0pt">HOR&Aacute;RIOS DE ATENDIMENTO DO CORUJ&Atilde;O</span></u></strong></span></span></span></p>
+
+<p style="text-align:center"><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><u><span style="font-size:10.0pt">REGI&Atilde;O MORUMBI ATENDIDA PELO CORUJ&Atilde;O OESTE, REGI&Atilde;O DO GRAMADO ATENDIDA PELO CORUJ&Atilde;O LESTE</span></u></strong></span></span></span><br />
+<strong>23:00H / 00:00H / 03:30H</strong></p>
+
+<p style="text-align:center"><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:10.0pt">DOMINGO E FERIADO</span></strong></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:11.0pt">GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO)&nbsp;</span></strong><br />
+<span style="font-size:10.0pt">05:00 / 07:30 / 11:20 / 14:10&nbsp;</span></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:11.0pt">TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI</span></strong><br />
+<span style="font-size:10.0pt">06:25 / 10:15 / 13:05 / 15:55</span></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:11.0pt">MORUMBI/TERMINAL&nbsp;(AV PORTUGAL)</span></strong><br />
+<span style="font-size:10.0pt">06:55 / 10:45 / 13:35 / 16:25</span></span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><span style="font-size:11.0pt">TERMINAL (AV PORTUGAL) / GRAMADO</span></strong><br />
+<span style="font-size:10.0pt">07:10 / 11:00 / 13:50 / 16:40&nbsp;</span></span></span></span></p>
+
+<p style="text-align:center"><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><u><span style="font-size:10.0pt">HOR&Aacute;RIOS DE ATENDIMENTO DO CORUJ&Atilde;O</span></u></strong></span></span></span></p>
+
+<p style="text-align:center"><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:12pt"><strong><u><span style="font-size:10.0pt">REGI&Atilde;O MORUMBI ATENDIDA PELO CORUJ&Atilde;O OESTE, REGI&Atilde;O DO GRAMADO ATENDIDA PELO CORUJ&Atilde;O LESTE</span></u></strong></span></span></span><br />
+<strong>23:00H / 00:00H / 03:30H</strong></p>
+
+<p>&nbsp;</p>
+
+                
+            </div>
+        </div>
+        <div id="exemplo2">
+            <div class="linhas_itinerario">
+                <p style="list-style-type:decimal; text-align:center"><span style="font-size:13.999999999999998pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><strong><em>ITINER&Aacute;RIO</em></strong></span></span></span></p>
+
+<p><span style="font-size:10pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><strong>GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO): </strong></span></span></span><span style="font-size:11pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000">Avenida Santa Catarina, Avenida Prof&ordm; Bras&iacute;lia Ladeira do Amaral, Avenida Maria Antonieta de Campos Faria, Rua S&atilde;o Jos&eacute; do Rio Preto, Avenida Jos&eacute; de Anchieta Bueno Lopes, Avenida Armando Fedato, Avenida Rio de Janeiro, Rua Mato Grosso, Avenida Guanabara, Rua dos Estados, Avenida Para&iacute;ba, Rua Piau&iacute;, Rua Benedicto Oliveira Cavalheiro, Avenida Bento Toledo Pizza, Rua Gen&eacute;sio Schiavinato, Avenida Jos&eacute; Basile, Rua Nhonh&ocirc; Magalh&atilde;es, Avenida Raja Cury, Rua Cl&oacute;vis Braga Pinto Ferraz, Avenida M&aacute;rio Zampieri, Rua Bahia, Avenida Juli&atilde;o Caramuru, Rua Bento de Barros, Avenida Ipiranga, Rua Dr. Ant&ocirc;nio Picaroni, Avenida Dr. Leite de Morais, Rua Padre Luciano, Avenida Santo Ant&ocirc;nio, Avenida S&atilde;o Paulo (Terminal).</span></span></span></p>
+
+<p><span style="font-size:10pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><strong>TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI: </strong></span></span></span><span style="font-size:11pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000">Avenida S&atilde;o Paulo, Rua 9 de Julho, Avenida Barroso, Rua Silvio de Jorge, Avenida Edmundo Lupo, Rua Dr. Euclides da Cunha Viana, Rua Gavi&atilde;o Peixoto, Avenida Alfredo Coelho de Oliveira, Rua Gavi&atilde;o Peixoto&nbsp;(Ponto final).</span></span></span></p>
+
+<p><span style="font-size:10pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><strong>ATENDIMENTO AO &Aacute;STER: </strong></span></span></span><span style="font-size:11pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000">Avenida S&atilde;o Paulo, Rua 9 de Julho, Avenida Barroso, Rua Silvio de Jorge, Avenida Edmundo Lupo, Rua Dr. Euclides da Cunha Viana, Rua H&eacute;lio Morganti, Avenida Dorothy Thereza de Queiroz Cardoso, Avenida Maria L&uacute;cia Cabrera, Rua H&eacute;lio Morganti, Avenida Dom Bosco, Rua Samuel Brasil Bueno, Avenida Alfredo Coelho de Oliveira, Rua Gavi&atilde;o Peixoto.</span></span></span></p>
+
+<p><span style="font-size:10pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><strong>MORUMBI/TERMINAL&nbsp;(AV PORTUGAL): </strong></span></span></span><span style="font-size:11pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000">Rua Gavi&atilde;o Peixoto, Avenida Martinho Gerhard Rolfsen, Rua Victor Lacorte, Avenida Brasil, Rua Castro Alves, Rua. Jos&eacute; Bonif&aacute;cio, Rua S&atilde;o Bento, Avenida Portugal, (Terminal).</span></span></span></p>
+
+<p><span style="color:#000000"><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:11pt"><span style="font-size:10pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000"><strong>TERMINAL (AV PORTUGAL) / GRAMADO: </strong></span></span></span><span style="font-size:11pt"><span style="font-family:Arial,sans-serif"><span style="color:#000000">Avenida Portugal, Rua Ant&ocirc;nio Prado, Avenida Santo Ant&ocirc;nio, Rua Treze de Maio, Avenida Juli&atilde;o Caramuru, Rua Padre Francisco Manoel Malaquias, Avenida S&atilde;o Francisco Xavier, Rua Bahia, Avenida Mario Zampieri, Rua Cl&oacute;vis Braga P. Ferraz, Avenida Gabriel Martins Y Martins, Rua Nhonho Magalh&atilde;es, Avenida Jos&eacute; Basile, Rua Gen&eacute;sio Schiavinato&nbsp;(Obs.: no sentido Ponto Final n&atilde;o passa pelo bairro Santa Julia), Rua Piau&iacute;, Avenida Pernambuco, Rua Ermelino Magnani, Avenida&nbsp; At&iacute;lio Biscari, Rua Mato Grosso, Avenida Joaquim Vieira dos Santos, Rua S&atilde;o Jos&eacute; do Rio Preto , Avenida Am&eacute;rica, Rua Presidente Jo&atilde;o Belchior Marques Goulart, Avenida Santa Catarina (Ponto final).</span></span></span></span></span></span></p>
+            </div>
+        </div>
+
+        <div class="map">
+        <iframe src="https://www.google.com/maps/d/u/0/embed?mid=1jzrmv4jF6fJ4HZN7ZCz3ehBQ-K6qCQ0&ehbc=2E312F" width="100%" height="480"></iframe>
+        </div>
+
+
+
+
+    
+    <div class="semlinha"></div>
+
+
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+    <!-- <script>
+        function printDiv() {
+            var printContents = document.getElementById("exemplo1").innerHTML;
+            var originalContents = document.body.innerHTML;
+
+            document.body.innerHTML = printContents;
+
+            window.print();
+
+            document.body.innerHTML = originalContents;
+        }
+    </script> -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/1.5.3/jspdf.debug.js" integrity="sha384-NaWTHo/8YCBYJ59830LTz/P4aQZK1sS0SneOgAvhsIl3zBu8r9RevNg5lHCHAuQ/" crossorigin="anonymous"></script>
+
+
+    <script>
+        function gerarPdf() {
+
+            var div = document.getElementById('divhorarios').style.fontSize = '10px';
+
+            //var conteudo = document.getElementById('exemplo1').innerHTML;
+            var conteudo = document.getElementById('teste').innerHTML;
+            //console.log(conteudo)
+            // Instanciar o jsPDF
+            // var doc = new jsPDF('p', 'pt', 'a6');
+            var doc = new jsPDF('p', 'mm', [388, 241]);
+            
+
+            //peGar conteudo
+
+
+            // Texto que deve estar no PDF
+            doc.fromHTML(conteudo);
+            
+            // Gerar PDF
+            doc.save('teste.pdf');
+        }
+    </script>
+
+    <script>
+        $(document).ready(function() {
+            $("#itinerario").click(function() {
+                $("#exemplo1").hide();
+                $("#exemplo2").show();
+            });
+
+            $("#horario").click(function() {
+                $("#exemplo1").show();
+                $("#exemplo2").hide();
+            });
+
+
+        });
+    </script>
+
+
+    <script>
+        $(document).ready(function() {
+            $('#ddlPessoa').on('change', function() {
+                //Verifica se o valor é igual a 1 e mostra a divCnpj
+                if (this.value == '1') {
+                    $("#suburbana").hide();
+                    $("#rodoviaria").hide();
+                    $("#enfeite").hide();
+                    $("#urbana").show();
+                }
+
+
+                //Se o tempo for mé igual a 2 mostra a divCpf
+                else if (this.value == '2') {
+                    $("#urbana").hide();
+                    $("#rodoviaria").hide();
+                    $("#enfeite").hide();
+                    $("#suburbana").show();
+                }
+
+
+                //Se o tempo for mé igual a 2 mostra a divCpf
+                else if (this.value == '3') {
+                    $("#urbana").hide();
+                    $("#suburbana").hide();
+                    $("#enfeite").hide();
+                    $("#rodoviaria").show();
+                }
+
+                //Se não for nem 1 nem 2 esconde as duas
+                else {
+                    $("#suburbana").hide();
+                    $("#urbana").hide();
+                    $("#rodoviaria").hide();
+                    $("#enfeite").show();
+                }
+            });
+
+
+
+        });
+    </script>
+
+
+
+
+    <script>
+        $(function() {
+
+            $('.hidden').hide();
+
+            $('select[name=linha_urbana]').html($('div.linha_urbana-f0').html());
+
+
+            $('select[name=cidade_urbana]').change(function() {
+                var id = $('select[name=cidade_urbana]').val();
+
+                $('select[name=linha_urbana]').empty();
+
+                $('select[name=linha_urbana]').html($('div.linha_urbana-f' + id).html());
+
+            });
+
+        });
+    </script>
+
+
+
+</div>
+
+    <div class="fim">
+        <div class="centro">
+
+            <div class="quarto" data-scrollreveal="enter bottom after 0.45s over 2s">
+                <h3>NovoCard</h3>
+                <p><a href="cat.php">CAT</a> </p>
+                <p><a href="institucional.php">Institucional</a></p>
+                <p><a href="politica_privacidade.php">Política de Privacidade</a></p>
+                <p><a href="noticia.php">Notícias</a></p>
+                
+            </div>
+
+            <div class="quarto" data-scrollreveal="enter bottom after 0.45s over 2s">
+                <h3>Informações Gerais</h3>
+                <p><a href="cartoes-novocard.php">Cartões NovoCard</a></p>
+                <p><a href="dicas-de-uso.php">Dicas de Uso</a> </p>
+                <p><a href="2a-via.php">2ª Via do Cartão</a> </p>
+            </div>
+
+            <div class="quarto" data-scrollreveal="enter bottom after 0.45s over 2s">
+                <h3>Ouvidoria <br> (reclamação, sugestão, elogio ou denúncia)</h3>
+                <p><a href="https://atendimento.paratymobilidade.com.br/hc/pt-br/requests/new">Fale Conosco</a></p>
+                <p>(16) 3334-7815 e (16) 98172-2222</p>
+                <p>ouvidoria@vparaty.com.br</p>
+                
+                <h3>Trablhe Conosco</h3>
+                <p>(16) 3334-7800</p>
+            </div>
+
+            <div class="quarto" data-scrollreveal="enter bottom after 0.45s over 2s">
+                <h3>App Novocard Pay / CittaMobi:</h3>
+                <div class="app2">
+                    <a href="https://app.piu.com.br/novocardpay" target="_blank"><img src="images/novocard-pay-piu.png" alt=""></a>
+                     <a href="https://paratysocial.com.br/cittamobi/" target="_blank"><img src="images/cittamobi.png" alt=""></a>
+                </div>
+
+                <h3>Redes Sociais</h3>
+                <div class="app2x">
+                    <a href="https://www.instagram.com/novocard_araraquara/" target="_blank"><img src="images/instagram.jpg" alt=""></a>
+                     <a href="https://www.youtube.com/shorts/bB4QJBTn1Vc" target="_blank"><img src="images/youtube.png" alt=""></a>
+                </div>
+            </div>
+
+            <div class="separa"></div>
+            <br><br>
+            
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="centro">
+            <div class="logo_footer" data-scrollreveal="enter left after 0.45s over 2s">
+                <img src="images/logo-200.png" alt="">
+            </div>
+            <p data-scrollreveal="enter left after 0.45s over 2s">NovoCard Araraquara - © 2026 - Todos os direitos reservados
+                <br> <b>Terminal de Integração Araraquara - Avenida Portugal, S/N - Centro</b></p>        
+            <div class="iso_footer" data-scrollreveal="enter right after 0.45s over 2s">
+                <a href="https://renders.com.br/" title="Desenvolvido por Renders" target="_blank"><img src="images/renders.png" alt=""></a>
+            </div> 
+        </div>
+    </div>
+
+    <!-- Start of viacaoparaty Zendesk Widget script -->
+<script id="ze-snippet" src=https://static.zdassets.com/ekr/snippet.js?key=0c593773-3557-47c9-ad54-9a81123bd9f5> </script>
+<!-- End of viacaoparaty Zendesk Widget script -->
+
+
+
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js'></script>
+    <script  src="js/script.js"></script>
+
+        <script src='https://code.jquery.com/jquery-2.2.2.min.js'></script>   
+      <script  src="js/accordion.js"></script>
+      <script  src="js/scroll.js"></script>
+      <script  src="js/rolagem.js"></script> 
+<script  src="js/cookie.js"></script>
+      <script src='http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js'></script>
+
+
+
+
+      
+<div class="cookie-popup active">
+  <div class="cookie-popup_container">
+    <div class="cookie-popup_container_text">
+      Nós usamos cookies e outras tecnologias semelhantes para melhorar a sua experiência em nossos serviços, personalizar publicidade e recomendar conteúdo de seu interesse. Ao utilizar nossos serviços, você está ciente dessa funcionalidade. Consulte nossa <a href="politica_privacidade.php"> Política de Privacidade</a>.
+    </div>
+	<form action="#" method="post">
+		<input type="submit" name="cookie" class="cookie-popup_container_btn accept-cookies" value="Aceito">
+	</form>
+  </div>
+</div>
+
+
+</body>
+</html>

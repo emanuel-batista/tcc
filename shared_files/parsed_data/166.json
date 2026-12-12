@@ -1,0 +1,388 @@
+{
+  "route_id": "166",
+  "route_name": "VILA XAVIER SALTO GRANDE via santana",
+  "scraped_at": "2026-05-26T15:38:19.535Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "",
+        "times": [
+          "05:05",
+          "05:40",
+          "06:18",
+          "07:00",
+          "07:42",
+          "08:24",
+          "09:06",
+          "09:44",
+          "10:22",
+          "11:00",
+          "11:38",
+          "12:16",
+          "12:58",
+          "13:40",
+          "14:22",
+          "15:00",
+          "15:38",
+          "16:16",
+          "16:58",
+          "17:40",
+          "18:22",
+          "19:00",
+          "19:38",
+          "20:16",
+          "21:26",
+          "23:30"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:20",
+          "05:55",
+          "06:33",
+          "07:17",
+          "07:59",
+          "08:41",
+          "09:23",
+          "10:01",
+          "10:39",
+          "11:17",
+          "11:55",
+          "12:33",
+          "13:15",
+          "13:57",
+          "14:39",
+          "15:17",
+          "15:55",
+          "16:33",
+          "17:15",
+          "17:57",
+          "18:39",
+          "19:17",
+          "19:53",
+          "20:31",
+          "22:40"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:40",
+          "06:17",
+          "06:55",
+          "07:43",
+          "08:25",
+          "09:05",
+          "09:47",
+          "10:25",
+          "11:03",
+          "11:41",
+          "12:21",
+          "12:59",
+          "13:41",
+          "14:21",
+          "15:03",
+          "15:41",
+          "16:21",
+          "16:59",
+          "17:41",
+          "18:21",
+          "19:03",
+          "19:41",
+          "20:55",
+          "22:55"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "06:01",
+          "06:40",
+          "07:18",
+          "08:06",
+          "08:48",
+          "09:26",
+          "10:08",
+          "10:46",
+          "11:24",
+          "12:02",
+          "12:44",
+          "13:22",
+          "14:04",
+          "14:42",
+          "15:24",
+          "16:02",
+          "16:44",
+          "17:22",
+          "18:04",
+          "18:42",
+          "19:24",
+          "20:02",
+          "21:10",
+          "23:10"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O SANTANA ATENDIDA PELO CORUJ&Atilde;O OESTE, REGI&Atilde;O DA VILA ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:05",
+          "05:38",
+          "06:11",
+          "06:44",
+          "07:21",
+          "07:58",
+          "08:31",
+          "09:04",
+          "09:38",
+          "10:45",
+          "11:52",
+          "12:59",
+          "14:06",
+          "15:13",
+          "16:37",
+          "17:44",
+          "18:51",
+          "19:58",
+          "21:05",
+          "22:09",
+          "22:35"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:20",
+          "05:53",
+          "06:26",
+          "07:01",
+          "07:38",
+          "08:15",
+          "08:48",
+          "09:21",
+          "09:55",
+          "11:02",
+          "12:09",
+          "13:16",
+          "14:23",
+          "15:30",
+          "16:54",
+          "18:01",
+          "19:08",
+          "20:15",
+          "21:22"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:37",
+          "06:10",
+          "06:47",
+          "07:22",
+          "07:55",
+          "08:32",
+          "09:05",
+          "09:38",
+          "10:12",
+          "11:19",
+          "12:26",
+          "13:33",
+          "14:40",
+          "16:05",
+          "17:11",
+          "18:18",
+          "19:25",
+          "20:32",
+          "21:39"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:55",
+          "06:28",
+          "07:07",
+          "07:42",
+          "08:13",
+          "08:50",
+          "09:23",
+          "10:27",
+          "11:34",
+          "12:41",
+          "13:48",
+          "14:55",
+          "16:22",
+          "17:26",
+          "18:33",
+          "19:40",
+          "20:47",
+          "21:54",
+          "22:25"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O SANTANA ATENDIDA PELO CORUJ&Atilde;O OESTE, REGI&Atilde;O DA VILA ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "",
+        "times": [
+          "05:09",
+          "06:42",
+          "08:05",
+          "09:28",
+          "10:51",
+          "12:14",
+          "13:37",
+          "15:00",
+          "16:23",
+          "17:55",
+          "19:22",
+          "20:54",
+          "22:04"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:24",
+          "06:57",
+          "08:20",
+          "09:43",
+          "11:06",
+          "12:29",
+          "13:52",
+          "15:15",
+          "16:38",
+          "18:10",
+          "19:37",
+          "21:09"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:49",
+          "07:22",
+          "08:45",
+          "10:08",
+          "11:31",
+          "12:54",
+          "14:17",
+          "15:40",
+          "17:03",
+          "18:35",
+          "20:02",
+          "21:34"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "06:05",
+          "07:40",
+          "09:03",
+          "10:24",
+          "11:47",
+          "13:10",
+          "14:33",
+          "15:58",
+          "17:19",
+          "18:51",
+          "20:18",
+          "21:50"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O SANTANA ATENDIDA PELO CORUJ&Atilde;O OESTE, REGI&Atilde;O DA VILA ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "VILA XAVIER / SANTANA_SALTO GRANDE",
+      "streets": [
+        "&nbsp;Armando Biagioni",
+        "Rua Candido Portinari",
+        "Avenida Jorge Hadad",
+        "Alameda Paulista",
+        "Pra&ccedil;a Vit&oacute;rio Truffi",
+        "Avenida Octaviano de Arruda Campos",
+        "Rua Prof. Dorival Alves",
+        "Avenida Paulo da Silveira Ferraz",
+        "Rua Dom Pedro Primeiro",
+        "Avenida Cientista Frederico de Marco",
+        "Avenida Hipolito Jos&eacute; da Costa",
+        "Rua Princesa Izabel",
+        "Ac. Padre Ant&ocirc;nio Cezarino",
+        "Rua Treze de Maio",
+        "Avenida Dr. Leite de Moraes",
+        "Rua Padre Luciano",
+        "Avenida Santo Ant&ocirc;nio",
+        "Avenida S&atilde;o Paulo (TCI)",
+        "Rua Nove de Julho",
+        "Avenida Barroso. Rua Jo&atilde;o Gurgel",
+        "Avenida S&atilde;o Geraldo",
+        "Rua dos Libaneses",
+        "Av. Presidente Vargas",
+        "Pra&ccedil;a Thoma Carlton",
+        "Av. Presidente Vargas",
+        "Pra&ccedil;a Jos&eacute; Benedito de Souza",
+        "Av. Presidente Vargas",
+        "&nbsp;Rua Gavi&atilde;o Peixoto",
+        "Avenida Alfredo Coelho de Oliveira",
+        "Rua Araraquara",
+        "Viaduto sobre a Rod. Washintom Luiz",
+        "Rua Lilia Eliza Eberli Lupo (Ponto Fina)"
+      ]
+    },
+    {
+      "direction": "SALTO GRANDE_SANTANA / VILA XAVIER",
+      "streets": [
+        "&nbsp;Rua Lilia Eliza Eberli Lupo (Ponto inicial)",
+        "Viaduto sobre a Rodovia Washington Luiz",
+        "Pra&ccedil;a Jos&eacute; da Costa",
+        "Avenida Presidente Vargas",
+        "Pra&ccedil;a Jos&eacute; Benedito de Souza",
+        "Av. Presidente Vargas",
+        "Pra&ccedil;a Thoma Carlton",
+        "Rua Castro Alves",
+        "Avenida Martinho Gerard Holfsel",
+        "Rua Jo&atilde;o Gurgel",
+        "Avenida Espanha",
+        "Rua Comendador Pedro Morgani",
+        "Avenida Jos&eacute; Bonif&aacute;cio",
+        "Rua S&atilde;o Bento",
+        "Avenida Portugal (TCI)",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida Santo Ant&ocirc;nio",
+        "Rua Bar&atilde;o do Rio Branco",
+        "Avenida Ant&ocirc;nio Louren&ccedil;o Correa",
+        "Rua Mal. Deodoro da Fonseca",
+        "Avenida Paulo da Silveira Ferr&aacute;z",
+        "Rua Cear&aacute;",
+        "Avenida Armando Biagioni."
+      ]
+    }
+  ]
+}

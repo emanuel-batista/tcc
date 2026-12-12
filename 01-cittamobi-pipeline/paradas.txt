@@ -1,0 +1,2 @@
+ 1. Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil
+    lat=-21.7934762, lon=-48.1719494

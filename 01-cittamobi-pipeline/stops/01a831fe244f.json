@@ -1,0 +1,184 @@
+{
+  "line_id": "01a831fe244f",
+  "num_linha": "VP03",
+  "headsign": "TERMINAL VIA SERRA AZUL/INDAIÁ",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": [
+        "05:54",
+        "06:54"
+      ]
+    },
+    {
+      "stop_id": "233a6a21-b796-4de6-ac8d-f95a20012350",
+      "stop_name": "Rua Nove De Julho 443, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "05:55",
+        "06:55"
+      ]
+    },
+    {
+      "stop_id": "85398583-44fd-46c3-b5ea-0e086df62636",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "05:57",
+        "06:57"
+      ]
+    },
+    {
+      "stop_id": "380d83ad-4b9f-4787-a35d-70f89550109b",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "05:58",
+        "06:58"
+      ]
+    },
+    {
+      "stop_id": "950cc2ec-65eb-4228-b065-c9a851fe1c15",
+      "stop_name": "Rua Nove De Julho Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "06:00",
+        "07:00"
+      ]
+    },
+    {
+      "stop_id": "24806c82-0b29-4233-b6c2-f44acec3da81",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:01",
+        "07:01"
+      ]
+    },
+    {
+      "stop_id": "dd6c469b-e973-47f8-8a55-bc91df7e0414",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:01",
+        "07:01"
+      ]
+    },
+    {
+      "stop_id": "c37b4ddc-61f4-4fd7-a4dc-d4e0b596fa40",
+      "stop_name": "Rua Nove De Julho 1794, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "06:02",
+        "07:02"
+      ]
+    },
+    {
+      "stop_id": "ad43444c-9592-4612-bdc8-a97efc5b49af",
+      "stop_name": "Rua Nove De Julho 2139, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "06:03",
+        "07:03"
+      ]
+    },
+    {
+      "stop_id": "c0096ae2-c91d-4a36-ad10-7bc4f8190d66",
+      "stop_name": "Avenida Bento De Abreu 472, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": [
+        "06:05",
+        "07:05"
+      ]
+    },
+    {
+      "stop_id": "9a03812c-067a-45b0-9675-e410ddb64152",
+      "stop_name": "Avenida Bento De Abreu 638, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": [
+        "06:05",
+        "07:05"
+      ]
+    },
+    {
+      "stop_id": "a5af540c-561d-4aa2-855e-a87e554a8537",
+      "stop_name": "Avenida Bento De Abreu 1055, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": [
+        "06:06",
+        "07:06"
+      ]
+    },
+    {
+      "stop_id": "71df9280-a7ae-4f81-b2c9-4409285bb098",
+      "stop_name": "Rua Napoleão Selmi-Dei 123, Araraquara - São Paulo, 14802-630, Brasil",
+      "schedule": [
+        "06:08",
+        "07:08"
+      ]
+    },
+    {
+      "stop_id": "85fb25e8-72ab-480c-9898-b0e06c118667",
+      "stop_name": "Avenida Queiroz Filho 346, Araraquara - São Paulo, 14806-010, Brasil",
+      "schedule": [
+        "06:09",
+        "07:09"
+      ]
+    },
+    {
+      "stop_id": "9c493e99-1024-43bb-a5fe-bb3474ab1a49",
+      "stop_name": "Avenida Queiroz Filho 347, Araraquara - São Paulo, 14806-010, Brasil",
+      "schedule": [
+        "06:10",
+        "07:10"
+      ]
+    },
+    {
+      "stop_id": "8002058c-c819-49f4-a04b-453a1870a0e4",
+      "stop_name": "Rua Maurício Galli Araraquara - São Paulo, 14806, Brasil",
+      "schedule": [
+        "06:11",
+        "07:11"
+      ]
+    },
+    {
+      "stop_id": "e93ea4c5-277b-4e81-97be-ad9454a558a1",
+      "stop_name": "Rua Maurício Galli 555, Araraquara - São Paulo, 14806-155, Brasil",
+      "schedule": [
+        "06:12",
+        "07:12"
+      ]
+    },
+    {
+      "stop_id": "6307a1cf-64c0-448f-b5e9-6bfc8c9276d9",
+      "stop_name": "R. Tokuo Takatsui, 58",
+      "schedule": [
+        "06:16",
+        "07:16"
+      ]
+    },
+    {
+      "stop_id": "3941f601-2547-483a-8f8a-95e34a3eeadf",
+      "stop_name": "Avenida Dionísio Tellaroli Araraquara - São Paulo, 14806, Brasil",
+      "schedule": [
+        "06:21",
+        "07:21"
+      ]
+    },
+    {
+      "stop_id": "379a9dd3-82c1-4e98-a5f5-9ae15063f89d",
+      "stop_name": "Rua Milton De Araújo Zucco Araraquara - São Paulo, 14810, Brasil",
+      "schedule": [
+        "06:23",
+        "07:23"
+      ]
+    },
+    {
+      "stop_id": "34e7fd53-1311-4ae5-a045-a73e526ff472",
+      "stop_name": "Rua Cabo Policial Militar Benedito Vieira De Góes Araraquara - São Paulo, 14810, Brasil",
+      "schedule": [
+        "06:24",
+        "07:24"
+      ]
+    },
+    {
+      "stop_id": "fad7f1b2-b67c-44c6-94d1-e59d03b2d871",
+      "stop_name": "Rua Lázaro Mendes Araraquara - São Paulo, 14810, Brasil",
+      "schedule": [
+        "06:25",
+        "07:25"
+      ]
+    }
+  ]
+}

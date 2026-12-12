@@ -1,0 +1,201 @@
+{
+  "route_id": "137",
+  "route_name": "FONTE / ALTOS DA VILA XAVIER",
+  "scraped_at": "2026-05-26T15:37:29.499Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO)",
+        "times": [
+          "05:05",
+          "05:34",
+          "06:10",
+          "06:48",
+          "07:26",
+          "08:04",
+          "08:40",
+          "09:16",
+          "11:44",
+          "12:22",
+          "13:00",
+          "13:38",
+          "14:44",
+          "15:20",
+          "15:56",
+          "17:15",
+          "17:51",
+          "18:26"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV S&Atilde;OPAULO) / FONTE (ALTOS DA VILA)",
+        "times": [
+          "05:22",
+          "05:56",
+          "06:32",
+          "07:10",
+          "07:48",
+          "08:25",
+          "09:01",
+          "11:28",
+          "12:06",
+          "12:44",
+          "13:22",
+          "14:30",
+          "15:05",
+          "15:41",
+          "16:54",
+          "17:36",
+          "18:11"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV PORTUGAL) / RECANTO FELIZ",
+        "times": [
+          "06:30",
+          "09:30",
+          "14:25"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO)",
+        "times": [
+          "05:35",
+          "07:10",
+          "08:45",
+          "10:20",
+          "11:55",
+          "14:30",
+          "16:05",
+          "17:40"
+        ]
+      },
+      {
+        "direction": "UPA CENTRAL",
+        "times": [
+          "05:40",
+          "07:15",
+          "08:50",
+          "10:25",
+          "12:00",
+          "14:35",
+          "16:10",
+          "17:45"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV S&Atilde;OPAULO) / FONTE (ALTOS DA VILA)",
+        "times": [
+          "05:25",
+          "07:00",
+          "08:35",
+          "10:10",
+          "11:45",
+          "14:20",
+          "15:55",
+          "17:30"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO)",
+        "times": [
+          "05:35",
+          "07:10",
+          "08:45",
+          "10:20",
+          "11:55",
+          "14:30",
+          "16:05",
+          "17:40"
+        ]
+      },
+      {
+        "direction": "UPA CENTRAL",
+        "times": [
+          "05:40",
+          "07:15",
+          "08:50",
+          "10:25",
+          "12:00",
+          "14:35",
+          "16:10",
+          "17:45"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV S&Atilde;OPAULO) / FONTE (ALTOS DA VILA)",
+        "times": [
+          "05:25",
+          "07:00",
+          "08:35",
+          "10:10",
+          "11:45",
+          "14:20",
+          "15:55",
+          "17:30"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO)",
+      "streets": [
+        "CTA",
+        "Rua&nbsp;Domingos Barbieri",
+        "Avenida Luiz Alberto",
+        "Alameda Paulista",
+        "Rua Joaquim Vieira dos Santos",
+        "Rua&nbsp;Par&aacute;",
+        "Avenida Jo&atilde;o Batista de Oliveira",
+        "Alameda Paulista",
+        "&nbsp;Avenida Dr. Leite de Moraes",
+        "Rua&nbsp;Padre Luciano",
+        "Avenida S&atilde;o Paulo (Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL (AV S&Atilde;OPAULO) / FONTE (ALTOS DA VILA)",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Bento de Abreu",
+        "&nbsp;CTA (Ponto Final)"
+      ]
+    },
+    {
+      "direction": "Aten&ccedil;&atilde;o",
+      "streets": [
+        "Aos Domingos e Feriados",
+        "al&eacute;m da Linha do Biagioni",
+        "a Linha do Fonte/Altos da Vila Xavier tamb&eacute;m ir&aacute; realizar o atendimento a UPA."
+      ]
+    }
+  ]
+}

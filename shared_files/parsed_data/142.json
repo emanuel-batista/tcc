@@ -1,0 +1,147 @@
+{
+  "route_id": "142",
+  "route_name": "IMPERADOR",
+  "scraped_at": "2026-05-26T15:37:40.817Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "IMPERADOR / TERMINAL (AV PORTUGAL)",
+        "times": [
+          "06:00",
+          "07:50",
+          "09:40",
+          "11:30",
+          "13:20",
+          "15:10",
+          "17:00",
+          "18:50",
+          "23:15",
+          "05:30",
+          "07:20",
+          "09:10",
+          "11:00",
+          "12:55",
+          "14:40",
+          "16:30",
+          "18:20",
+          "22:50"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O ATENDIDA PELO CORUJ&Atilde;O NORTE",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "IMPERADOR / TERMINAL (AV PORTUGAL)",
+        "times": [
+          "06:00",
+          "07:50",
+          "09:40",
+          "11:30",
+          "13:20",
+          "15:10",
+          "17:00",
+          "18:50",
+          "05:30",
+          "07:20",
+          "09:10",
+          "11:00",
+          "12:50",
+          "14:40",
+          "16:30",
+          "18:20"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O ATENDIDA PELO CORUJ&Atilde;O NORTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "IMPERADOR / TERMINAL (AV PORTUGAL)",
+        "times": [
+          "06:00",
+          "07:50",
+          "11:30",
+          "13:20",
+          "17:00",
+          "18:50"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR",
+        "times": [
+          "05:30",
+          "07:20",
+          "11:00",
+          "12:50",
+          "16:30",
+          "18:20"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O ATENDIDA PELO CORUJ&Atilde;O NORTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "IMPERADOR / TERMINAL (AV PORTUGAL)",
+      "streets": [
+        "Avenida Carlos Bersanetti",
+        "Rua Maur&iacute;cio Galli",
+        "Avenida Luiz Alberto",
+        "Rua Napole&atilde;o Selmi Dei",
+        "Avenida Bento de Abreu",
+        "Rua S&atilde;o Bento",
+        "Avenida Portugal (Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Bento de Abreu",
+        "Rua Domingos Barbieri",
+        "Avenida Queiroz Filho",
+        "Rua Maur&iacute;cio Galli",
+        "Avenida Raimundo de Paula e Silva",
+        "Rua Dr. Nestor Goulart Reis",
+        "Avenida Dr. Miguel Couto",
+        "Rua Ant&ocirc;nio Morgonari",
+        "Rua Ant&ocirc;nio Peccin Filho",
+        "Rua Mondo Arquimedes Luppi",
+        "Avenida Olivia Crocce",
+        "Rua Primo Torquato",
+        "Avenida Prof&ordm; Lysanias de Oliveira Campos",
+        "Rua Porf&iacute;rio Marques Andrade",
+        "Avenida Carlos Jos&eacute; Dias do Nascimento",
+        "Rua Anunciato Rossi",
+        "Avenida Wilson Bertoni Camargo",
+        "Rua Salvador Suraci",
+        "Avenida Domingos Carneseca",
+        "Rua Tenente Jos&eacute; Vicente de Paula Faria Lima",
+        "Avenida Carlos Bersanetti",
+        "Rua Alencar Castelo",
+        "Avenida Luiz Dosualdo",
+        "Rua Lazaro Pedroso",
+        "Avenida Carlos Bersanetti (Ponto final)."
+      ]
+    }
+  ]
+}

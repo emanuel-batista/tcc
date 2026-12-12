@@ -1,0 +1,188 @@
+{
+  "line_id": "52d8c2c22cab",
+  "num_linha": "VC13",
+  "headsign": "TERMINAL / RANDON",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "06:30",
+        "12:08",
+        "15:30",
+        "16:55"
+      ]
+    },
+    {
+      "stop_id": "59fc46a4-25f4-4956-aed3-140aa4136cf6",
+      "stop_name": "Avenida Santo Antônio 266, Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": [
+        "06:31",
+        "12:09",
+        "15:31",
+        "16:56"
+      ]
+    },
+    {
+      "stop_id": "453e1889-5e2e-4973-aa14-5f3668abecbe",
+      "stop_name": "Avenida Santo Antônio Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": [
+        "06:32",
+        "12:10",
+        "15:32",
+        "16:57"
+      ]
+    },
+    {
+      "stop_id": "78311735-d0e8-4e65-8d64-781938f195a0",
+      "stop_name": "Avenida Santo Antônio 901, Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": [
+        "06:32",
+        "12:10",
+        "15:32",
+        "16:57"
+      ]
+    },
+    {
+      "stop_id": "dbcf7f04-6c19-4c0b-bbeb-33ccdf7991ad",
+      "stop_name": "Avenida João Batista De Oliveira 266, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:33",
+        "12:11",
+        "15:33",
+        "16:58"
+      ]
+    },
+    {
+      "stop_id": "cc53089b-8704-432e-b5c4-a7bd1d6e40b8",
+      "stop_name": "Avenida João Baptista De Oliveira 593, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:33",
+        "12:11",
+        "15:33",
+        "16:58"
+      ]
+    },
+    {
+      "stop_id": "dd1d7207-cc53-41c8-a87d-79da5f6d868a",
+      "stop_name": "Avenida João Baptista De Oliveira 593, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:34",
+        "12:12",
+        "15:34",
+        "16:59"
+      ]
+    },
+    {
+      "stop_id": "a7a2252c-ea2b-4731-983b-90add149caf5",
+      "stop_name": "Avenida João Baptista De Oliveira 871, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:35",
+        "12:13",
+        "15:35",
+        "17:00"
+      ]
+    },
+    {
+      "stop_id": "d14067fe-da9f-4a51-b071-6158503bf07d",
+      "stop_name": "Avenida Moacyr Florio 49, Araraquara - São Paulo, 14811-020, Brasil",
+      "schedule": [
+        "06:36",
+        "12:14",
+        "15:36",
+        "17:01"
+      ]
+    },
+    {
+      "stop_id": "f2f882d3-2eba-4f93-bace-ed44bc5e5fcc",
+      "stop_name": "Avenida João Baptista De Oliveira 889, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:37",
+        "12:15",
+        "15:37",
+        "17:02"
+      ]
+    },
+    {
+      "stop_id": "d265b555-603d-41fc-80c3-a2b6f5842024",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "06:37",
+        "12:15",
+        "15:37",
+        "17:02"
+      ]
+    },
+    {
+      "stop_id": "b6785c8c-40ce-4bd9-887b-47787ca07fcb",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "06:38",
+        "12:16",
+        "15:38",
+        "17:03"
+      ]
+    },
+    {
+      "stop_id": "38812484-4171-4578-a263-6ca9cae92580",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "06:38",
+        "12:16",
+        "15:38",
+        "17:03"
+      ]
+    },
+    {
+      "stop_id": "ca2edf7b-90ad-49e4-a401-9023f75ebaf9",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "06:39",
+        "12:17",
+        "15:39",
+        "17:04"
+      ]
+    },
+    {
+      "stop_id": "47f91112-8783-4779-affd-91260ff607b0",
+      "stop_name": "Avenida José Kina Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "06:41",
+        "12:19",
+        "15:41",
+        "17:06"
+      ]
+    },
+    {
+      "stop_id": "867fb09c-ff33-4a9b-9805-972eddcf00cd",
+      "stop_name": "Avenida Doutor Seth Hur Cardoso Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "06:42",
+        "12:20",
+        "15:42",
+        "17:07"
+      ]
+    },
+    {
+      "stop_id": "7d6cb142-443f-48f3-bf88-f61f575349a7",
+      "stop_name": "Avenida Doutor Seth Hur Cardoso Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "06:42",
+        "12:20",
+        "15:42",
+        "17:07"
+      ]
+    },
+    {
+      "stop_id": "e180e82f-fa12-44cc-afc0-51cfcd959ce4",
+      "stop_name": "Avenida Hercílio Randon Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "06:44",
+        "12:22",
+        "15:44",
+        "17:09"
+      ]
+    }
+  ]
+}

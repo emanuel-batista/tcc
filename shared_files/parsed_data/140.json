@@ -1,0 +1,279 @@
+{
+  "route_id": "140",
+  "route_name": "MORUMBI (Via Áster)/ GRAMADO",
+  "scraped_at": "2026-05-26T15:37:52.085Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "",
+        "times": [
+          "06:00",
+          "07:25",
+          "08:40",
+          "12:10",
+          "13:35",
+          "15:20",
+          "16:40",
+          "18:25",
+          "21:35",
+          "22:50"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "06:15",
+          "07:40",
+          "08:55",
+          "12:25",
+          "13:50",
+          "16:55",
+          "18:40",
+          "20:20",
+          "21:50",
+          "23:05"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:00",
+          "06:35",
+          "08:00",
+          "09:15",
+          "11:15",
+          "12:45",
+          "14:10",
+          "15:55",
+          "12:45",
+          "14:10",
+          "15:55",
+          "17:15",
+          "19:00",
+          "20:40",
+          "22:10",
+          "23:25"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:40",
+          "07:05",
+          "08:20",
+          "11:35",
+          "13:10",
+          "15:00",
+          "16:20",
+          "17:40",
+          "21:00",
+          "22:30"
+        ]
+      },
+      {
+        "direction": "HOR&Aacute;RIOS DE ATENDIMENTO DO CORUJ&Atilde;O REGI&Atilde;O MORUMBI ATENDIDA PELO CORUJ&Atilde;O OESTE, REGI&Atilde;O DO GRAMADO ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "&nbsp; GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO)&nbsp;",
+        "times": [
+          "05:00",
+          "06:35",
+          "08:00",
+          "09:25",
+          "16:05",
+          "17:30",
+          "18:55",
+          "05:40",
+          "06:55",
+          "08:20",
+          "15:10",
+          "16:30",
+          "17:55"
+        ]
+      },
+      {
+        "direction": "MORUMBI/TERMINAL&nbsp;(AV PORTUGAL)",
+        "times": [
+          "06:00",
+          "07:25",
+          "08:50",
+          "15:30",
+          "16:55",
+          "18:20"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV PORTUGAL) / GRAMADO",
+        "times": [
+          "06:15",
+          "07:40",
+          "09:05",
+          "15:45",
+          "17:10",
+          "18:35"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O MORUMBI ATENDIDA PELO CORUJ&Atilde;O OESTE, REGI&Atilde;O DO GRAMADO ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO)&nbsp;",
+        "times": [
+          "05:00",
+          "07:30",
+          "11:20",
+          "14:10"
+        ]
+      },
+      {
+        "direction": "TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI",
+        "times": [
+          "06:25",
+          "10:15",
+          "13:05",
+          "15:55"
+        ]
+      },
+      {
+        "direction": "MORUMBI/TERMINAL&nbsp;(AV PORTUGAL)",
+        "times": [
+          "06:55",
+          "10:45",
+          "13:35",
+          "16:25"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV PORTUGAL) / GRAMADO",
+        "times": [
+          "07:10",
+          "11:00",
+          "13:50",
+          "16:40"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O MORUMBI ATENDIDA PELO CORUJ&Atilde;O OESTE, REGI&Atilde;O DO GRAMADO ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO)",
+      "streets": [
+        "Avenida Santa Catarina",
+        "Avenida Prof&ordm; Bras&iacute;lia Ladeira do Amaral",
+        "Avenida Maria Antonieta de Campos Faria",
+        "Rua S&atilde;o Jos&eacute; do Rio Preto",
+        "Avenida Jos&eacute; de Anchieta Bueno Lopes",
+        "Avenida Armando Fedato",
+        "Avenida Rio de Janeiro",
+        "Rua Mato Grosso",
+        "Avenida Guanabara",
+        "Rua dos Estados",
+        "Avenida Para&iacute;ba",
+        "Rua Piau&iacute;",
+        "Rua Benedicto Oliveira Cavalheiro",
+        "Avenida Bento Toledo Pizza",
+        "Rua Gen&eacute;sio Schiavinato",
+        "Avenida Jos&eacute; Basile",
+        "Rua Nhonh&ocirc; Magalh&atilde;es",
+        "Avenida Raja Cury",
+        "Rua Cl&oacute;vis Braga Pinto Ferraz",
+        "Avenida M&aacute;rio Zampieri",
+        "Rua Bahia",
+        "Avenida Juli&atilde;o Caramuru",
+        "Rua Bento de Barros",
+        "Avenida Ipiranga",
+        "Rua Dr. Ant&ocirc;nio Picaroni",
+        "Avenida Dr. Leite de Morais",
+        "Rua Padre Luciano",
+        "Avenida Santo Ant&ocirc;nio",
+        "Avenida S&atilde;o Paulo (Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Barroso",
+        "Rua Silvio de Jorge",
+        "Avenida Edmundo Lupo",
+        "Rua Dr. Euclides da Cunha Viana",
+        "Rua Gavi&atilde;o Peixoto",
+        "Avenida Alfredo Coelho de Oliveira",
+        "Rua Gavi&atilde;o Peixoto&nbsp;(Ponto final)."
+      ]
+    },
+    {
+      "direction": "ATENDIMENTO AO &Aacute;STER",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Barroso",
+        "Rua Silvio de Jorge",
+        "Avenida Edmundo Lupo",
+        "Rua Dr. Euclides da Cunha Viana",
+        "Rua H&eacute;lio Morganti",
+        "Avenida Dorothy Thereza de Queiroz Cardoso",
+        "Avenida Maria L&uacute;cia Cabrera",
+        "Rua H&eacute;lio Morganti",
+        "Avenida Dom Bosco",
+        "Rua Samuel Brasil Bueno",
+        "Avenida Alfredo Coelho de Oliveira",
+        "Rua Gavi&atilde;o Peixoto."
+      ]
+    },
+    {
+      "direction": "MORUMBI/TERMINAL&nbsp;(AV PORTUGAL)",
+      "streets": [
+        "Rua Gavi&atilde;o Peixoto",
+        "Avenida Martinho Gerhard Rolfsen",
+        "Rua Victor Lacorte",
+        "Avenida Brasil",
+        "Rua Castro Alves",
+        "Rua. Jos&eacute; Bonif&aacute;cio",
+        "Rua S&atilde;o Bento",
+        "Avenida Portugal",
+        "(Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL (AV PORTUGAL) / GRAMADO",
+      "streets": [
+        "Avenida Portugal",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida Santo Ant&ocirc;nio",
+        "Rua Treze de Maio",
+        "Avenida Juli&atilde;o Caramuru",
+        "Rua Padre Francisco Manoel Malaquias",
+        "Avenida S&atilde;o Francisco Xavier",
+        "Rua Bahia",
+        "Avenida Mario Zampieri",
+        "Rua Cl&oacute;vis Braga P. Ferraz",
+        "Avenida Gabriel Martins Y Martins",
+        "Rua Nhonho Magalh&atilde;es",
+        "Avenida Jos&eacute; Basile",
+        "Rua Gen&eacute;sio Schiavinato&nbsp;(Obs."
+      ]
+    }
+  ]
+}

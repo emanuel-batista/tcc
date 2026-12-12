@@ -1,0 +1,218 @@
+{
+  "line_id": "dd030bd1dd52",
+  "num_linha": "VP13",
+  "headsign": "TERMINAL / PQ. SÃO PAULO",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "59fc46a4-25f4-4956-aed3-140aa4136cf6",
+      "stop_name": "Avenida Santo Antônio 266, Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "453e1889-5e2e-4973-aa14-5f3668abecbe",
+      "stop_name": "Avenida Santo Antônio Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "78311735-d0e8-4e65-8d64-781938f195a0",
+      "stop_name": "Avenida Santo Antônio 901, Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "dbcf7f04-6c19-4c0b-bbeb-33ccdf7991ad",
+      "stop_name": "Avenida João Batista De Oliveira 266, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "cc53089b-8704-432e-b5c4-a7bd1d6e40b8",
+      "stop_name": "Avenida João Baptista De Oliveira 593, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "dd1d7207-cc53-41c8-a87d-79da5f6d868a",
+      "stop_name": "Avenida João Baptista De Oliveira 593, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "a7a2252c-ea2b-4731-983b-90add149caf5",
+      "stop_name": "Avenida João Baptista De Oliveira 871, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d14067fe-da9f-4a51-b071-6158503bf07d",
+      "stop_name": "Avenida Moacyr Florio 49, Araraquara - São Paulo, 14811-020, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "f2f882d3-2eba-4f93-bace-ed44bc5e5fcc",
+      "stop_name": "Avenida João Baptista De Oliveira 889, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "2009444b-2cd9-4d99-af50-add249c19a13",
+      "stop_name": "Rua Benedicto Oliveira Cavalheiro 669b, Araraquara - São Paulo, 14811-002, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "662fdf2b-21cd-474c-858a-96b2d30d9d91",
+      "stop_name": "Rua Benedicto Oliveira Cavalheiro 669b, Araraquara - São Paulo, 14811-002, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "5e618905-5345-442e-84a7-66b0d899e139",
+      "stop_name": "Rua Benedicto Oliveira Cavalheiro 1209, Araraquara - São Paulo, 14811-002, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d265b555-603d-41fc-80c3-a2b6f5842024",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b6785c8c-40ce-4bd9-887b-47787ca07fcb",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "38812484-4171-4578-a263-6ca9cae92580",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "22270612-06e7-4e59-9375-85a9355b1b32",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "cb62315d-66e6-41bf-a29d-0f7e233fd491",
+      "stop_name": "Avenida Alberto Sylvio Cunha Bueno 151, Araraquara - São Paulo, 14811-510, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "857c2fad-f345-4ff8-8f8f-5c393ab4f9c7",
+      "stop_name": "Avenida Doutor Albert Einstein 831, Araraquara - São Paulo, 14811-490, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "7bd0f9cd-3ef9-4d83-9069-210db28e2750",
+      "stop_name": "Avenida Professor Stanley Robson Cerqueira 8, Araraquara - São Paulo, 14811-460, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "3d095084-e36f-48b0-9dec-fcd2258aac6a",
+      "stop_name": "Avenida Professor Stanley Robson Cerqueira 709, Araraquara - São Paulo, 14811-460, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d62b6ce1-ebed-449a-8176-9c3ce1b9076e",
+      "stop_name": "Avenida Eduardo Cândido Santana Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d0c82ddd-7b7a-417f-849e-9ce4e48529e3",
+      "stop_name": "Avenida Eduardo Cândido Santana Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "80ce6a86-7fae-496a-b8c5-56b727d11037",
+      "stop_name": "Rua Galileu Galilei 941, Araraquara - São Paulo, 14811-470, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "f278d91e-8dde-45b2-a493-d01eb395c14e",
+      "stop_name": "Avenida Alberto Sylvio Cunha Bueno Araraquara - São Paulo, 14811-510, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "6c4bd0b6-77d9-42a1-9673-bb0d69462169",
+      "stop_name": "Rua Ciro Augusto Correa Araraquara - São Paulo, 14811-480, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "dde8f4ae-6272-472d-9603-012dfc545557",
+      "stop_name": "Rua Ciro Augusto Correa Araraquara - São Paulo, 14811-480, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "12ca41f8-c0b9-43ab-9782-21633b7c16eb",
+      "stop_name": "Rua Ciro Augusto Correa Araraquara - São Paulo, 14811-480, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "09763d23-c5fa-4cf1-be9a-e9f700333e2f",
+      "stop_name": "Avenida Carlos Bersanetti Filho Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4cbd28f6-d7ff-4a4a-be99-1d7304bb51ea",
+      "stop_name": "Avenida Carlos Bersanetti Filho Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e804c14c-a3c6-42fd-a529-d6aff876922e",
+      "stop_name": "Rua Elza Canazza Dal acqua Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "16622e98-0003-43a9-b997-1734cf310d71",
+      "stop_name": "Rua Elza Canazza Dal acqua Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "29c72650-5220-4821-a0ac-ec779da9ec47",
+      "stop_name": "Rua Gaspar Pierobon Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "0a0e9527-10ab-40e0-bee6-16b013cdf315",
+      "stop_name": "Rua João Zacharias 277, Araraquara - São Paulo, 14800-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "023339b6-d617-4d51-ba39-f9d285dada9b",
+      "stop_name": "Rua João Zacharias 277, Araraquara - São Paulo, 14800-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "738dd7ad-77fc-475d-9ade-e790b273badf",
+      "stop_name": "Rua Doutor Jobal Do Amaral Velosa Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d60f775d-2ffa-44a1-aab3-198dfb1a4bfc",
+      "stop_name": "Avenida Antônio Angelo Zendron Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "076cf7f2-f4c9-40b5-af87-9c9dab3b3023",
+      "stop_name": "Rua João Teles Dos Santos Araraquara - São Paulo, 14811, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e70d18e2-3f7b-42b3-a86e-32d143b7ded5",
+      "stop_name": "Avenida Doutor Albert Einstein Araraquara - São Paulo, 14811-490, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4c017f1a-bc3b-4ef2-a5bd-635ac4faa45d",
+      "stop_name": "Avenida Doutor Albert Einstein Araraquara - São Paulo, 14811-490, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c55d7e5f-0ff2-4a31-aa23-e174df69124c",
+      "stop_name": "Avenida Doutor Albert Einstein Araraquara - São Paulo, 14811-490, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "164ad0f2-c24e-4674-8860-38f48d871cdb",
+      "stop_name": "Rua Galileu Galilei 314, Araraquara - São Paulo, 14811-470, Brasil",
+      "schedule": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "routingDefaults": {
+    "walkSpeed": 1.33,
+    "walkReluctance": 20.0,
+    "walkBoardCost": 60,
+    "maxWalkDistance": 1200,
+    "maxSlope": 0.08,
+    "transferSlack": 60,
+    "transferPenalty": 0,
+    "waitReluctance": 0.1,
+    "maxDirectStreetDuration": "20m"
+  }
+}

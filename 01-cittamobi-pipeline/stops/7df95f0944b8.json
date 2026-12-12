@@ -1,0 +1,288 @@
+{
+  "line_id": "7df95f0944b8",
+  "num_linha": "VP06",
+  "headsign": "VALLE VERDE TIPUANAS / TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "83935c26-9ee0-4faf-a73a-79278c0d1ee0",
+      "stop_name": "Rua Henrique João Baptista Crisci Araraquara - São Paulo, 14809, Brasil",
+      "schedule": [
+        "16:46"
+      ]
+    },
+    {
+      "stop_id": "db0884a8-d719-479a-9a63-02d61e8fc426",
+      "stop_name": "Avenida Said Azzen Araraquara - São Paulo, 14809, Brasil",
+      "schedule": [
+        "16:46"
+      ]
+    },
+    {
+      "stop_id": "569eab04-41b5-4581-8ce0-a8370973f408",
+      "stop_name": "Rua Maria Do Carmo F. Granato Araraquara - São Paulo, 14809, Brasil",
+      "schedule": [
+        "16:47"
+      ]
+    },
+    {
+      "stop_id": "04912736-5e1f-42d1-9372-6f81defd4626",
+      "stop_name": "Avenida Juliana Pedro Leite Araraquara - São Paulo, 14809, Brasil",
+      "schedule": [
+        "16:48"
+      ]
+    },
+    {
+      "stop_id": "90dfe5d3-9fe6-4d38-b58b-f76265a5ed7d",
+      "stop_name": "Avenida Bercholina Alves Carvalho Conceição 360, Araraquara - São Paulo, 14806-338, Brasil",
+      "schedule": [
+        "16:49"
+      ]
+    },
+    {
+      "stop_id": "ccec3ea4-2881-4943-b2e9-98cde52d1268",
+      "stop_name": "Avenida Doutor José Logatti Araraquara - São Paulo, 14806-344, Brasil",
+      "schedule": [
+        "16:50"
+      ]
+    },
+    {
+      "stop_id": "ef4fdcbb-3a7c-47a6-a989-515b10175610",
+      "stop_name": "Avenida Doutor José Logatti Araraquara - São Paulo, 14806-344, Brasil",
+      "schedule": [
+        "16:50"
+      ]
+    },
+    {
+      "stop_id": "c35e7a42-8cc6-4af5-a0e2-3fcafc70a66d",
+      "stop_name": "Avenida Doutor José Logatti Araraquara - São Paulo, 14806-344, Brasil",
+      "schedule": [
+        "16:51"
+      ]
+    },
+    {
+      "stop_id": "136d1e54-465d-46bd-9ce5-14957af3acf2",
+      "stop_name": "Avenida Doutor José Logatti 183, Araraquara - São Paulo, 14806-344, Brasil",
+      "schedule": [
+        "16:52"
+      ]
+    },
+    {
+      "stop_id": "3bc75a7f-3a46-4e23-b7ab-5fa5db1f34c5",
+      "stop_name": "Avenida Eugênio Ribeiro Araraquara - São Paulo, 14801-000, Brasil",
+      "schedule": [
+        "16:53"
+      ]
+    },
+    {
+      "stop_id": "4a5dff2b-354e-41ac-adec-3741e6d8dc56",
+      "stop_name": "Avenida Eugênio Albiero 161, Araraquara - São Paulo, 00000-000, Brasil",
+      "schedule": [
+        "16:53"
+      ]
+    },
+    {
+      "stop_id": "ee42d6f9-72f1-4424-8592-7192c7a4b011",
+      "stop_name": "Rua Hélio Sigoli Araraquara - São Paulo, 14806-733, Brasil",
+      "schedule": [
+        "16:53"
+      ]
+    },
+    {
+      "stop_id": "4979cc82-4abe-4695-b1ac-92fa505b7684",
+      "stop_name": "Rua Dalvo Antônio De Souza Araraquara - São Paulo, 14801-000, Brasil",
+      "schedule": [
+        "16:53"
+      ]
+    },
+    {
+      "stop_id": "aa0cfcd3-1a02-472a-b295-010c760ee7c7",
+      "stop_name": "Rua Maurício Galli Araraquara - São Paulo, 14806, Brasil",
+      "schedule": [
+        "16:54"
+      ]
+    },
+    {
+      "stop_id": "3ac67564-ede2-4e4a-8680-3c1226ffecfe",
+      "stop_name": "Rua Maurício Galli Araraquara - São Paulo, 14806, Brasil",
+      "schedule": [
+        "16:55"
+      ]
+    },
+    {
+      "stop_id": "b4ec3a25-7be5-4a60-83ee-878aa2737567",
+      "stop_name": "Rua Maurício Galli 94, Araraquara - São Paulo, 14806-273, Brasil",
+      "schedule": [
+        "16:55"
+      ]
+    },
+    {
+      "stop_id": "b341361c-c0ba-4cd8-9f20-b53b812b76be",
+      "stop_name": "Rua Maurício Galli 1804, Araraquara - São Paulo, 14806, Brasil",
+      "schedule": [
+        "16:57"
+      ]
+    },
+    {
+      "stop_id": "8569657e-12a2-47f4-8d8c-ee9925036657",
+      "stop_name": "Avenida Luiz Dosualdo 70, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": [
+        "16:59"
+      ]
+    },
+    {
+      "stop_id": "dfe57273-2f55-43e2-8740-3e216cf28990",
+      "stop_name": "Dispositivo Viário Professor Darcy Lopes Araraquara - São Paulo, 14805, Brasil",
+      "schedule": [
+        "17:00"
+      ]
+    },
+    {
+      "stop_id": "58bef2dd-cb93-455e-9f3d-1653b0526b67",
+      "stop_name": "Avenida Luiz Dosualdo 70, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": [
+        "17:02"
+      ]
+    },
+    {
+      "stop_id": "fe87244b-9c89-4372-9e88-c7ee358cf0b9",
+      "stop_name": "Rua Maurício Galli 1434, Araraquara - São Paulo, 14806, Brasil",
+      "schedule": [
+        "17:04"
+      ]
+    },
+    {
+      "stop_id": "643b0782-0ee3-4dc4-b4b1-634887a230ba",
+      "stop_name": "Rua Maurício Galli 1142, Araraquara - São Paulo, 14806, Brasil",
+      "schedule": [
+        "17:05"
+      ]
+    },
+    {
+      "stop_id": "60e44eea-1bd5-4f0a-bea7-901b9964055d",
+      "stop_name": "Rua Maurício Galli 906, Araraquara - São Paulo, 14806, Brasil",
+      "schedule": [
+        "17:05"
+      ]
+    },
+    {
+      "stop_id": "0dbad546-a9be-4c9f-bec6-8b8a8598e001",
+      "stop_name": "Rua Maurício Galli 555, Araraquara - São Paulo, 14806-155, Brasil",
+      "schedule": [
+        "17:06"
+      ]
+    },
+    {
+      "stop_id": "ec77216b-2ae3-448f-8850-9d91d6ef0dce",
+      "stop_name": "Rua Maurício Galli 555, Araraquara - São Paulo, 14806-155, Brasil",
+      "schedule": [
+        "17:07"
+      ]
+    },
+    {
+      "stop_id": "11521758-9ac8-4a8e-8ed0-47b2f96a974a",
+      "stop_name": "Rua Maurício Galli 113, Araraquara - São Paulo, 14806, Brasil",
+      "schedule": [
+        "17:08"
+      ]
+    },
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": [
+        "17:15"
+      ]
+    },
+    {
+      "stop_id": "1df06cbf-e86f-4549-92d7-bf68ff14acaa",
+      "stop_name": "Rua Napoleão Selmi-Dei 59, Araraquara - São Paulo, 14802-500, Brasil",
+      "schedule": [
+        "17:18"
+      ]
+    },
+    {
+      "stop_id": "1fe1a255-13bb-447a-905d-1d846194f99b",
+      "stop_name": "Avenida Bento De Abreu 1055, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": [
+        "17:18"
+      ]
+    },
+    {
+      "stop_id": "90151ff4-c99d-4131-bc9b-4e7f53926087",
+      "stop_name": "Avenida Bento De Abreu 958, Araraquara - São Paulo, 14802-396, Brasil",
+      "schedule": [
+        "17:19"
+      ]
+    },
+    {
+      "stop_id": "eb228d76-2c15-40a0-8d67-1c8ed9345ca3",
+      "stop_name": "Avenida La Salle 440, Araraquara - São Paulo, 14802-384, Brasil",
+      "schedule": [
+        "17:20"
+      ]
+    },
+    {
+      "stop_id": "70c1e04e-e629-4884-9c14-d21657837ebd",
+      "stop_name": "Avenida Bento De Abreu 322, Araraquara - São Paulo, 14802-390, Brasil",
+      "schedule": [
+        "17:20"
+      ]
+    },
+    {
+      "stop_id": "259c7847-1d04-4927-92da-241af15e2522",
+      "stop_name": "Rua São Bento 2149, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "17:22"
+      ]
+    },
+    {
+      "stop_id": "3b12a616-b4d8-4ac0-824c-c9cecd87e800",
+      "stop_name": "Avenida Cristóvão Colombo 396, Araraquara - São Paulo, 14801-200, Brasil",
+      "schedule": [
+        "17:23"
+      ]
+    },
+    {
+      "stop_id": "a0f14fe3-b37e-4ade-8016-8563edd6b450",
+      "stop_name": "Rua São Bento 1380, Araraquara - São Paulo, 14801-300, Brasil",
+      "schedule": [
+        "17:23"
+      ]
+    },
+    {
+      "stop_id": "54c80b3c-3f7d-43f1-8e9a-beff213387da",
+      "stop_name": "Avenida José Bonifácio 346, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": [
+        "17:25"
+      ]
+    },
+    {
+      "stop_id": "8e20bb96-61cd-4600-b594-7aee0a370e01",
+      "stop_name": "Rua São Bento 909, Araraquara - São Paulo, 14801-300, Brasil",
+      "schedule": [
+        "17:26"
+      ]
+    },
+    {
+      "stop_id": "bb7c9b3f-ea7a-4444-bba9-cb85bf1698c1",
+      "stop_name": "Avenida Portugal 248, Araraquara - São Paulo, 14801-075, Brasil",
+      "schedule": [
+        "17:27"
+      ]
+    },
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "17:28"
+      ]
+    },
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": [
+        "17:31"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "line_id": "3198e6a0e83d",
+  "num_linha": "VP13",
+  "headsign": "TERMINAL / VALE DO SOL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "233a6a21-b796-4de6-ac8d-f95a20012350",
+      "stop_name": "Rua Nove De Julho 443, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "85398583-44fd-46c3-b5ea-0e086df62636",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "380d83ad-4b9f-4787-a35d-70f89550109b",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "950cc2ec-65eb-4228-b065-c9a851fe1c15",
+      "stop_name": "Rua Nove De Julho Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "24806c82-0b29-4233-b6c2-f44acec3da81",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "dd6c469b-e973-47f8-8a55-bc91df7e0414",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c37b4ddc-61f4-4fd7-a4dc-d4e0b596fa40",
+      "stop_name": "Rua Nove De Julho 1794, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "ad43444c-9592-4612-bdc8-a97efc5b49af",
+      "stop_name": "Rua Nove De Julho 2139, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "5029b71b-31f0-4ed1-9c50-4f8f6ae5fb9f",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 205, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e563d74a-00d5-475b-ba1d-753e78fb09eb",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 303, Araraquara - São Paulo, 14801-250, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4033187f-434f-46bd-bf2b-e461db5ebe79",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 812, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "1e60f751-db5d-42c4-af49-639d10a4b6b9",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 776, Araraquara - São Paulo, 14802-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "af99de2a-a6a3-4d75-b900-5530f83a31cc",
+      "stop_name": "Rua Diógenes Muniz Barreto 618, Araraquara - São Paulo, 14802-145, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e6a65371-8960-4ecb-82f7-9d80b453adfb",
+      "stop_name": "Rua Diógenes Muniz Barreto 992, Araraquara - São Paulo, 14802-145, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "ebe4f381-6aef-4924-a4e9-0f81cca1bb53",
+      "stop_name": "Rua Diógenes Muniz Barreto Araraquara - São Paulo, 14802-145, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "829e1740-92db-4b6d-b8a1-3b1a71e05455",
+      "stop_name": "Rua Maria Piedade Da Silva Nigro Araraquara - São Paulo, 14804, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "88e98880-9742-4a16-85c2-b7818675f175",
+      "stop_name": "Rua Maria Piedade Da Silva Nigro Araraquara - São Paulo, 14804, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "44af8490-4eed-447f-a391-4809b0b5c817",
+      "stop_name": "Rua Maria Piedade Da Silva Nigro Araraquara - São Paulo, 14804, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "73668328-335a-42eb-9ba4-7fb2d261d517",
+      "stop_name": "Avenida Deputado Mario Eugenio Araraquara - São Paulo, 14804, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e2c0a8b9-be8d-4cba-8495-7ba400e5fbc3",
+      "stop_name": "Avenida Deputado Federal Mário Eugênio 2g, Araraquara - São Paulo, 14810-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "2a43909f-9050-4dfd-8bc0-788d906718c2",
+      "stop_name": "Avenida Augusto Bernardi Araraquara - São Paulo, 14804-140, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4c4ba296-871d-416b-b372-6d797704da85",
+      "stop_name": "Avenida Augusto Bernardi 13, Araraquara - São Paulo, 14804-140, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "ad7ca66a-1907-4602-b813-5c15466b5c53",
+      "stop_name": "Rua Lino Morganti Araraquara - São Paulo, 14804-415, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "cee06cf2-7cd9-487a-8b14-0c8bf6462be2",
+      "stop_name": "Rua Lino Morganti Araraquara - São Paulo, 14804-415, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "f67f3956-a7d5-4afc-8f2e-88f9ff5af3be",
+      "stop_name": "Avenida Engenheiro Prudente Fernandes Monteiro Araraquara - São Paulo, 14804-092, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "89043836-1e86-4923-8fc3-da8811aaf1c0",
+      "stop_name": "Avenida Engenheiro Prudente Fernandes Monteiro Araraquara - São Paulo, 14804-092, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "7208feb9-cb96-4bed-93ca-22735b67d608",
+      "stop_name": "Avenida Engenheiro Prudente Fernandes Monteiro 472b, Araraquara - São Paulo, 14804-092, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "6b610694-4348-4cba-a616-9aead5f654a1",
+      "stop_name": "Rua Joao Batista Marchezi 1243, Araraquara - São Paulo, 14804-050, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "ae36f347-d6e5-42e1-bb7a-e0c090729a08",
+      "stop_name": "Avenida Engenheiro Prudente Fernandes Monteiro 1638a, Araraquara - São Paulo, 14804-092, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "40d88caf-16a5-4139-a21a-7d69f4a1e4a8",
+      "stop_name": "Avenida Carlos De Angeli 350, Araraquara - São Paulo, 14804-199, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "1ee859ea-a86a-4e02-8643-e59391f1a5b3",
+      "stop_name": "Rua Padre Roberto Landrell De Moura 48, Araraquara - São Paulo, 14804-075, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "0cb2f65b-4400-418f-842c-2f0ec0dbdeab",
+      "stop_name": "Rua Padre Roberto Landrell De Moura 48, Araraquara - São Paulo, 14804-075, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d2473d4a-233a-46b6-ac9a-435236a004af",
+      "stop_name": "Rua Ruy Chiossi 19, Araraquara - São Paulo, 14804-196, Brasil",
+      "schedule": []
+    }
+  ]
+}

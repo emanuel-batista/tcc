@@ -1,0 +1,78 @@
+{
+  "line_id": "2d711b16b0fd",
+  "num_linha": "VC01",
+  "headsign": "SANTANA / TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "0642727d-54ce-4eeb-8aa1-aef019116b18",
+      "stop_name": "Rua Dos Libaneses 2594, Araraquara - São Paulo, 14801-165, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e404ae65-920e-4f58-b89d-d0995753b5b8",
+      "stop_name": "Rua Dos Libaneses 2543, Araraquara - São Paulo, 14801-425, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b0dd13dd-c96d-4638-93cf-084c140c1aff",
+      "stop_name": "Rua Dos Libaneses 2212, Araraquara - São Paulo, 14801-425, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "329da6bd-dcfd-4162-a72c-a0acf1a1ffe8",
+      "stop_name": "Avenida Espanha 1515, Araraquara - São Paulo, 14801-130, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "fca322ef-0283-4e26-8845-e4c84508e7ca",
+      "stop_name": "Rua João Gurgel 2068, Araraquara - São Paulo, 14801-405, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e4daa524-825f-4d50-a060-d0c7cddc1e86",
+      "stop_name": "Avenida Espanha 1220, Araraquara - São Paulo, 14801-130, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "f8af94e4-ebf6-41b3-ae95-eeeac6de2852",
+      "stop_name": "Avenida José Bonifácio 1387, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "ebcf9f7b-c168-4834-b5b3-ddfe3c48c12b",
+      "stop_name": "Avenida José Bonifácio 928, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "9585a619-b9a3-45a2-a6a5-6ab54da83df5",
+      "stop_name": "Avenida José Bonifácio 715, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b06e7643-39b7-4ceb-8991-d4ec01b26b1f",
+      "stop_name": "Avenida José Bonifácio 639, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "030c7a2f-af94-4197-a071-2b7ce27002da",
+      "stop_name": "Avenida José Bonifácio 483, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "8e20bb96-61cd-4600-b594-7aee0a370e01",
+      "stop_name": "Rua São Bento 909, Araraquara - São Paulo, 14801-300, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "bb7c9b3f-ea7a-4444-bba9-cb85bf1698c1",
+      "stop_name": "Avenida Portugal 248, Araraquara - São Paulo, 14801-075, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": []
+    }
+  ]
+}

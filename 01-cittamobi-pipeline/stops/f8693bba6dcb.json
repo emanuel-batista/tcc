@@ -1,0 +1,128 @@
+{
+  "line_id": "f8693bba6dcb",
+  "num_linha": "VC14",
+  "headsign": "TERMINAL / MARKA",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "07:05",
+        "15:00",
+        "16:00",
+        "17:55"
+      ]
+    },
+    {
+      "stop_id": "e0397d56-d2ca-4987-bf8d-431450b2fc13",
+      "stop_name": "Rua Antônio Prado 144, Araraquara - São Paulo, 14801-270, Brasil",
+      "schedule": [
+        "07:06",
+        "15:01",
+        "16:01",
+        "17:56"
+      ]
+    },
+    {
+      "stop_id": "fe53486f-b75f-47bb-801e-939dbcc91009",
+      "stop_name": "Avenida Padre José Anchieta 470, Araraquara - São Paulo, 14807-000, Brasil",
+      "schedule": [
+        "07:08",
+        "15:03",
+        "16:03",
+        "17:58"
+      ]
+    },
+    {
+      "stop_id": "0a4d000f-eee5-419e-ba59-56477c14798a",
+      "stop_name": "Avenida Padre José Anchieta 1007, Araraquara - São Paulo, 14807-000, Brasil",
+      "schedule": [
+        "07:09",
+        "15:04",
+        "16:04",
+        "17:59"
+      ]
+    },
+    {
+      "stop_id": "1bf1205b-9d73-4149-8328-65db864df629",
+      "stop_name": "Avenida Padre José Anchieta 1508, Araraquara - São Paulo, 14807-000, Brasil",
+      "schedule": [
+        "07:10",
+        "15:05",
+        "16:05",
+        "18:00"
+      ]
+    },
+    {
+      "stop_id": "225c8d91-0524-47fa-9c8e-01b7320d205b",
+      "stop_name": "Avenida Padre José Anchieta 1625, Araraquara - São Paulo, 14807-000, Brasil",
+      "schedule": [
+        "07:10",
+        "15:05",
+        "16:05",
+        "18:00"
+      ]
+    },
+    {
+      "stop_id": "35fc5b9f-a201-43eb-8705-98c167f29dbd",
+      "stop_name": "Avenida Padre José Anchieta Araraquara - São Paulo, 14807-000, Brasil",
+      "schedule": [
+        "07:11",
+        "15:06",
+        "16:06",
+        "18:01"
+      ]
+    },
+    {
+      "stop_id": "60ecf0e0-22c5-42d5-ba23-6713dfe127c6",
+      "stop_name": "Avenida Francisco Carlos Merlos 2400, Araraquara - São Paulo, 14808-010, Brasil",
+      "schedule": [
+        "07:12",
+        "15:07",
+        "16:07",
+        "18:02"
+      ]
+    },
+    {
+      "stop_id": "1c1beab1-6a0c-47d5-83b0-0be15d6a9483",
+      "stop_name": "Avenida Francisco Carlos Merlos 3000, Araraquara - São Paulo, 14808-010, Brasil",
+      "schedule": [
+        "07:13",
+        "15:08",
+        "16:08",
+        "18:03"
+      ]
+    },
+    {
+      "stop_id": "575f7762-fa8e-4cbd-9e3f-a975da7f9571",
+      "stop_name": "Via De Acesso Engenheiro Ivo Najm 3800, Araraquara - São Paulo, 14808-159, Brasil",
+      "schedule": [
+        "07:14",
+        "15:09",
+        "16:09",
+        "18:04"
+      ]
+    },
+    {
+      "stop_id": "50a5ece2-0173-4620-b3e1-affe9b29c2cd",
+      "stop_name": "Via De Acesso Engenheiro Ivo Najm Araraquara - São Paulo, 14808-159, Brasil",
+      "schedule": [
+        "07:15",
+        "15:10",
+        "16:10",
+        "18:05"
+      ]
+    },
+    {
+      "stop_id": "d9e87a46-b22d-4c85-a771-51e6d7451e50",
+      "stop_name": "Rodovia Washington Luís, Araraquara - São Paulo, 14800-000, Brasil",
+      "schedule": [
+        "07:16",
+        "15:11",
+        "16:11",
+        "18:06"
+      ]
+    }
+  ]
+}

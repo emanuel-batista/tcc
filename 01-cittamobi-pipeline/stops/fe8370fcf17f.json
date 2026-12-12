@@ -1,0 +1,158 @@
+{
+  "line_id": "fe8370fcf17f",
+  "num_linha": "VC19",
+  "headsign": "VICTORIO DE SANTI DU/TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "c0a0d8d1-c7a6-4496-ac15-91c92fca5da2",
+      "stop_name": "Avenida Francisco Zavatti 88, Araraquara - São Paulo, 14808-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "f169051b-56de-46c0-a86d-d6bee2c2978d",
+      "stop_name": "Avenida Francisco Zavatti 88, Araraquara - São Paulo, 14808-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "aa0a6866-e9ef-4d5f-8a0d-bdd0a28c8e96",
+      "stop_name": "Avenida Francisco Zavatti 25, Araraquara - São Paulo, 14808-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "0e73ebb7-9dbe-42ee-a4e7-11552b6a27f5",
+      "stop_name": "Avenida Francisco Zavatti 606, Araraquara - São Paulo, 14808-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "cc68aa40-4390-4da3-9305-2f06ba54c8c6",
+      "stop_name": "Avenida Francisco Zavatti 701, Araraquara - São Paulo, 14808-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "6e8f3f46-5220-4380-a225-bf867b317c25",
+      "stop_name": "Avenida Francisco Zavatti Araraquara - São Paulo, 14808-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "8218f1b7-e9f2-44be-af7c-786aea3cdbb0",
+      "stop_name": "Rua Milton Falcoski Araraquara - São Paulo, 14808, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c92a0591-e9fc-471b-bc29-63d1f3cd7d34",
+      "stop_name": "Avenida Humberto Biagioni 60, Araraquara - São Paulo, 14808-397, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "fc68828e-72d1-4e45-bdb6-25bb1772b1f3",
+      "stop_name": "Rua Concheta Smirne Mendonça 265, Araraquara - São Paulo, 14808-404, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "872b911a-5a65-4b62-a8c3-8d7200ae8c61",
+      "stop_name": "Rua Lavíneo De Arruda Falcão Araraquara - São Paulo, 14808-390, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "6ff7aa6d-595a-46ca-92ed-0ed51300ad71",
+      "stop_name": "Rua Lavíneo De Arruda Falcão Araraquara - São Paulo, 14808-390, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "a3268736-7567-4c61-bed7-b148dc27110c",
+      "stop_name": "Avenida Gilbert Jules David Delort Araraquara - São Paulo, 14808, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "cb24121c-8e51-49e3-9e4a-592f1fa83885",
+      "stop_name": "Rua Lavíneo De Arruda Falcão 784, Araraquara - São Paulo, 14808-390, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e513eb67-4ed1-4ea7-93b9-5791eaecb8ba",
+      "stop_name": "Rua Bruno Ópice Júnior 720, Araraquara - São Paulo, 14808-378, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "64931b03-9542-4894-a1e5-158bb93458a7",
+      "stop_name": "Avenida Celso Pereira Barbosa 895, Araraquara - São Paulo, 14808-372, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "def4544e-1d90-40b4-a87c-cc2bbf997d50",
+      "stop_name": "Avenida Mário Barbugli Araraquara - São Paulo, 14808-378, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "f8fea263-2f41-4aea-84ad-e0099f8b919c",
+      "stop_name": "Avenida Mário Barbugli Araraquara - São Paulo, 14808-378, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "1c0e2459-6b6d-41af-8e8a-1dbfe9e66555",
+      "stop_name": "Rua Luiz Soler 484, Araraquara - São Paulo, 14808-368, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "404af839-1f3b-4b6e-83d4-729f574fbb6e",
+      "stop_name": "Rua Luiz Soler 484, Araraquara - São Paulo, 14808-368, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e5e3f487-af43-42de-b74c-ff1169909f30",
+      "stop_name": "Rua Luiz Soler 484, Araraquara - São Paulo, 14808-368, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "aedbcfdd-02b4-4a4d-aa8e-f7b9fdba4049",
+      "stop_name": "Rua Benevenuto Colombo 337, Araraquara - São Paulo, 14807-258, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "5ee77169-c77a-419c-b284-eeeed07dc9f3",
+      "stop_name": "Rua Benevenuto Colombo 259, Araraquara - São Paulo, 14807-258, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "a79aaf33-59c0-4495-93ed-c72bc1cf5aa5",
+      "stop_name": "Avenida Papa João Xxiii 981, Araraquara - São Paulo, 14807-194, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "f026a612-979e-4584-b215-c9cd04595738",
+      "stop_name": "Avenida Papa João Xxiii 715, Araraquara - São Paulo, 14807-194, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "42eb81b7-d2be-4629-b81b-c228c25433e1",
+      "stop_name": "Avenida Alberto Santos Dumont 686, Araraquara - São Paulo, 14807-230, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "911c697d-d36d-4221-a6ed-ff50389fbd37",
+      "stop_name": "Avenida Alberto Santos Dumont 296, Araraquara - São Paulo, 14807-230, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b726e5ae-9280-49ee-aaa7-54bcf651a7c7",
+      "stop_name": "Avenida Padre José Anchieta 881, Araraquara - São Paulo, 14807-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "2ee4d020-dfbd-4098-84c8-4e2f2d2f7ccf",
+      "stop_name": "Avenida Padre José Anchieta 470, Araraquara - São Paulo, 14807-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "05735a66-54d2-4b74-9158-642d78183561",
+      "stop_name": "Avenida Padre José Anchieta 427, Araraquara - São Paulo, 14807-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e0397d56-d2ca-4987-bf8d-431450b2fc13",
+      "stop_name": "Rua Antônio Prado 144, Araraquara - São Paulo, 14801-270, Brasil",
+      "schedule": []
+    }
+  ]
+}

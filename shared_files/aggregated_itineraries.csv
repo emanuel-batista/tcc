@@ -1,0 +1,1293 @@
+route_id,route_name,direction,street_sequence,street_name
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),1,&nbsp;Rua Dr. Amauri Pinto de Castro Monteiro
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),2,Av. Fernando Ferraz de Mendon&ccedil;a
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),3,Rua Bento Teixeira
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),4,Rua&nbsp;Louren&ccedil;o Rolfsen
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),5,Avenida Jos&eacute; Pazzeto
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),6,Rua&nbsp;Pedro Larocca
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),7,Avenida Domingos Ferrari J&uacute;nior
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),8,Rua&nbsp;Dr. Amaury Pinto de Castro Monteiro
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),9,Avenida Rafael Medina
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),10,Av. Roberto de Jesus Affonso
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),11,Avenida Eng&ordm; Camilo Dinucci
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),12,Avenida Padre Jos&eacute; de Anchieta
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),13,Rua&nbsp;Ant&ocirc;nio Prado
+122,IGUATEMI / CECAP,D. IGUATEMI / TERMINAL (AV S&Atilde;O PAULO),14,Avenida S&atilde;o Paulo(Terminal).
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,1,&nbsp;Avenida Portugal(Terminal)
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,2,&nbsp; Rua&nbsp;Ant&ocirc;nio Prado
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,3,Avenida Padre Jos&eacute; de Anchieta
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,4,Avenida Eng&ordm;. Camilo Dinucci
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,5,Avenida Roberto de Jesus Afonso
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,6,Rua Major Ant&ocirc;nio do Amaral Bravati
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,7,Av. Badia Miguel Saba
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,8,Rua Sav&eacute;ria Lia Rolfsen
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,9,Avenida Miguel Bucalem
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,10,Rua Rom&atilde;o Bonner
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,11,Pra&ccedil;a Memorial da Liberdade
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,12,Avenida Jorge Miguel Saba
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,13,Av. Fracisco Savatti
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,14,Rua&nbsp;Pedro Jos&eacute; Laroca(Ponto Final)
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,15,Avenida&nbsp;Badia Miguel Saba
+122,IGUATEMI / CECAP,TERMINAL (AV PORTUGAL) / JD IGUATEMI,16,Rua Dr. Amauri Pinto de Castro Monteiro (Ponto Final).
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,1,Avenida Maria Ant&ocirc;nia Camargo de Oliveira
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,2,Rua Nove de Julho
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,3,Avenida Brasil
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,4,Rua Gon&ccedil;alves Dias
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,5,Avenida Dom Pedro II
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,6,Rua Maria Janasi Biagioni
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,7,Avenida 7 de Setembro
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,8,Avenida Presidente Vargas
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,9,Rua Hugo Negrini
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,10,Avenida Sorocaba
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,11,Avenida Prof. Francisco Degni
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,12,Avenida Alberto Toloi
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,13,Estrada Ab&iacute;lio Augusto Corr&ecirc;a
+123,ASSENTAMENTO BELA VISTA,CENTRO / BELA VISTA,14,Assentamento Bela Vista.
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,1,Estrada Ab&iacute;lio Augusto Corr&ecirc;a
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,2,Avenida Prof. Francisco Degni
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,3,Rua Alto Gar&ccedil;as
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,4,Avenida Luiz de Cam&otilde;es
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,5,Avenida M&aacute;rio Ybarra de Almeida
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,6,Rua Castro Alves
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,7,Avenida Quinze de Novembro
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,8,Rua Nove de Julho
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,9,Avenida Portugal
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,10,TCI
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,11,Ant&ocirc;nio&nbsp;Prado
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,12,Avenida Sete de Setembro
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,13,Avenida Janasi Biagioni
+123,ASSENTAMENTO BELA VISTA,BELA VISTA/CENTRO,14,Avenida Maria Ant&ocirc;nio Camargo de Oliveira.
+124,ATACADÃO,TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O,1,Avenida Portugal
+124,ATACADÃO,TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O,2,Rua Ant&ocirc;nio Prado
+124,ATACADÃO,TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O,3,Avenida Sete de Setembro
+124,ATACADÃO,TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O,4,Avenida Maria Janasi Biagioni
+124,ATACADÃO,TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O,5,Avenida Maria Ant&ocirc;nio Camargo de Oliveira
+124,ATACADÃO,TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O,6,Avenida Ant&ocirc;nio Nigro Sobrinho
+124,ATACADÃO,TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O,7,Rua Luiz Mauri
+124,ATACADÃO,TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O,8,Rua Domingos Zanin (SACHS)
+124,ATACADÃO,TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O,9,Rodovia Ant&ocirc;nio Machado Sant&rsquo;Ana
+124,ATACADÃO,TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O,10,Rua dos Ip&ecirc;s (Ponto final)
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),1,Rua dos Ip&ecirc;s
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),2,Avenida Aroeira
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),3,&nbsp;CERVEJARIA HEINEKEN
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),4,Avenida Aroeira
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),5,Rua Domingos Zanin
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),6,Avenida Ant&ocirc;nio Zanin
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),7,Rua Luiz Mauri
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),8,Rua Carlos Gomes
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),9,Avenida J&uacute;lio Ursulino Pedroso (RODOVI&Aacute;RIA)
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),10,Rua Volunt&aacute;rios da P&aacute;tria
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),11,Avenida Maria Ant&ocirc;nio Camargo de Oliveira
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),12,Rua Nove de Julho
+124,ATACADÃO,ATACAD&Atilde;O / TERMINAL (AV PORTUGAL),13,Avenida Portugal (Terminal)
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),1,Rua Jos&eacute; F. da Silva
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),2,&nbsp;Avenida Adelaide Ferraz de Carvalho
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),3,Rua Jos&eacute; A. de Souza C&oacute;es
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),4,Avenida Maria Luiza Baschix
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),5,Rua Sebasti&atilde;o Lemos da Cruz
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),6,Avenida Ant&ocirc;nio Baldassari
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),7,Rua Jo&atilde;o Silveira
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),8,Avenida Est de Ferro Araraquara
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),9,Avenida Ant&ocirc;nio Orlando
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),10,Avenida Armando Garlippe
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),11,Avenida Jo&atilde;o Martins Nogueira
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),12,Rua La&eacute;rcio de Araujo
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),13,Rua Fortunato Bressan
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),14,Avenida Alameda Paulista
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),15,Avenida Luiz Alberto
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),16,Rua Dr Emilio Ribas
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),17,Avenida Jos&eacute; Parisi
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),18,Avenida Maria Antonia C. de Oliveira (UPA)
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),19,Alameda Rogerio Pinto Ferraz
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),20,Avenida Bento de Abreu
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),21,Rua S&atilde;o Bento
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),22,Avenida Portugal
+125,BIAGIONI (Via UPA Central),BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO),23,Avenida S&atilde;o Paulo (Terminal).
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,1,Avenida S&atilde;o Paulo
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,2,Rua 9 de Julho
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,3,Avenida Jos&eacute; Bonif&aacute;cio
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,4,Rua Carvalho Filho
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,5,Avenida La Salle
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,6,Alameda Rog&eacute;rio P. Ferraz
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,7,Rua Am&eacute;rico Brasiliense (UPA)
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,8,Avenida Maria Antonia C. de Oliveira
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,9,Alameda Paulista
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,10,Avenida Fortunato Bressan
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,11,Rua La&eacute;rcio Ara&uacute;jo
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,12,Avenida Jo&atilde;o Martins Nogueira
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,13,Rua Armando Garlipe
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,14,Rua Antonio Orlando
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,15,Avenida Estrada de Ferro Araraquara
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,16,Rua Sebasti&atilde;o Lemos da Cruz
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,17,Avenida Maria Luiza Baschix
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,18,Avenida Manoel Marques de Jesus
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,19,Rua Edgar Pinto Machado
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,20,Avenida Jos&eacute; Roberto Fabiano
+125,BIAGIONI (Via UPA Central),TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI,21,Rua Jos&eacute; F. da Silva&nbsp;(Ponto final).
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA,1,Avenida S&atilde;o Paulo
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA,2,Rua 9 de Julho
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA,3,Avenida Bento de Abreu
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA,4,Rua Napole&atilde;o Selmi Dei
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA,5,Rua Jos&eacute; Barbieri Neto
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA,6,Vicinal Graciano R. Afonso
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA,7,Avenida Nilo Rodrigues da Silva
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA,8,&nbsp;Bueno de Andrada (Ponto final)
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),1,Avenida Nilo Rodrigues da Silva
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),2,Vicinal Graciano R. Afonso
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),3,Rua Jos&eacute; Barbieri Neto
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),4,Avenida Orlando Schitini
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),5,Rua Dr. Jos&eacute; Augusto A. Botelho
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),6,Avenida Alfeu Gon&ccedil;alves Belchior
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),7,Rua Janu&aacute;rio de Freitas Jesus
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),8,Avenida Orlando Schitini
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),9,Rua Jos&eacute; Barbieri Neto
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),10,Rua Napole&atilde;o Selmi Dei
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),11,Avenida Bento de Abreu
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),12,Rua S&atilde;o Bento
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),13,Avenida Portugal (Terminal)&nbsp;
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),1,Avenida S&atilde;o Paulo
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),2,Rua 9 de Julho
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),3,Avenida Bento de Abreu
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),4,Rua Napole&atilde;o Selmi Dei
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),5,Rua Jos&eacute; Barbieri Neto
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),6,Avenida Antonio Carvalho Neto
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),7,Rua Pedro Arroyo
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),8,Avenida Clarice Caratti Pagliarini
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),9,Rua Darvis Bassi
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),10,Rua Luis Lavitolla
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),11,Rua Florentino Blundi
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),12,Avenida Mauricio B. Girasol
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),13,Rua Vereador Mario Ananias
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),14,Estrada Municipal at&eacute; sair na Rotat&oacute;ria Barbanti Neto seguindo pela Vicinal Graciano
+126,BUENO (Via Chácara Flora),TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO),15,Rua Afonso at&eacute; Bueno de Andrada pela Avenida Nilo Rodrigues da Silva (Ponto final)
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),1,Avenida Nilo Rodrigues
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),2,Vicinal Graciano R. Afonso
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),3,Rua Jose Barbieri Neto
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),4,Avenida Orlando Schitini (Maria Luiza)
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),5,Rua Dr. Jos&eacute; Augusto A. Botelho
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),6,Avenida Alfeu Gon&ccedil;alves Belchior
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),7,Rua Janu&aacute;rio de Freitas Jesus
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),8,Avenida Orlando Schitini
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),9,Rua Jos&eacute; Barbieri Neto
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),10,Rua Napole&atilde;o Selmi Dei
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),11,Avenida Bento de Abreu
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),12,Rua S&atilde;o Bento
+126,BUENO (Via Chácara Flora),BUENO DE ANDRADA / TERMINAL (AV PORTUGAL),13,Avenida Portugal (Terminal)
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),1,IESA
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),2,Avenida Homero Nigro
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),3,Avenida Emilia Beraldo dos Santos
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),4,Alameda Mario Cavalari
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),5,Avenida Emilia Beraldo dos Santos
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),6,Avenida Marginal Manoel de Abreu
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),7,Avenida Pedro Galeazzi
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),8,Rua Mauricio Galli
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),9,Avenida Luiz Alberto
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),10,Rua Napole&atilde;o Selmi Dei
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),11,Avenida Bento de Abreu
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),12,Rua S&atilde;o Bento
+134,DISTRITO INDUSTRIAL III,DISTRITO INDUSTRIAL III / TERMINAL (AV PORTUGAL),13,Avenida Portugal (Terminal).
+134,DISTRITO INDUSTRIAL III,TERMINAL (AV S&Atilde;O PAULO) / DISTRITO INDUSTRIAL III,1,Avenida S&atilde;o Paulo
+134,DISTRITO INDUSTRIAL III,TERMINAL (AV S&Atilde;O PAULO) / DISTRITO INDUSTRIAL III,2,Rua 9 de Julho
+134,DISTRITO INDUSTRIAL III,TERMINAL (AV S&Atilde;O PAULO) / DISTRITO INDUSTRIAL III,3,Avenida Bento de Abreu
+134,DISTRITO INDUSTRIAL III,TERMINAL (AV S&Atilde;O PAULO) / DISTRITO INDUSTRIAL III,4,Rua Domingos Barbieri
+134,DISTRITO INDUSTRIAL III,TERMINAL (AV S&Atilde;O PAULO) / DISTRITO INDUSTRIAL III,5,Avenida Queiroz Filho
+134,DISTRITO INDUSTRIAL III,TERMINAL (AV S&Atilde;O PAULO) / DISTRITO INDUSTRIAL III,6,Rua Manoel de Abreu
+134,DISTRITO INDUSTRIAL III,TERMINAL (AV S&Atilde;O PAULO) / DISTRITO INDUSTRIAL III,7,Avenida Homero Nigro
+134,DISTRITO INDUSTRIAL III,TERMINAL (AV S&Atilde;O PAULO) / DISTRITO INDUSTRIAL III,8,IESA (Ponto final)
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),1,Avenida Ant&ocirc;nio Martiniano de Oliveira
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),2,Rua Paulo Geraldo de Mori
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),3,Rua&nbsp;Ant&ocirc;nio Cavallari
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),4,Rua&nbsp;L&uacute;cia D&acute;Angelo
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),5,Avenida Rivadavia Autullo
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),6,Avenida Jos&eacute; Fioravanti Borchi
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),7,Avenida Alberto Santos Dumont
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),8,Rua Argemiro Gon&ccedil;alves da Rocha
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),9,Rua Geraldo&nbsp;Campos Penteado
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),10,Rua Jos&eacute; Carmona
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),11,Avenida Catarina Succini Bocucci
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),12,Rua Benedito de Arruda Falc&atilde;o
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),13,Rua Jos&eacute; Correa da Silva
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),14,Avenida Alfredo Gabriel Haddad
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),15,Rua Paulo Elias Ant&ocirc;nio
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),16,Avenida Alberto Santos Dumont
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),17,Rua Raul de Oliveira&nbsp;Bueno
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),18,Avenida Nassif Damus
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),19,Rua Matheus de N&oacute;bile
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),20,Avenida Padre Manoel da N&oacute;brega
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),21,Pra&ccedil;a Pedro Cruz
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),22,&nbsp;Rua Ant&ocirc;nio Prado
+135,DUMONT,DUMONT / TERMINAL (AV S&Atilde;O PAULO),23,Avenida S&atilde;o Paulo (Terminal).
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,1,Avenida Portugal
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,2,Rua&nbsp;Ant&ocirc;nio Prado
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,3,Avenida Padre Jos&eacute; de Anchieta
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,4,Rua Padre Manoel da N&oacute;brega
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,5,Rua Matheus de N&oacute;bile
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,6,Avenida Nassif Damus
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,7,Rua Raul de Oliveira&nbsp;Bueno
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,8,Avenida Alberto Santos Dumont
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,9,Rua Paulo Elias Ant&ocirc;nio
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,10,Avenida Alfredo Gabriel Haddad
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,11,Rua Jos&eacute; Correa&nbsp;da Silva
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,12,Avenida Benedito de Arruda Falc&atilde;o
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,13,Avenida Catarina Bocucci
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,14,Rua Jos&eacute; Carmona
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,15,Rua Geraldo&nbsp;Campos Penteado
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,16,Avenida Alberto Santos Dumont
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,17,Avenida Jo&atilde;o Pierini
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,18,Rua Lucia D&acute;Angelo
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,19,Rua Ant&ocirc;nio Cavallari
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,20,Avenida Celso Pereira Barbosa
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,21,Rua Bruno &Oacute;pice Junior
+135,DUMONT,TERMINAL (AV PORTUGAL) / DUMONT,22,Avenida Ant&ocirc;nio Martiniano de Oliveira (Ponto final).
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,1,Avenida Portugal
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,2,Rua Ant&ocirc;nio Prado
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,3,Avenida Padre Jos&eacute; de Anchieta
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,4,Avenida Alberto Santos Dumont
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,5,Rua Papa Paulo VI
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,6,Avenida Papa Pio X
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,7,Rua Adalgiza Delbon Micheti
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,8,Avenida Alfredo Gabriel Haddad
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,9,Avenida.Papa Paulo VI
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,10,Avenida Joaquim Fazolaro
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,11,Rua Luiz Soler
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,12,Avenida Cairbar Schutel
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,13,Rua M&aacute;rio Barbugli
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,14,Avenida Celso Pereira Barbosa
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,15,Rua Paulo Geraldo de Mori
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,16,Avenida Benedito Aquino
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,17,Avenida Alberto Santos Dumont
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,18,Rua Jos&eacute; Fioravanti Borchi
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,19,Avenida Ant&ocirc;nio Cavallari
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,20,Avenida Celso Pereira Barbosa
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,21,Rua Geraldo Petitto
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,22,Avenida Orlando Jayme Donato
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,23,&nbsp;Rua Lav&iacute;nio de Arruda Falc&atilde;o
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,24,Avenida Humberto Biagioni
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,25,Avenida Moacir Berwerte
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,26,Rua Milton Falcoski
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,27,Avenida Francisco Zavatti
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,28,Rua Dr. Jabwiga Niedzielskde
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,29,Rua&nbsp;Ant&ocirc;nio Pedroso Pimentel
+135,DUMONT,TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT,30,Avenida Francisco Zavatti (Ponto final).
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),1,Campus Unesp
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),2,Avenida Alberto Toloi
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),3,Avenida Prof&deg; Francisco Degni
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),4,Avenida Hugo Negrini
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),5,Avenida Sorocaba
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),6,&nbsp;Avenida Luiz de Cam&otilde;es
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),7,Avenida do Estado
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),8,&nbsp;Avenida Presidente Vargas
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),9,Rua Hugo Negrini
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),10,Avenida It&aacute;polis
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),11,Rua Eng Jos&eacute; Barbugli
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),12,&nbsp;Avenida Luiz Vaz de Cam&otilde;es
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),13,Avenida Mario Ybarra de Almeida
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),14,Rua Castro Alves
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),15,Avenida XV de Novembro
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),16,Rua It&aacute;lia
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),17,Avenida Jos&eacute; Bonif&aacute;cio
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),18,Rua S&atilde;o Bento
+136,CAMPUS VIA CAMPUS VILLE,CAMPUS / TERMINAL (AV PORTUGAL),19,Avenida Portugal (Terminal).
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,1,Avenida S&atilde;o Paulo
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,2,Rua 9 de Julho
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,3,Avenida Barroso
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,4,Rua Expedicion&aacute;rios do Brasil
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,5,Avenida 7 de Setembro
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,6,Avenida Presidente Vargas
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,7,Rua Lilia Eliza Eberli Lupo
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,8,Avenida do Estado
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,9,Avenida Luiz Vaz de Cam&otilde;es
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,10,Avenida Prof&ordm; Francisco Degni
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,11,Avenida Alberto Toloi
+136,CAMPUS VIA CAMPUS VILLE,TERMINAL (AV S&Atilde;O PAULO) / CAMPUS,12,Campus Unesp (Ponto final).
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),1,CTA
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),2,Rua&nbsp;Domingos Barbieri
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),3,Avenida Luiz Alberto
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),4,Alameda Paulista
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),5,Rua Joaquim Vieira dos Santos
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),6,Rua&nbsp;Par&aacute;
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),7,Avenida Jo&atilde;o Batista de Oliveira
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),8,Alameda Paulista
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),9,&nbsp;Avenida Dr. Leite de Moraes
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),10,Rua&nbsp;Padre Luciano
+137,FONTE / ALTOS DA VILA XAVIER,FONTE (ALTOS DA VILA) / TERMINAL (AV S&Atilde;O PAULO),11,Avenida S&atilde;o Paulo (Terminal).
+137,FONTE / ALTOS DA VILA XAVIER,TERMINAL (AV S&Atilde;OPAULO) / FONTE (ALTOS DA VILA),1,Avenida S&atilde;o Paulo
+137,FONTE / ALTOS DA VILA XAVIER,TERMINAL (AV S&Atilde;OPAULO) / FONTE (ALTOS DA VILA),2,Rua 9 de Julho
+137,FONTE / ALTOS DA VILA XAVIER,TERMINAL (AV S&Atilde;OPAULO) / FONTE (ALTOS DA VILA),3,Avenida Bento de Abreu
+137,FONTE / ALTOS DA VILA XAVIER,TERMINAL (AV S&Atilde;OPAULO) / FONTE (ALTOS DA VILA),4,&nbsp;CTA (Ponto Final)
+137,FONTE / ALTOS DA VILA XAVIER,Aten&ccedil;&atilde;o,1,Aos Domingos e Feriados
+137,FONTE / ALTOS DA VILA XAVIER,Aten&ccedil;&atilde;o,2,al&eacute;m da Linha do Biagioni
+137,FONTE / ALTOS DA VILA XAVIER,Aten&ccedil;&atilde;o,3,a Linha do Fonte/Altos da Vila Xavier tamb&eacute;m ir&aacute; realizar o atendimento a UPA.
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),1,Avenida Octaviano de Arruda Campos&nbsp;(SESI)
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),2,Rua dos Bombeiros
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),3,Avenida Adelaide Ferraz de Carvalho
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),4,Rua Ant&ocirc;nio Rodrigues de Carvalho
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),5,Avenida Armando Biagione
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),6,Rua dos Bombeiros
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),7,Avenida Estrada de Ferro
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),8,Alameda Paulista
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),9,Avenida Luiz Alberto
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),10,Rua Napole&atilde;o Selmi Dei
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),11,Avenida Bento de Abreu
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),12,Rua S&atilde;o Bento
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL),13,Avenida Portugal (Terminal).
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),TERMINAL (AV PORTUGAL) / JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI),1,Avenida Portugal
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),TERMINAL (AV PORTUGAL) / JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI),2,Rua Ant&ocirc;nio Prado
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),TERMINAL (AV PORTUGAL) / JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI),3,Avenida Santo Ant&ocirc;nio
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),TERMINAL (AV PORTUGAL) / JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI),4,Avenida Jo&atilde;o Batista de Oliveira
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),TERMINAL (AV PORTUGAL) / JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI),5,Rua Par&aacute;
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),TERMINAL (AV PORTUGAL) / JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI),6,Avenida Rio de janeiro
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),TERMINAL (AV PORTUGAL) / JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI),7,Alameda Paulista
+138,FONTE / JD DAS ESTAÇÕES (Via SESI),TERMINAL (AV PORTUGAL) / JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI),8,Avenida Octaviano de Arruda Campos (Ponto final).
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),1,&nbsp;Via de Acesso Abdo Najm
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),2,Avenida Jo&atilde;o Batista de Oliveira
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),3,Alameda Paulista
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),4,Avenida Dr. Leite de Moraes
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),5,Rua Padre Luciano
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),6,Avenida S&atilde;o Paulo (Terminal).
+139,FUNDAÇÃO CASA / CR,TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA,1,&nbsp;Avenida Portugal
+139,FUNDAÇÃO CASA / CR,TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA,2,Rua Ant&ocirc;nio Prado
+139,FUNDAÇÃO CASA / CR,TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA,3,Avenida Santo Ant&ocirc;nio
+139,FUNDAÇÃO CASA / CR,TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA,4,Avenida Jo&atilde;o Batista de Oliveira
+139,FUNDAÇÃO CASA / CR,TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA,5,Via de Acesso Abdo Najm
+139,FUNDAÇÃO CASA / CR,TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA,6,Rua Pedro Sanches Alcar&aacute;s
+139,FUNDAÇÃO CASA / CR,TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA,7,Avenida Hor&aacute;cio Campus Martinez
+139,FUNDAÇÃO CASA / CR,TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA,8,Rua Alcides de Lorenzo
+139,FUNDAÇÃO CASA / CR,TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA,9,Avenida Jos&eacute; Gorla
+139,FUNDAÇÃO CASA / CR,TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA,10,Funda&ccedil;&atilde;o Casa.
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / CR,1,&nbsp;Avenida Jos&eacute; Gorla
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / CR,2,RuaAlides de Lorenzo
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / CR,3,Avenida Hor&aacute;cio Campos Martinez
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / CR,4,Rua Pedro Sanches Alcar&aacute;s
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / CR,5,Avenida Sem Nome
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / CR,6,CR.
+139,FUNDAÇÃO CASA / CR,CR / FUNDA&Ccedil;&Atilde;O CASA,1,&nbsp;Avenida Sem Nome
+139,FUNDAÇÃO CASA / CR,CR / FUNDA&Ccedil;&Atilde;O CASA,2,Rua Pedro Sanches Alcar&aacute;s
+139,FUNDAÇÃO CASA / CR,CR / FUNDA&Ccedil;&Atilde;O CASA,3,Avenida Hor&aacute;cio Campos Martinez
+139,FUNDAÇÃO CASA / CR,CR / FUNDA&Ccedil;&Atilde;O CASA,4,Rua Alcides de Lorenzo
+139,FUNDAÇÃO CASA / CR,CR / FUNDA&Ccedil;&Atilde;O CASA,5,Avenida Jos&eacute; Gorla
+139,FUNDAÇÃO CASA / CR,CR / FUNDA&Ccedil;&Atilde;O CASA,6,Funda&ccedil;&atilde;o Casa.
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),1,&nbsp;Avenida Jos&eacute; Gorla
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),2,Rua Alcides de Lorenzo
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),3,Avenida Horacio Campos Martinez
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),4,Rua Pedro Sanches Alcar&aacute;s
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),5,Via de Acesso Abdo Najm
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),6,Avenida Jo&atilde;o Batista de Oliveira
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),7,Alameda Paulista
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),8,Avenida Dr. Leite de Moraes
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),9,Rua Padre Luciano
+139,FUNDAÇÃO CASA / CR,FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO),10,Avenida S&atilde;o Paulo (Terminal).
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),1,Avenida Santa Catarina
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),2,Avenida Prof&ordm; Bras&iacute;lia Ladeira do Amaral
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),3,Avenida Maria Antonieta de Campos Faria
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),4,Rua S&atilde;o Jos&eacute; do Rio Preto
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),5,Avenida Jos&eacute; de Anchieta Bueno Lopes
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),6,Avenida Armando Fedato
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),7,Avenida Rio de Janeiro
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),8,Rua Mato Grosso
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),9,Avenida Guanabara
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),10,Rua dos Estados
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),11,Avenida Para&iacute;ba
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),12,Rua Piau&iacute;
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),13,Rua Benedicto Oliveira Cavalheiro
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),14,Avenida Bento Toledo Pizza
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),15,Rua Gen&eacute;sio Schiavinato
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),16,Avenida Jos&eacute; Basile
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),17,Rua Nhonh&ocirc; Magalh&atilde;es
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),18,Avenida Raja Cury
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),19,Rua Cl&oacute;vis Braga Pinto Ferraz
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),20,Avenida M&aacute;rio Zampieri
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),21,Rua Bahia
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),22,Avenida Juli&atilde;o Caramuru
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),23,Rua Bento de Barros
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),24,Avenida Ipiranga
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),25,Rua Dr. Ant&ocirc;nio Picaroni
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),26,Avenida Dr. Leite de Morais
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),27,Rua Padre Luciano
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),28,Avenida Santo Ant&ocirc;nio
+140,MORUMBI (Via Áster)/ GRAMADO,GRAMADO/ TERMINAL (AV. S&Atilde;O PAULO),29,Avenida S&atilde;o Paulo (Terminal).
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI,1,Avenida S&atilde;o Paulo
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI,2,Rua 9 de Julho
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI,3,Avenida Barroso
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI,4,Rua Silvio de Jorge
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI,5,Avenida Edmundo Lupo
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI,6,Rua Dr. Euclides da Cunha Viana
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI,7,Rua Gavi&atilde;o Peixoto
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI,8,Avenida Alfredo Coelho de Oliveira
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL&nbsp;(AV S&Atilde;O PAULO) / MORUMBI,9,Rua Gavi&atilde;o Peixoto&nbsp;(Ponto final).
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,1,Avenida S&atilde;o Paulo
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,2,Rua 9 de Julho
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,3,Avenida Barroso
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,4,Rua Silvio de Jorge
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,5,Avenida Edmundo Lupo
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,6,Rua Dr. Euclides da Cunha Viana
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,7,Rua H&eacute;lio Morganti
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,8,Avenida Dorothy Thereza de Queiroz Cardoso
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,9,Avenida Maria L&uacute;cia Cabrera
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,10,Rua H&eacute;lio Morganti
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,11,Avenida Dom Bosco
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,12,Rua Samuel Brasil Bueno
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,13,Avenida Alfredo Coelho de Oliveira
+140,MORUMBI (Via Áster)/ GRAMADO,ATENDIMENTO AO &Aacute;STER,14,Rua Gavi&atilde;o Peixoto.
+140,MORUMBI (Via Áster)/ GRAMADO,MORUMBI/TERMINAL&nbsp;(AV PORTUGAL),1,Rua Gavi&atilde;o Peixoto
+140,MORUMBI (Via Áster)/ GRAMADO,MORUMBI/TERMINAL&nbsp;(AV PORTUGAL),2,Avenida Martinho Gerhard Rolfsen
+140,MORUMBI (Via Áster)/ GRAMADO,MORUMBI/TERMINAL&nbsp;(AV PORTUGAL),3,Rua Victor Lacorte
+140,MORUMBI (Via Áster)/ GRAMADO,MORUMBI/TERMINAL&nbsp;(AV PORTUGAL),4,Avenida Brasil
+140,MORUMBI (Via Áster)/ GRAMADO,MORUMBI/TERMINAL&nbsp;(AV PORTUGAL),5,Rua Castro Alves
+140,MORUMBI (Via Áster)/ GRAMADO,MORUMBI/TERMINAL&nbsp;(AV PORTUGAL),6,Rua. Jos&eacute; Bonif&aacute;cio
+140,MORUMBI (Via Áster)/ GRAMADO,MORUMBI/TERMINAL&nbsp;(AV PORTUGAL),7,Rua S&atilde;o Bento
+140,MORUMBI (Via Áster)/ GRAMADO,MORUMBI/TERMINAL&nbsp;(AV PORTUGAL),8,Avenida Portugal
+140,MORUMBI (Via Áster)/ GRAMADO,MORUMBI/TERMINAL&nbsp;(AV PORTUGAL),9,(Terminal).
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,1,Avenida Portugal
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,2,Rua Ant&ocirc;nio Prado
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,3,Avenida Santo Ant&ocirc;nio
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,4,Rua Treze de Maio
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,5,Avenida Juli&atilde;o Caramuru
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,6,Rua Padre Francisco Manoel Malaquias
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,7,Avenida S&atilde;o Francisco Xavier
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,8,Rua Bahia
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,9,Avenida Mario Zampieri
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,10,Rua Cl&oacute;vis Braga P. Ferraz
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,11,Avenida Gabriel Martins Y Martins
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,12,Rua Nhonho Magalh&atilde;es
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,13,Avenida Jos&eacute; Basile
+140,MORUMBI (Via Áster)/ GRAMADO,TERMINAL (AV PORTUGAL) / GRAMADO,14,Rua Gen&eacute;sio Schiavinato&nbsp;(Obs.
+142,IMPERADOR,IMPERADOR / TERMINAL (AV PORTUGAL),1,Avenida Carlos Bersanetti
+142,IMPERADOR,IMPERADOR / TERMINAL (AV PORTUGAL),2,Rua Maur&iacute;cio Galli
+142,IMPERADOR,IMPERADOR / TERMINAL (AV PORTUGAL),3,Avenida Luiz Alberto
+142,IMPERADOR,IMPERADOR / TERMINAL (AV PORTUGAL),4,Rua Napole&atilde;o Selmi Dei
+142,IMPERADOR,IMPERADOR / TERMINAL (AV PORTUGAL),5,Avenida Bento de Abreu
+142,IMPERADOR,IMPERADOR / TERMINAL (AV PORTUGAL),6,Rua S&atilde;o Bento
+142,IMPERADOR,IMPERADOR / TERMINAL (AV PORTUGAL),7,Avenida Portugal (Terminal).
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,1,Avenida S&atilde;o Paulo
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,2,Rua 9 de Julho
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,3,Avenida Bento de Abreu
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,4,Rua Domingos Barbieri
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,5,Avenida Queiroz Filho
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,6,Rua Maur&iacute;cio Galli
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,7,Avenida Raimundo de Paula e Silva
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,8,Rua Dr. Nestor Goulart Reis
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,9,Avenida Dr. Miguel Couto
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,10,Rua Ant&ocirc;nio Morgonari
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,11,Rua Ant&ocirc;nio Peccin Filho
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,12,Rua Mondo Arquimedes Luppi
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,13,Avenida Olivia Crocce
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,14,Rua Primo Torquato
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,15,Avenida Prof&ordm; Lysanias de Oliveira Campos
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,16,Rua Porf&iacute;rio Marques Andrade
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,17,Avenida Carlos Jos&eacute; Dias do Nascimento
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,18,Rua Anunciato Rossi
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,19,Avenida Wilson Bertoni Camargo
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,20,Rua Salvador Suraci
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,21,Avenida Domingos Carneseca
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,22,Rua Tenente Jos&eacute; Vicente de Paula Faria Lima
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,23,Avenida Carlos Bersanetti
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,24,Rua Alencar Castelo
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,25,Avenida Luiz Dosualdo
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,26,Rua Lazaro Pedroso
+142,IMPERADOR,TERMINAL (AV S&Atilde;O PAULO) / IMPERADOR,27,Avenida Carlos Bersanetti (Ponto final).
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),1,Rua L&aacute;zaro Mendes Ferreira (postinho)
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),2,Avenida Dionizio Tellaroli
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),3,Rua Manoel Cerqueira Leite
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),4,Avenida Valquir Ascen&ccedil;&atilde;o Ramos Barbieri
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),5,Rua Alberto Cioni
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),6,Avenida Dr. Edson Bacarini
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),7,Rua Ros&aacute;rio Gaspar
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),8,&nbsp; Avenida R&ocirc;mulo Sgobi
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),9,Rua Mauricio Galli
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),10,Avenida Pedro Galeazzi
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),11,Rua Jos&eacute; Ferrari Secondo
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),12,Avenida Luiz Alberto
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),13,&nbsp; Avenida Napole&atilde;o Selmi Dei
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),14,Avenida Bento de Abreu
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),15,Rua S&atilde;o Bento
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; / CENTRO (AV PORTUGAL),16,Avenida Portugal.
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,1,Avenida Portugal
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,2,Rua Antonio Prado
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,3,Avenida Padre Jos&eacute; de Anchieta
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,4,Avenida Alberto Santos Dumont
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,5,Rua Papa Paulo VI
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,6,Rua Papa Jo&atilde;o XXIII
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,7,Rua Luiz Soller
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,8,Avenida Caibar Schutel
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,9,Rua Lavinia de Arruda Falc&atilde;o
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,10,Avenida Elzo Kawakami
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,11,Avenida dos Eletricit&aacute;rios
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,12,Avenida Jesu&iacute;no F. Lopes
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,13,Rua Jos&eacute; Segantini
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,14,Rua Dr. Lazaro Luiz Zamenhof
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,15,Avenida Roberto Jose Fiori
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,16,Avenida dos Eletricit&aacute;rios
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,17,Avenida Orlando Jaime Donato
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,18,Rua Edson Alberto Morandi
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,19,Avenida Decio Damasio
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,20,Rua Dr. Lazaro Luiz Zamenhof
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,21,Avenida Orlando Jaime Donato
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,22,Rua Jos&eacute; Pedro de Oliveira
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,23,Avenida Ant&ocirc;nio Carlos Nogueira
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,24,Rua Dona Dora Scherkassky
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV PORTUGAL) / IEDDA,25,Avenida Oswaldo Lopes (Ponto Final). IEDDA / CENTRO (AV S&Atilde;O PAULO)
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),1,Avenida S&atilde;o Paulo
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),2,Rua 9 de Julho
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),3,Avenida Bento de Abreu
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),4,Rua Napole&atilde;o Selmi Dei
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),5,Rua Domingos Barbieri
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),6,Avenida Queiroz Filho
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),7,Rua Mauricio Galli
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),8,Avenida Raimundo de Paula e Silva
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),9,Rua Dr. Nestor Goulart Reis
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),10,Avenida Dr. Miguel Couto
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),11,Rua Mondo Archimedes
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),12,Rua Mondo Achimedes Luppi
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),13,Rua B
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),14,(Condom&iacute;nio Piemonte)
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),15,(Contorno da Rotat&oacute;ria)
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),16,Avenida Antonio de Freitas O. Filho
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),17,Avenida Dr. Carlos A. Calseverino (Condom&iacute;nio Veredas do Campo)
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),18,Rua Tokuo Takatsui
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),19,Avenida Giocondo Vaccari Tezini
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),20,Rua Luiz Sotratti
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),21,Avenida Augusto da Silva
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),22,Avenida Divina Prandi Brand&atilde;o
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),23,Rua Jos&eacute; Rodrigues dos Santos
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),24,Rua Alberto Cioni
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,CENTRO (AV S&Atilde;O PAULO) / INDAI&Aacute;(VIA SERRA AZUL),25,Rua Lazaro Mendes Ferreira (Ponto final).
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),1,RUA L&aacute;zaro Mendes Ferreira
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),2,Avenida Fiori Giglioti
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),3,Rua Tokuo Takatsui
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),4,(Condom&iacute;nio Veredas do Campo) Avenida Dr. Carlos A. Calseverino
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),5,(Contorna rotat&oacute;ria at&eacute;
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),6,Av. Dr. Giusepe Aufiero) Rua Mondo Archimedes Luppi
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),7,Rua Mondo Archimedes
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),8,Avenida Dr. Miguel Couto
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),9,Rua Mauricio Galli
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),10,Avenida Pedro Galeazzi
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),11,Avenida Jos&eacute; Ferrari Secondo
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),12,Avenida Luiz Alberto
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),13,Rua Napole&atilde;o Selmi Dei
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),14,Avenida Bento de Abreu
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),15,Rua S&atilde;o Bento
+143,INDAIÁ(VIA SERRA AZUL - MONTE CARLO) / IEDDA,INDAI&Aacute; (VIA SERRA AZUL) / CENTRO (AV PORTUGAL),16,Avenida Portugal.
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),1,Rua Dr. Jos&eacute; Augusto de Arruda&nbsp;Botelho(Ponto Final)
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),2,Avenida Sargento Vital M. B. Lopes
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),3,Rua Paschoal Meaulo
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),4,&nbsp; Avenida Orlando Schitini
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),5,Rua Jurandyr Gon&ccedil;alves Ferreira
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),6,Avenida Silvio Cruz
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),7,Rua &Aacute;lvaro Alves da Silva
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),8,Avenida Orlando Schitini
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),9,Rua Jos&eacute; Barbieri Neto
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),10,Rua Vereador M&aacute;rio Ananias
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),11,Rua Henrique Lupo
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),12,Avenida Corina David
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),13,Rua Rolando Lupo
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),14,Avenida Orestes Pieroni Gobbo
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),15,Avenida Walter Medeiros Mauro
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),16,Avenida Benito Barbieri
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),17,Rua Napole&atilde;o Selmi Dei
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),18,Avenida Bento de Abreu
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),19,Rua S&atilde;o Bento
+147,MARIA LUIZA / VICTORIO DE SANTI,JD. MARIA LUIZA / CENTRO (AV PORTUGAL),20,Avenida Portugal (Centro)
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,1,Avenida Portugal
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,2,Rua Ant&ocirc;nio Prado
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,3,Avenida Padre Jos&eacute; de Anchieta
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,4,Avenida Alberto Santos Dumont
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,5,Rua Papa Paulo VI
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,6,Avenida Papa Pio X
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,7,Rua Adalgiza Delbon Michetti
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,8,Avenida Alfredo Gabriel Haddad
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,9,Avenida Papa Paulo VI
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,10,Avenida Joaquim Fazolaro
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,11,Rua Luiz Soler
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,12,Avenida Cairbar Schutel
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,13,Rua M&aacute;rio Barbugli
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,14,Avenida Celso Pereira Barbosa
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,15,Rua Geraldo Petitto
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,16,Avenida Orlando Jayme Donato
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,17,Rua Lav&iacute;nio de Arruda Falc&atilde;o
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,18,Avenida Humberto Biagioni
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,19,Avenida Moacir Berwerte
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,20,Rua Milton Falcoski
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,21,Avenida Francisco Zavatti
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,22,Rua Dr. Jadwiga Niedzielski
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,23,Rua Ant&ocirc;nio Pedroso Pimentel
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,24,Avenida Francisco Zavatti (Ponto final)
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),1,Avenida Francisco Zavatti
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),2,Avenida Milton Falcoski
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),3,Avenida Moacir Berwerte
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),4,Avenida Humberto Biagioni
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),5,Rua Lavineo de Arruda Falc&atilde;o
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),6,Avenida Orlando Jayme Donato
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),7,Rua Ant&ocirc;nio Maria Brand&atilde;o
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),8,Avenida Celso Pereira Barbosa
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),9,Rua M&aacute;rio Barbugli
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),10,Avenida Caibar Schutel
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),11,Rua Lu&iacute;s Soler
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),12,Avenida Ant&ocirc;nio de Pereira de Carvalho
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),13,Rua Benevenuto Colombo
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),14,Rua Papa Jo&atilde;o XXIII
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),15,Avenida Alberto Santos Dumont
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),16,Avenida Padre Jos&eacute; de Anchieta
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),17,Rua Ant&ocirc;nio Prado
+147,MARIA LUIZA / VICTORIO DE SANTI,V. DE SANTI / CENTRO (AV S&Atilde;O PAULO),18,Avenida S&atilde;o Paulo (Centro)
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,1,Avenida S&atilde;o Paulo
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,2,Rua 9 de Julho
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,3,Avenida Bento de Abreu
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,4,Rua Napole&atilde;o Selmi Dei
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,5,Avenida Armando Corr&ecirc;a de Siqueira
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,6,Rua Domingos Barbieri
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,7,Avenida Benito Barbieri
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,8,Rua Walter Medeiros Mauro
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,9,Rua Henrique Lupo
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,10,Avenida Luiza Helena de Barros
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,11,Rua Geraldo Gon&ccedil;alves
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,12,Avenida Dra. Corina David
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,13,Rua Henrique Lupo
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,14,Rua Jos&eacute; Barbieri Neto
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,15,Avenida Orlando Schitini
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA,16,Rua Dr. Jos&eacute; Augusto de Arruda&nbsp;Botelho (Ponto Final).
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,1,Avenida Portugal
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,2,Rua Ant&ocirc;nio Prado
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,3,Avenida Padre Jos&eacute; de Anchieta
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,4,Avenida Alberto Santos Dumont
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,5,Rua Papa Paulo VI
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,6,Avenida Papa Pio X
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,7,Rua Adalgiza Delbon Michetti
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,8,Avenida Alfredo Gabriel Haddad
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,9,Avenida Papa Paulo VI
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,10,Avenida Joaquim Fazolaro
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,11,Rua Luiz Soler
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,12,Avenida Cairbar Schutel
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,13,Rua M&aacute;rio Barbugli
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,14,Avenida Celso Pereira Barbosa
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,15,Rua Paulo Geraldo de Mori
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,16,Avenida Benedito Aquino
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,17,Avenida Alberto Santos Dumont
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,18,Rua Jos&eacute; Fioravanti Borchi
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,19,Avenida Ant&ocirc;nio Cavallari
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,20,Avenida Celso Pereira Barbosa
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,21,Rua Geraldo Petitto
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,22,Avenida Orlando Jayme Donato
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,23,&nbsp;Rua Lav&iacute;nio de Arruda Falc&atilde;o
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,24,Avenida Humberto Biagioni
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,25,Avenida Moacir Berwerth
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,26,Rua Milton Falcoski
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,27,Avenida Francisco Zavatti
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,28,Rua Dr. Jadwiga Niedzielski
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,29,Rua&nbsp;Ant&ocirc;nio Pedroso Pimentel
+147,MARIA LUIZA / VICTORIO DE SANTI,CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI,30,Avenida Francisco Zavatti (Ponto final)
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),1,&nbsp;Rua Cap. Jos&eacute; Sabino Sampaio
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),2,Avenida Dr. Adhemar Pereira de Barros
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),3,Rua Deputado Emilio Carlos
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),4,Avenida Pio Correa Pinheiro
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),5,Rua Capit&atilde;o Jos&eacute; Sabino
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),6,Rua Eitor Bim
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),7,Avenida Maria Ant&ocirc;nia Camargo de Oliveira
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),8,Avenida Alan Kardec
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),9,&nbsp;Rua Guarani
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),10,Rua Freire Jr.
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),11,Rua Ant&ocirc;nio Prado
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),MELHADO / TERMINAL (AV S&Atilde;O PAULO),12,Avenida S&atilde;o Paulo (Terminal)
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,1,Avenida Portugal
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,2,Rua Ant&ocirc;nio Prado
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,3,Rua Djalma
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,4,Avenida Francisco Serafim
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,5,Rua Guarani
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,6,Avenida Allan Kardec
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,7,Avenida Maria&nbsp; Ant&ocirc;nia C. Oliveira
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,8,Rua Francisco de Assis Bezerra Filho
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,9,Rua Carlos Gomes
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,10,Avenida J&uacute;lio Ursulino Pedroso&nbsp;(TERMINAL RODOVI&Aacute;RIO)&nbsp;Avenida Volunt&aacute;rios da P&aacute;tria
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,11,Avenida Maria Ant&ocirc;nia Camargo de Oliveira
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,12,Rua Luiz Mauri
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,13,Rua Domingos Zanin
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,14,Rua Ant&ocirc;nio de Oliveira Bueno
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL&nbsp;(PORTUGAL)/TAMOIO,15,Avenida Otto Hernani Muller (Ponto final).
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),1,Avenida Otto Hernani Muller
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),2,Rua &Acirc;ngelo Argenton
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),3,Rua Imaculada Concei&ccedil;&atilde;o
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),4,Avenida Cel. Jos&eacute; Xavier de Mendon&ccedil;a
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),5,Rua Comendador Pedro Morgante
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),6,Avenida Dr. Bernardino Arantes de Almeida
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),7,Rua Victor Lacorte
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),8,Avenida Francisco Sampaio Peixoto
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),9,Rua Jo&atilde;o Gurgel
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),10,Avenida Jose Cesarini
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),11,Avenida Domingos Zanin
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),12,Avenida Francisco de Assis B. Filho
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),13,Rua Carlos Gomes
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),14,Avenida J&uacute;lio Ursulino Pedroso&nbsp;(TERMINAL RODOVI&Aacute;RIO)
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),15,Rua Volunt&aacute;rios da P&aacute;tria
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),16,Avenida Maria Ant&ocirc;nia Camargo de Oliveira
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),17,Avenida Allan Kardec
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),18,Rua Cap. Jose Sabino Sampaio
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),19,Avenida Rosa M. Freitas
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),20,Rua Dep. Emilio Carlos
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),21,Rua Guarani
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),22,Avenida Dr. Freire Junior
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),23,Rua Ant&ocirc;nio Prado
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TAMOIO (VIA JD SANTA LUCIA) / TERMINAL (AV PORTUGAL),24,Avenida S&atilde;o Paulo (Terminal)
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV S&Atilde;O PAULO) / UPA CENTRAL / TERMINAL (AV PORTUGAL),1,Avenida S&atilde;o Paulo
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV S&Atilde;O PAULO) / UPA CENTRAL / TERMINAL (AV PORTUGAL),2,Rua Ant&ocirc;nio Prado
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV S&Atilde;O PAULO) / UPA CENTRAL / TERMINAL (AV PORTUGAL),3,Avenida Maria Antonia Camargo de Oliveira
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV S&Atilde;O PAULO) / UPA CENTRAL / TERMINAL (AV PORTUGAL),4,Alameda Rog&eacute;rio Pinto Ferraz
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV S&Atilde;O PAULO) / UPA CENTRAL / TERMINAL (AV PORTUGAL),5,Rua Am&eacute;rico Brasiliense
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV S&Atilde;O PAULO) / UPA CENTRAL / TERMINAL (AV PORTUGAL),6,Avenida Maria Antonia Camargo de Oliveira
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV S&Atilde;O PAULO) / UPA CENTRAL / TERMINAL (AV PORTUGAL),7,Avenida Feij&oacute;
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV S&Atilde;O PAULO) / UPA CENTRAL / TERMINAL (AV PORTUGAL),8,Rua Gon&ccedil;alves Dias
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV S&Atilde;O PAULO) / UPA CENTRAL / TERMINAL (AV PORTUGAL),9,Avenida Portugal (Terminal).
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,1,&nbsp;Avenida Portugal
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,2,Rua Ant&ocirc;nio Prado
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,3,Avenida 7 Setembro
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,4,Rua Maria Janassi Biagioni
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,5,Avenida Maria Antonia Camargo de Oliveira
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,6,Rua J&uacute;lio Ursulino Pedroso
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,7,Rua Voluntarios da Patria
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,8,&nbsp; Rua Padre Duarte
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,9,Rua Miguel Cortes
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,10,Avenida Heitor Bim (Pronto Socorro)
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,11,Rua Cap. Jos&eacute; Sabino Sampaio
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,12,Rua Miguel Cortez
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,13,Avenida Luiz Raia
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,14,Rua Leonilda Santarelli Braga
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,15,&nbsp; Avenida Nicolino Raia
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,16,Rua Capit&atilde;o Nora&iacute; de Paula e Silva
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,17,Avenida Francisco Satriani
+148,MELHADO (Via Centro Oftalmológico/CEDEFACE / TAMOIO (Via Jd. Santa Lucia),TERMINAL (AV PORTUGAL) /MELHADO,18,Rua Cap. Jos&eacute; Sabino Sampaio (Ponto final).
+150,PARQUE SÃO PAULO (Via Jatobás),PARQUE S&Atilde;O PAULO / TERMINAL (AV S&Atilde;O PAULO),1,Rua Galileu Galilei
+150,PARQUE SÃO PAULO (Via Jatobás),PARQUE S&Atilde;O PAULO / TERMINAL (AV S&Atilde;O PAULO),2,Avenida Francisco Martins Caldeira Filho
+150,PARQUE SÃO PAULO (Via Jatobás),PARQUE S&Atilde;O PAULO / TERMINAL (AV S&Atilde;O PAULO),3,Rua Prof. Stanley Robson Cerqueira
+150,PARQUE SÃO PAULO (Via Jatobás),PARQUE S&Atilde;O PAULO / TERMINAL (AV S&Atilde;O PAULO),4,Avenida Albert Einstein
+150,PARQUE SÃO PAULO (Via Jatobás),PARQUE S&Atilde;O PAULO / TERMINAL (AV S&Atilde;O PAULO),5,Avenida Joseph Smith
+150,PARQUE SÃO PAULO (Via Jatobás),PARQUE S&Atilde;O PAULO / TERMINAL (AV S&Atilde;O PAULO),6,Rod. Abdo Najm
+150,PARQUE SÃO PAULO (Via Jatobás),PARQUE S&Atilde;O PAULO / TERMINAL (AV S&Atilde;O PAULO),7,Rua Jo&atilde;o Batista de Oliveira
+150,PARQUE SÃO PAULO (Via Jatobás),PARQUE S&Atilde;O PAULO / TERMINAL (AV S&Atilde;O PAULO),8,Avenida Dr. Leite de Moraes
+150,PARQUE SÃO PAULO (Via Jatobás),PARQUE S&Atilde;O PAULO / TERMINAL (AV S&Atilde;O PAULO),9,Rua Padre Luciano
+150,PARQUE SÃO PAULO (Via Jatobás),PARQUE S&Atilde;O PAULO / TERMINAL (AV S&Atilde;O PAULO),10,Avenida S&atilde;o Paulo (Terminal).
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,1,Avenida Portugal
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,2,Rua Ant&ocirc;nio Prado
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,3,Avenida Santo Ant&ocirc;nio
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,4,Rua Jo&atilde;o Batista de Oliveira
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,5,Rod. Abdo Najm
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,6,Avenida Joseph Smith
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,7,Avenida Dr. Albert Einstein
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,8,Rua Prof. Stanley Robson Cerqueira
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,9,Avenida Eduardo C&acirc;ndido Santana
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,10,Rua Galileu Galilei
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,11,Avenida Ant&ocirc;nio Sylvio Cunha Bueno
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,12,Rua Ciro Augusto Corr&ecirc;a
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,13,Avenida Carlos Bersanetti Filho
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,14,Rua Prof&ordf; Elza Canazza Dall&rsquo;Acqua
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,15,&nbsp;Avenida Gaspar Pierobon
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,16,Rua Jo&atilde;o Zacarias
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,17,Rua Jobal do Amaral Velosa
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,18,Avenida Ant&ocirc;nio &Acirc;ngelo Zedron
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,19,Rua Jo&atilde;o Teles dos Santos
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,20,Avenida Dr. Albert Einstein
+150,PARQUE SÃO PAULO (Via Jatobás),TERMINAL (AV PORTUGAL)/PARQUE S&Atilde;O PAULO,21,Rua Galileu Galilei (Ponto final).
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA (VIA OITIS),1,Avenida Portugal
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA (VIA OITIS),2,Rua Ant&ocirc;nio Prado
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA (VIA OITIS),3,Avenida Padre Jose Anchieta
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA (VIA OITIS),4,Avenida Eng&ordm; Camilo Dinucci
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA (VIA OITIS),5,Avenida Jo&atilde;o Ramos da Costa
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA (VIA OITIS),6,Rua Bernardo Monteiro
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA (VIA OITIS),7,Rua Luciana Maria Machado (Ponto Final).
+151,RAFAELA (Via Oitis),RAFAELA (VIA OITIS) / TERMINAL,1,Rua Marcos Rogerio Pierini Nunes
+151,RAFAELA (Via Oitis),RAFAELA (VIA OITIS) / TERMINAL,2,&nbsp;Rua Airton Senna da Silva
+151,RAFAELA (Via Oitis),RAFAELA (VIA OITIS) / TERMINAL,3,Rua Francisco Carlos Merlos
+151,RAFAELA (Via Oitis),RAFAELA (VIA OITIS) / TERMINAL,4,Rua Walter Rodrigues Mour&atilde;o
+151,RAFAELA (Via Oitis),RAFAELA (VIA OITIS) / TERMINAL,5,Avenida Jos&eacute; Nogueira Neves
+151,RAFAELA (Via Oitis),RAFAELA (VIA OITIS) / TERMINAL,6,Rua Leonilda Santarelli Braga
+151,RAFAELA (Via Oitis),RAFAELA (VIA OITIS) / TERMINAL,7,Avenida Maria Ant&ocirc;nia Camargo de Oliveira
+151,RAFAELA (Via Oitis),RAFAELA (VIA OITIS) / TERMINAL,8,Avenida Djalma Dutra
+151,RAFAELA (Via Oitis),RAFAELA (VIA OITIS) / TERMINAL,9,Rua 9 de Julho
+151,RAFAELA (Via Oitis),RAFAELA (VIA OITIS) / TERMINAL,10,Avenida Portugal (Terminal).
+151,RAFAELA (Via Oitis),RAFAELA/ DISTRIBUIDORA,1,Rua Luciana Maria Machado
+151,RAFAELA (Via Oitis),RAFAELA/ DISTRIBUIDORA,2,Rua Tr&ecirc;s
+151,RAFAELA (Via Oitis),RAFAELA/ DISTRIBUIDORA,3,Rua Airton Senna da Silva
+151,RAFAELA (Via Oitis),RAFAELA/ DISTRIBUIDORA,4,Rua Francisco Carlos Merlos
+151,RAFAELA (Via Oitis),RAFAELA/ DISTRIBUIDORA,5,Rua Walter Rodrigues Mour&atilde;o
+151,RAFAELA (Via Oitis),RAFAELA/ DISTRIBUIDORA,6,Avenida Atanazio Fernandes Junior
+151,RAFAELA (Via Oitis),RAFAELA/ DISTRIBUIDORA,7,Rua dos Ip&ecirc;s
+151,RAFAELA (Via Oitis),RAFAELA/ DISTRIBUIDORA,8,Avenida Aroeiras (Ponto Final).
+151,RAFAELA (Via Oitis),DISTRIBUIDORA/TERMINAL,1,Avenida Aroeiras
+151,RAFAELA (Via Oitis),DISTRIBUIDORA/TERMINAL,2,Rua Airton Senna da Silva
+151,RAFAELA (Via Oitis),DISTRIBUIDORA/TERMINAL,3,Rua Francisco Carlos Merlos
+151,RAFAELA (Via Oitis),DISTRIBUIDORA/TERMINAL,4,Rua Walter Rodrigues Mour&atilde;o
+151,RAFAELA (Via Oitis),DISTRIBUIDORA/TERMINAL,5,Avenida Jos&eacute; Nogueira Neves
+151,RAFAELA (Via Oitis),DISTRIBUIDORA/TERMINAL,6,Rua Leonilda Santarelli Braga
+151,RAFAELA (Via Oitis),DISTRIBUIDORA/TERMINAL,7,Avenida Maria Ant&ocirc;nia Camargo de Oliveira
+151,RAFAELA (Via Oitis),DISTRIBUIDORA/TERMINAL,8,Av Djalma Dutra
+151,RAFAELA (Via Oitis),DISTRIBUIDORA/TERMINAL,9,Rua 9 de Julho
+151,RAFAELA (Via Oitis),DISTRIBUIDORA/TERMINAL,10,Avenida Portugal (Terminal).
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA,1,Rua Ant&ocirc;nio Prado
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA,2,Avenida Santo Ant&ocirc;nio
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA,3,Rua Naym Jorge (RECANTO FELIZ)
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA,4,Rua Alexandre Rodrigues dos Santos
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA,5,Rua Ant&ocirc;nio Picaroni
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA,6,Avenida Dr Leite de Moraes
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA,7,Rua Padre Luciano
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA,8,Avenida S&atilde;o Paulo
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA,9,Rua 9 de Julho
+151,RAFAELA (Via Oitis),TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA,10,Avenida Portugal (Terminal).
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)",FABRICA LUPO/TERMINAL (ATENDE RESIDENCIAL LUPO I &ndash; II),1,Fabrica Lupo
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",1,Avenida S&atilde;o Paulo
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",2,Rua 9 de Julho
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",3,Avenida Bento de Abreu
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",4,Avenida Padre Francisco Sales Culturato
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",5,Acesso Heitor de Souza Pinheiro&nbsp;(Shopping Jaragu&aacute;)
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",6,Avenida Padre Francisco Salles Culturato
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",7,Rua Dr. Giuseppe Aufiero Sobrinho
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",8,Avenida Moacir Fidenis
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",9,Rua Luiz Paulillo
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",10,Avenida Domingos Sorbo
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",11,Rua Arnaldo de Oliveira
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",12,Avenida Governador Orestes Qu&eacute;rcia (bal&atilde;o dos residenciais)
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",13,Avenida Governador Orestes Qu&eacute;rcia
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",14,Rua Dr. Giuseppe Aufiero Sobrinho
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",15,Avenida Alberto Benassi
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",16,Avenida Engenheiro Heitor S. Pinheiro
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",17,Avenida Sylvio Mascia
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",18,Rua Saverio Conde(Sest/Senat)
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",19,Avenida Manoel Nieto Lopez
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",20,Rua Tanios Zbeid
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",21,Avenida Sylvio Mascia
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",22,Rod. Washington Luiz
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",23,Retorno de Furnas
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",24,Seguindo paralelo a Washington Luiz passando pela&nbsp;VOLVO
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",25,&nbsp;Portal das Laranjeiras
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",26,&nbsp;Avenida Jo&atilde;o Baptista M. Ferraz
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",27,Marginal pista lateral SP-310
+152,"RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)","TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",28,&nbsp;Fabrica Lupo (Ponto final)
+154,SACHS/ CERVEJARIA/ATACADÃO,TERMINAL (AVENIDA PORTUGAL) SACH&acute;S,1,Avenida Portugal
+154,SACHS/ CERVEJARIA/ATACADÃO,TERMINAL (AVENIDA PORTUGAL) SACH&acute;S,2,Rua Ant&ocirc;nio Prado
+154,SACHS/ CERVEJARIA/ATACADÃO,TERMINAL (AVENIDA PORTUGAL) SACH&acute;S,3,Avenida 7 de Setembro
+154,SACHS/ CERVEJARIA/ATACADÃO,TERMINAL (AVENIDA PORTUGAL) SACH&acute;S,4,Rua Maria Janasi Biagioni
+154,SACHS/ CERVEJARIA/ATACADÃO,TERMINAL (AVENIDA PORTUGAL) SACH&acute;S,5,Avenida Maria Ant&ocirc;nia Camargo De Oliveira
+154,SACHS/ CERVEJARIA/ATACADÃO,TERMINAL (AVENIDA PORTUGAL) SACH&acute;S,6,Av. Ant&ocirc;nio Nigro Sobrinho
+154,SACHS/ CERVEJARIA/ATACADÃO,TERMINAL (AVENIDA PORTUGAL) SACH&acute;S,7,Rua Lu&iacute;s Mauri Domingos Zanin
+154,SACHS/ CERVEJARIA/ATACADÃO,TERMINAL (AVENIDA PORTUGAL) SACH&acute;S,8,Rua Domingues Zanin
+154,SACHS/ CERVEJARIA/ATACADÃO,TERMINAL (AVENIDA PORTUGAL) SACH&acute;S,9,Estrada Francisco Jos&eacute; Zanin (Ponto final SACHS)
+154,SACHS/ CERVEJARIA/ATACADÃO,SACH&acute;S/ TCI,1,Estrada Francisco Jos&eacute; Zanin (Ponto inicial SACHS)
+154,SACHS/ CERVEJARIA/ATACADÃO,SACH&acute;S/ TCI,2,Rua Domingues Zanin
+154,SACHS/ CERVEJARIA/ATACADÃO,SACH&acute;S/ TCI,3,&nbsp; Avenida Maria Ant&ocirc;nia Camargo De Oliveira
+154,SACHS/ CERVEJARIA/ATACADÃO,SACH&acute;S/ TCI,4,Av. Djalma Dutra
+154,SACHS/ CERVEJARIA/ATACADÃO,SACH&acute;S/ TCI,5,Rua Nove de Julho
+154,SACHS/ CERVEJARIA/ATACADÃO,SACH&acute;S/ TCI,6,Av. Portugal (Terminal).
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),1,Estrada Francisco Jos&eacute; Zanin (Ponto inicial SACHS)
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),2,SP 255 Rodovia Antonio Machado Sant&acute;anna
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),3,Rua dos Ip&ecirc;s
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),4,Av. Aroeiras
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),5,Av. Francisco Carlos Morlos
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),6,Rua Airton Senna da Silva
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),7,rotat&oacute;ria do Oitis
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),8,Rua Airton Senna da Silva
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),9,Av. Francisco Carlos Morlos
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),10,Rua Walter Rodrigues Mour&atilde;o
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),11,Av. Jos&eacute; Nogueira Neves
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),12,Rua Leonilda Santarelli Braga
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),13,Avenida Maria Ant&ocirc;nia Camargo De Oliveira
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),14,Av. Djalma Dutra
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),15,Rua Nove de Julho
+154,SACHS/ CERVEJARIA/ATACADÃO,SACHS/ TCI (Atendimento RAFAELA),16,Av. Portugal (Terminal).
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,1,Rua&nbsp;Victor Lacorte
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,2,Avenida Pedro Aranha do Amaral
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,3,Rua Jo&atilde;o Gurgel
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,4,Avenida Sebasti&atilde;o Lacerda Corr&ecirc;a
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,5,Rua Carlos Gomes
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,6,Avenida J&uacute;lio Ursulino Pedroso
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,7,Rua Volunt&aacute;rios da P&aacute;tria
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,8,Avenida M&aacute;rio Ybarra de Almeida
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,9,Rua Padre Duarte
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,10,Avenida 15 de Novembro
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,11,Rua 9 de Julho
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,12,Avenida Brasil
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,13,Rua Ant&ocirc;nio Prado
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA,14,Avenida S&atilde;o Paulo (Terminal).
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,1,Avenida S&atilde;o Paulo
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,2,Rua&nbsp;9 de Julho
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,3,Avenida Barroso
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,4,Rua Volunt&aacute;rios da P&aacute;tria
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,5,Avenida Prof&ordm; Francisco Eug&ecirc;nio Malaman
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,6,Rua 9 de Julho
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,7,Pr&eacute;dios CDHU
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,8,Rua 9 de Julho
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,9,Avenida Genaro Granata
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,10,Rua Ant&ocirc;nio B. Chiossi
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,11,Rua Jo&atilde;o E. Rodrigues Primiano
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,12,Avenida Abel Am&eacute;rico Machado Fronteneli de Oliveira
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,13,Rua Ant&ocirc;nio Fernandes
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,14,Avenida Manoel Tavares de Campos
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,15,Rua C&acirc;ndido de Pires
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,16,Avenida Jandy Borsari
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,17,Rua Ant&ocirc;nio Fernandes
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,18,Avenida Dom Carlos Camelo
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY,19,Rua Dr. Genaro Granata (Ponto Final)
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,1,Avenida Genaro Granata
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,2,Rua 9 de Julho
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,3,Rua Dr. F&aacute;bio Abrita
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,4,Rua Jo&atilde;o Peroni
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,5,Avenida Erasmo Biassioli
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,6,Avenida Ad&aacute;cio da Mata
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,7,Rua Oz&oacute;rio Souza Melo
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,8,Avenida Vicente Guaglianoni
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,9,Rua Padre Duarte
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,10,Avenida Mari&acirc;ngela Pucci Ananias
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,11,Rua Euclides dos Santos
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,12,Avenida M&aacute;rio Arantes de Almeida
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,13,Rua Carlos Gomes
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,14,Avenida Jos&eacute; Bonif&aacute;cio
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,15,Rua S&atilde;o Bento
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),SANTA&nbsp;ANGELINA / TERMINAL,16,Avenida Portugal (Terminal)
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),1,Avenida Portugal
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),2,Rua Ant&ocirc;nio Prado
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),3,&nbsp;Avenida Sete de Setembro
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),4,Rua Carlos Gomes
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),5,&nbsp;Rua J&uacute;lio Ursulino Pedroso
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),6,&nbsp;Rua Volunt&aacute;rios da Patria
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),7,Rua Miguel Cortez
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),8,Av.Luiz Raias
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),9,(CEDEFACE)
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),10,Rua Leonilda Santarelli Braga
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),11,Av. Jos&eacute; Nogueira Neves
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),12,Rua Mauricio Onofre Cardilli
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),13,Av. Maria Ant&ocirc;nia Camargo de Oliveira
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),14,Av. Julio Ursulino Pedroso
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),15,&nbsp; Rua Volunt&aacute;rios da P&aacute;tria
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),16,Avenida&nbsp;Ant&ocirc;nio de P&aacute;dua Correa
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),17,&nbsp;Rua Imaculada Concei&ccedil;&atilde;o
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),18,&nbsp;Avenida&nbsp;Bernardino Arantes de Almeida.&nbsp;Rua Victor Lacorte
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),19,&nbsp;Av.&nbsp;Bartolomeu Micelli
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),20,&nbsp;Rua Ant&ocirc;nio Manoel Gon&ccedil;alves
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),21,&nbsp;Avenida&nbsp;Jos&eacute; Cezarini
+156,SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy),TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado),22,&nbsp;Rua Victor Lacorte (Ponto Final).
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),1,Rua Jos&eacute; Airton Cury
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),2,Avenida Cyro Carneiro Junqueira
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),3,Rua Prof&ordm; Carlos A. A. C. Pinto
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),4,Avenida Dr. Jose Logatti
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),5,Avenida Victor Maria Pelosi
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),6,Rua Juiz de Direito Carlos Alberto Meluso
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),7,Avenida Alziro Zarur
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),8,Avenida Dr. Manoel J. Penteado
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),9,Rua Jo&atilde;o Callera
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),10,Avenida Dr. Edson Bacarini
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),11,Rua Mauricio Galli
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),12,Avenida Pedro Galeazzi
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),13,Rua Jos&eacute; Ferrari Secondo
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),14,Avenida Luiz Alberto
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),15,Rua Napole&atilde;o Selmidei
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),16,Avenida Bento de Abreu
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),17,Rua S&atilde;o Bento
+157,SELMIDEI,SELMI DEI / TERMINAL (AV S&Atilde;O PAULO),18,Avenida Portugal (Terminal)
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,1,&nbsp;Avenida S&atilde;o Paulo
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,2,Rua Nove de Julho
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,3,Avenida Bento de Abreu
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,4,Avenida Napole&atilde;o Selmidei
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,5,Rua Jose do Amaral Vellosa
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,6,Avenida Queiroz Filho
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,7,Rua Mauricio Galli
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,8,Avenida Dr. Edson Bacarim
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,9,Rua Jo&atilde;o Callera
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,10,Avenida Dr. Manoel Penteado
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,11,Avenida Alziro Zarur
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,12,Rua Juiz de Direito Carlos Alberto Meluso
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,13,Avenida Lazaro Machado
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,14,Rua Dr. Jose Logatti
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,15,Avenida Victor Maria Pelosi
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,16,Rua Jos&eacute; Airton Cury
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,17,Avenida Jose Cendon Farto
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,18,Avenida Henrique Jo&atilde;o Batista Crisci
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,19,Avenida Jose dos Santos Seves
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,20,Rua Oswaldo dos Santos Ferreira
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,21,Avenida Sebasti&atilde;o Gon&ccedil;alves Ferreira
+157,SELMIDEI,TERMINAL (AV S&Atilde;O PAULO) / SELMI DEI,22,Avenida Jose Airton Cury (Ponto Final)
+158,VILA DOS IBIRÁS/ SELMIDEI,SELMI DEI / VILA DOS IBIR&Aacute;S,1,Rua Oswaldo Santos Ferreira
+158,VILA DOS IBIRÁS/ SELMIDEI,SELMI DEI / VILA DOS IBIR&Aacute;S,2,Avenida Sebasti&atilde;o Gon&ccedil;alves Ferreira
+158,VILA DOS IBIRÁS/ SELMIDEI,SELMI DEI / VILA DOS IBIR&Aacute;S,3,Avenida Prof&ordf; Aurea Schiavon
+158,VILA DOS IBIRÁS/ SELMIDEI,SELMI DEI / VILA DOS IBIR&Aacute;S,4,Rua Silvio Friollo
+158,VILA DOS IBIRÁS/ SELMIDEI,SELMI DEI / VILA DOS IBIR&Aacute;S,5,Avenida Cristiane Andreza Astorino Destefano
+158,VILA DOS IBIRÁS/ SELMIDEI,SELMI DEI / VILA DOS IBIR&Aacute;S,6,Avenida Tereza Pelegrinete Mota
+158,VILA DOS IBIRÁS/ SELMIDEI,SELMI DEI / VILA DOS IBIR&Aacute;S,7,Rua Oswaldo Santos Ferreira(Ponto final)
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),1,Rua Alfredo do Amaral Gurgel
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),2,Rua Gil Martinez Perez Filho
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),3,Rua Mahiba Barcha
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),4,Avenida Jo&atilde;o Soares e Arruda
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),5,Rua Mahiba Barcha
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),6,Avenida Sabina Petra Gabarron Torres
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),7,Rua Nelson Sotratti
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),8,Avenida Dalvo de Freitas Luiz
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),9,Rua Antenor Borba
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),10,Avenida Romulo Lupo
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),11,Rua Silvio Jorge
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),12,Avenida Prudente de Moraes
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),13,Rua Castro Alves
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),14,Avenida Carmo Fiorillo
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),15,Rua Jo&atilde;o Gurgel
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),16,Avenida Prof&ordf; Ad&eacute;lia Izique
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),17,Rua Imaculada Concei&ccedil;&atilde;o
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),18,Avenida Monteiro Lobato
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),19,Rua Expedicion&aacute;rio do Brasil
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),20,Avenida Jos&eacute; Bonif&aacute;cio
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),21,Rua S&atilde;o Bento
+159,UNIVERSAL / AMÉRICA,UNIVERSAL / CENTRO (AV PORTUGAL),22,Avenida Portugal.
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,1,Avenida Moacyr Camargo Barbosa
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,2,Rua Rui Chiossi
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,3,Avenida Jos&eacute; Barbanti Netto
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,4,Avenida Doutor Francisco Oswaldo Castelucci
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,5,Rua Dr. Mario Opice
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,6,Avenida Antonio Alves Araujo
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,7,Rua Gisei Yamada
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,8,Rua Comendador Pedro Morganti
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,9,Avenida Jo&atilde;o Pires de Camargo
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,10,Rua Expedicion&aacute;rios do Brasil
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,11,Avenida Padre Francisco Salles Colturato
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,12,Rua S&atilde;o Bento
+160,VALE DO SOL (Via Damha),VALE DO SOL / TERMINAL,13,Avenida Portugal (Terminal).
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,1,Avenida S&atilde;o Paulo
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,2,Rua 9 de Julho
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,3,Avenida Padre Francisco Sales Culturato
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,4,Rua Di&oacute;genes Muniz Barreto
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,5,Avenida Prof. Eug&ecirc;nio Malaman
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,6,Rua Gisei Yamada
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,7,Avenida Antonio Alves Araujo
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,8,Avenida Jos&eacute; Palamone Lepre
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,9,Avenida Professor Gustavo Fleury Chamillot
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,10,Rua Ettore Berti
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,11,Avenida Deputado Federal M&aacute;rio Eug&ecirc;nio
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,12,Avenida Augusto Bernardi
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,13,Rua Juvenal Guimar&atilde;es
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,14,Rua Lino Morganti
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,15,Avenida Eng&ordm;. Prudente Fernandes Monteiro
+160,VALE DO SOL (Via Damha),TERMINAL / VALE DO SOL,16,Avenida Moacyr Camargo Barbosa (Ponto final).
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,1,Avenida S&atilde;o Paulo
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,2,Rua 9 de Julho
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,3,Avenida Padre Francisco S. Culturato
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,4,Rua Di&oacute;genes Muniz Barreto
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,5,Avenida Prof. Eug&ecirc;nio Malaman
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,6,Rua Armando Sales de Oliveira
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,7,Rua Bento Ramalho Machado
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,8,Avenida Jos&eacute; Palamone Lepre
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,9,Rua Ettore Berti
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,10,Avenida Deputado Federal M&aacute;rio Eug&ecirc;nio
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,11,Retorno Vilage Dahma 1
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,12,Avenida Deputado Federal M&aacute;rio Eug&ecirc;nio
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,13,Avenida Augusto Bernardi
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,14,Rua Juvenal Guimar&atilde;es
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,15,Rua Lino Morganti
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,16,Avenida Eng&ordm;. Prudente Fernandes Monteiro
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,17,Avenida Moacyr Camargo Barbosa
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,18,Rua Rui Chiossi
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,19,Avenida Jos&eacute; Barbante Neto
+160,VALE DO SOL (Via Damha),ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA,20,Avenida Francisco O. Castellucci (Ponto Final).
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),1,Rua Henrique Jo&atilde;o Batista Crisci
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),2,Avenida Said Azzem
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),3,Rua Maria do Carmo Ferreira Granato
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),4,Avenida J&uacute;lia Abr&atilde;o Cury
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),5,Rua Ant&ocirc;nio Jo&atilde;o Faglioni
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),6,Avenida Bercholina Alves Carvalho Concei&ccedil;&atilde;o
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),7,Rua Dr. Jos&eacute; Logatti
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),8,Avenida Pablo Picasso
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),9,Rua Maur&iacute;cio Galli
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),10,Avenida Pedro Galiazi
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),11,Avenida Jos&eacute; Ferrari Secondo
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),12,Avenida Luiz Alberto
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),13,Rua Napole&atilde;o Selmi Dei
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),14,Avenida Bento de Abreu
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),15,Rua S&atilde;o Bento
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),16,Avenida Portugal
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),17,Rua Ant&ocirc;nio Prado
+161,VALLE VERDE (Via Roxo),VALLE VERDE / TERMINAL (AV S&Atilde;O PAULO),18,Avenida S&atilde;o Paulo (Terminal)
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,1,Avenida S&atilde;o Paulo
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,2,Avenida Nove de Julho
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,3,Avenida Bento de Abreu
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,4,Rua Napole&atilde;o Selmi Dei
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,5,Rua Domingos Barbieri
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,6,Avenida Queiroz Filho
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,7,Rua Maur&iacute;cio Galli
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,8,Avenida Pablo Picasso
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,9,Rua Juiz de Direito Carlos Alberto Melluso
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,10,Avenida Geraldo Fernandes Beata
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,11,Rua Dr. Ant&ocirc;nio Paulo Lanotti
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,12,Avenida Pablo Picasso
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,13,Rua Cl&oacute;vis Silveira Bueno
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,14,Avenida L&aacute;zaro Machado
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,15,&nbsp;Rua Henrique Jo&atilde;o Batista Crisci
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,16,Avenida Santiago Maia
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,17,Avenida Vitor Rueda
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,18,Rua Leonardo Ortenzi
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,19,Avenida Santiago Maia
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,20,Rua Prof. Fanny Adele Marracini Muniz
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,21,Avenida Dalva Aparecida Cariolli Lobo
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,22,Rua Leonardo Ortenzi
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,23,Avenida Leonardo Gomes
+161,VALLE VERDE (Via Roxo),TERMINAL (AV S&Atilde;O PAULO) / VALLE VERDE,24,&nbsp;Rua Henrique Jo&atilde;o Baptista Crisci.&nbsp;(UPA Valle Verde &ndash; Ponto final)
+162,YOLANDA,TERMINAL (AV PORTUGAL) / YOLANDA,1,&nbsp;Avenida Portugal
+162,YOLANDA,TERMINAL (AV PORTUGAL) / YOLANDA,2,Rua Ant&ocirc;nio Prado
+162,YOLANDA,TERMINAL (AV PORTUGAL) / YOLANDA,3,Rua Padre Manoel da N&oacute;brega
+162,YOLANDA,TERMINAL (AV PORTUGAL) / YOLANDA,4,Rua Matheus de Nobile
+162,YOLANDA,TERMINAL (AV PORTUGAL) / YOLANDA,5,Rua Papa Jo&atilde;o XXIII
+162,YOLANDA,TERMINAL (AV PORTUGAL) / YOLANDA,6,Avenida Alberto Santos Dumont
+162,YOLANDA,TERMINAL (AV PORTUGAL) / YOLANDA,7,Avenida Dr. Waldomiro Blund (Ponto Final)
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),1,Avenida Waldomiro Blund
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),2,Rua &Acirc;ngela de Carvalho Martin
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),3,Avenida Domingos de Nobile
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),4,Rua Domingos Paulo Real
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),5,Avenida Jose Fernandes Monteiro Filho
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),6,Avenida Santos Dumont
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),7,Rua Papa Jo&atilde;o XXIII
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),8,Rua Matheus de Nobile
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),9,Avenida Padre Manoel da N&oacute;brega
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),10,Rua Ant&ocirc;nio Prado
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),11,Avenida S&atilde;o Paulo
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),12,Rua Nove de Julho
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),13,Avenida Barroso
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),14,Rua S&atilde;o Bento
+162,YOLANDA,YOLANDA / TERMINAL (AV S&Atilde;O PAULO),15,Avenida Portugal (Terminal).
+165,PINHEIRINHO / SHOPPING,PINHEIRINHO / TERMINAL (AV S&Atilde;O PAULO),1,Avenida Nossa Senhora Aparecida (Ponto Inicial)
+165,PINHEIRINHO / SHOPPING,PINHEIRINHO / TERMINAL (AV S&Atilde;O PAULO),2,Avenida Francisco Vaz Filho
+165,PINHEIRINHO / SHOPPING,PINHEIRINHO / TERMINAL (AV S&Atilde;O PAULO),3,Avenida Joaquim Vieira dos Santos
+165,PINHEIRINHO / SHOPPING,PINHEIRINHO / TERMINAL (AV S&Atilde;O PAULO),4,Avenida Padre Ant&ocirc;nio Cezarino
+165,PINHEIRINHO / SHOPPING,PINHEIRINHO / TERMINAL (AV S&Atilde;O PAULO),5,Rua Treze de Maio
+165,PINHEIRINHO / SHOPPING,PINHEIRINHO / TERMINAL (AV S&Atilde;O PAULO),6,Avenida Dr. Leite de Moraes
+165,PINHEIRINHO / SHOPPING,PINHEIRINHO / TERMINAL (AV S&Atilde;O PAULO),7,Rua Padre Luciano
+165,PINHEIRINHO / SHOPPING,PINHEIRINHO / TERMINAL (AV S&Atilde;O PAULO),8,Avenida S&atilde;o Paulo (Terminal)
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV S&Atilde;O PAULO) / SHOPPING,1,Avenida S&atilde;o Paulo (Terminal)
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV S&Atilde;O PAULO) / SHOPPING,2,Avenida Nove de Julho
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV S&Atilde;O PAULO) / SHOPPING,3,Avenida Bento de Abreu
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV S&Atilde;O PAULO) / SHOPPING,4,Avenida Padre Francisco S. Culturato
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV S&Atilde;O PAULO) / SHOPPING,5,Avenida Alberto Benassi (Shopping Jaragu&aacute;)
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV S&Atilde;O PAULO) / SHOPPING,6,Acesso Engenheiro Heitor de Souza Pinheiro
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV S&Atilde;O PAULO) / SHOPPING,7,Rua Dr. Giuseppe Aufiero Sobrinho
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV S&Atilde;O PAULO) / SHOPPING,8,Avenida Governador Orestes Qu&eacute;rcia (Ponto Final portaria do IFSP).
+165,PINHEIRINHO / SHOPPING,SHOPPING / TERMINAL (AV PORTUGAL),1,Avenida Governador Orestes Qu&eacute;rcia
+165,PINHEIRINHO / SHOPPING,SHOPPING / TERMINAL (AV PORTUGAL),2,Rua Dr. Giuseppe Aufiero Sobrinho
+165,PINHEIRINHO / SHOPPING,SHOPPING / TERMINAL (AV PORTUGAL),3,Avenida Rodrigo Fernando Grillo
+165,PINHEIRINHO / SHOPPING,SHOPPING / TERMINAL (AV PORTUGAL),4,Acesso Engenheiro Heitor de Souza Pinheiro
+165,PINHEIRINHO / SHOPPING,SHOPPING / TERMINAL (AV PORTUGAL),5,Avenida Padre Francisco S. Culturato
+165,PINHEIRINHO / SHOPPING,SHOPPING / TERMINAL (AV PORTUGAL),6,Rua S&atilde;o Bento
+165,PINHEIRINHO / SHOPPING,SHOPPING / TERMINAL (AV PORTUGAL),7,Avenida Portugal (Terminal)
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,1,Rua Ant&ocirc;nio Prado
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,2,Avenida Santo Ant&ocirc;nio
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,3,Rua Bar&atilde;o do Rio Branco
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,4,Avenida Ant&ocirc;nio Louren&ccedil;o Correia
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,5,Rua Jos&eacute; do Patroc&iacute;nio
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,6,Avenida Joaquim V. dos Santos
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,7,Avenida Francisco Vaz Filho
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,8,Avenida Prof. Zeferino Vaz
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,9,Rua Dorivaldo Francisco Loria
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,10,Avenida Marechal Oswaldo Cordeiro de Faria
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,11,Rua Orestes do Carmo Capato
+165,PINHEIRINHO / SHOPPING,TERMINAL (AV PORTUGAL) / PINHEIRINHO,12,Avenida Nossa Senhora Aparecida (Ponto Final)
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,1,&nbsp;Armando Biagioni
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,2,Rua Candido Portinari
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,3,Avenida Jorge Hadad
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,4,Alameda Paulista
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,5,Pra&ccedil;a Vit&oacute;rio Truffi
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,6,Avenida Octaviano de Arruda Campos
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,7,Rua Prof. Dorival Alves
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,8,Avenida Paulo da Silveira Ferraz
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,9,Rua Dom Pedro Primeiro
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,10,Avenida Cientista Frederico de Marco
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,11,Avenida Hipolito Jos&eacute; da Costa
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,12,Rua Princesa Izabel
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,13,Ac. Padre Ant&ocirc;nio Cezarino
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,14,Rua Treze de Maio
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,15,Avenida Dr. Leite de Moraes
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,16,Rua Padre Luciano
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,17,Avenida Santo Ant&ocirc;nio
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,18,Avenida S&atilde;o Paulo (TCI)
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,19,Rua Nove de Julho
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,20,Avenida Barroso. Rua Jo&atilde;o Gurgel
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,21,Avenida S&atilde;o Geraldo
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,22,Rua dos Libaneses
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,23,Av. Presidente Vargas
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,24,Pra&ccedil;a Thoma Carlton
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,25,Av. Presidente Vargas
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,26,Pra&ccedil;a Jos&eacute; Benedito de Souza
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,27,Av. Presidente Vargas
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,28,&nbsp;Rua Gavi&atilde;o Peixoto
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,29,Avenida Alfredo Coelho de Oliveira
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,30,Rua Araraquara
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,31,Viaduto sobre a Rod. Washintom Luiz
+166,VILA XAVIER SALTO GRANDE via santana,VILA XAVIER / SANTANA_SALTO GRANDE,32,Rua Lilia Eliza Eberli Lupo (Ponto Fina)
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,1,&nbsp;Rua Lilia Eliza Eberli Lupo (Ponto inicial)
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,2,Viaduto sobre a Rodovia Washington Luiz
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,3,Pra&ccedil;a Jos&eacute; da Costa
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,4,Avenida Presidente Vargas
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,5,Pra&ccedil;a Jos&eacute; Benedito de Souza
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,6,Av. Presidente Vargas
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,7,Pra&ccedil;a Thoma Carlton
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,8,Rua Castro Alves
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,9,Avenida Martinho Gerard Holfsel
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,10,Rua Jo&atilde;o Gurgel
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,11,Avenida Espanha
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,12,Rua Comendador Pedro Morgani
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,13,Avenida Jos&eacute; Bonif&aacute;cio
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,14,Rua S&atilde;o Bento
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,15,Avenida Portugal (TCI)
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,16,Rua Ant&ocirc;nio Prado
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,17,Avenida Santo Ant&ocirc;nio
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,18,Rua Bar&atilde;o do Rio Branco
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,19,Avenida Ant&ocirc;nio Louren&ccedil;o Correa
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,20,Rua Mal. Deodoro da Fonseca
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,21,Avenida Paulo da Silveira Ferr&aacute;z
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,22,Rua Cear&aacute;
+166,VILA XAVIER SALTO GRANDE via santana,SALTO GRANDE_SANTANA / VILA XAVIER,23,Avenida Armando Biagioni.
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),1,Avenida Augusto Bernardi
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),2,Rua Lino Morganti
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),3,Avenida Miguel Pocce
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),4,Avenida Jos&eacute; Barbanti Netto
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),5,Avenida Ant&ocirc;nio Hon&oacute;rio Real
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),6,Avenida Prof&deg; Gustavo Fleury Charmillot
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),7,Rua Bento Machado Ramalho
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),8,Rua Jos&eacute; Carlos Temponi
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),9,Rua Dr Mario Opice
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),10,Rua Prof. Virg&iacute;lio Abranches Quint&atilde;o
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),11,Rua Carlos Gomes
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),12,Avenida Padre Francisco Sales Culturato
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),13,Rua S&atilde;o Bento
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),&Aacute;GUAS DO PAIOL / CENTRO (AV PORTUGAL),14,Avenida Portugal (Centro)
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,1,Avenida Portugal (Centro)
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,2,Rua Ant&ocirc;nio Prado
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,3,Avenida Padre Jos&eacute; de Anchieta
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,4,Avenida Alberto Santos Dumont
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,5,Avenida Jos&eacute; Fernandes Monteiro Filho
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,6,Rua R&ecirc;mulo Garita
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,7,Avenida Major Ant&ocirc;nio Mariano Borba
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,8,Rua Raphaela Amoroso Micelli
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,9,Rua Rubem Botelho Falc&atilde;o
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,10,Rua Oscar Taparelli
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,11,Avenida Salvador Bonilha
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,12,Avenida Jo&atilde;o Marciano Theodoro
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,13,Rua Jo&atilde;o Ant&ocirc;nio Bosco Faria
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,14,Viaduto SP 255
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,15,Rua Syn&eacute;sio Waiss Barreto
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,16,Avenida Ant&ocirc;nio Ferreira Luiz Filho
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,17,Rua Engenheiro Jos&eacute; Carlos Blundi
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,18,Avenida Remo Frontarolli
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,19,Rua Dr. Dilson Domingos Funaro
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,20,Avenida Renato Santini
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,21,Rua Engenheiro Marco Ant&ocirc;nio Dentillo
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,22,Avenida Joaquim Teixeira Leite
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,23,Rua Engenheiro Jos&eacute; Carlos Blundi
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,24,Avenida Arid Nasser
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,25,Rua Syn&eacute;sio Wyss Barreto
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,26,Avenida Pedro Grecco
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),CENTRO (AV PORTUGAL)&nbsp;/ HORT&Ecirc;NCIAS,27,Rua Engenheiro Alcides Brunetti (Ponto final).
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),1,Rua Engenheiro Alcides Brunett
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),2,Rua&nbsp; Ant&ocirc;nio Ferreira Luiz Filho
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),3,Rua Syn&eacute;sio Waiss Barreto
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),4,Viaduto SP 255
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),5,Rua Jo&atilde;o Ant&ocirc;nio Bosco Silva Faria
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),6,Rua Ant&ocirc;nio Luiz Ferrari
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),7,Avenida Jo&atilde;o Pieri
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),8,Rua Oscar Taparelli
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),9,Rua Rubens Botelho Falc&atilde;o
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),10,Rua Raphaela Amoroso Micelli
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),11,Avenida Major Ant&ocirc;nio Mariano Borba
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),12,Rua Domingos Paulo Real
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),13,Avenida Jos&eacute; Fernandes M. Filho
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),14,Avenida Alberto Santos Dumont
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),15,Avenida Padre Jos&eacute; de Anchieta
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),16,Rua Ant&ocirc;nio Prado
+171,HORTÊNCIAS / ÁGUAS DO PAIOL (Via São Bento),HORT&Ecirc;NCIAS / CENTRO (AV S&Atilde;O PAULO),17,Avenida S&atilde;o Paulo (Centro) CENTRO (AV S&Atilde;O PAULO)&nbsp;/ &Aacute;GUAS DO PAIOL

@@ -1,0 +1,103 @@
+{
+  "line_id": "5d5d3783d505",
+  "num_linha": "VC14",
+  "headsign": "TCI/SAC/RAF/ATAC/CERV/B VIS/SACHS",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e0397d56-d2ca-4987-bf8d-431450b2fc13",
+      "stop_name": "Rua Antônio Prado 144, Araraquara - São Paulo, 14801-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "a0d07291-4135-4e63-a524-d63254f152e8",
+      "stop_name": "Avenida Sete De Setembro 234, Araraquara - São Paulo, 14807-005, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "2eef7cdb-7e29-4d14-8463-efbbbdab7a69",
+      "stop_name": "Rua Dona Maria Janasi Biagioni 150, Araraquara - São Paulo, 14800-380, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "187294ce-1a08-469f-bcd8-ffb38bc34977",
+      "stop_name": "Rua Dona Maria Janasi Biagioni 17, Araraquara - São Paulo, 14800-380, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "873742c5-2e9b-4642-a49f-6a80de449bb9",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 331, Araraquara - São Paulo, 14800-370, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "126e5bd1-1a8f-400d-a2dc-973427d7dbaa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 150, Araraquara - São Paulo, 14800, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "f3f62659-ba99-48ee-9ada-331518244efb",
+      "stop_name": "Rua Domingos Zanin 600, Araraquara - São Paulo, 14800-250, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "22857991-1ed1-4109-b525-0ba3b4745f09",
+      "stop_name": "Rua Domingos Zanin 264, Araraquara - São Paulo, 14800-250, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "19b3f568-fa82-4811-b155-74efe8f605c2",
+      "stop_name": "Rua Ayrton Senna Araraquara - São Paulo, 14808, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "45142b77-2b28-4e24-ae1d-32ca8c2a0a1d",
+      "stop_name": "Rua Ayrton Senna Araraquara - São Paulo, 14808, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "a14246ea-7152-48c9-a815-3d110ead7b48",
+      "stop_name": "Avenida Aroeiras 1001, Araraquara - São Paulo, 14808, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "8acb0076-0212-4f34-8d69-77581f25c307",
+      "stop_name": "Rua Dos Ipês Araraquara - São Paulo, 14800, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "6be4d9c7-c4ae-4432-8bd7-1862782e9d1d",
+      "stop_name": "Avenida Aroeiras 45, Araraquara - São Paulo, 14800-656, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b2916701-9e90-4c9e-87ce-d348f3830d08",
+      "stop_name": "Rodovia Washington Luís 271, Araraquara - São Paulo, 14801-500, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c96ee80d-323f-4a10-bf34-a702680f9d65",
+      "stop_name": "Rodovia Vicinal Francisco José Zanin Araraquara - São Paulo, 14800-659, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e3200c5e-85a3-48ab-bc8e-12babc2be178",
+      "stop_name": "Rodovia Vicinal Francisco José Zanin 1451, Araraquara - São Paulo, 14800-659, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "955ea902-9e6c-49bc-94cc-f68d69e4c0d6",
+      "stop_name": "Rodovia Vicinal Francisco José Zanin 1451, Araraquara - São Paulo, 14800-659, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "20386e19-3327-47f7-80be-b54153169122",
+      "stop_name": "Rua Sachs Araraquara - São Paulo, 14800, Brasil",
+      "schedule": []
+    }
+  ]
+}

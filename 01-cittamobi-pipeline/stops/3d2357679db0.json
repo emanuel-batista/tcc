@@ -1,0 +1,138 @@
+{
+  "line_id": "3d2357679db0",
+  "num_linha": "VP13",
+  "headsign": "VALE DO SOL / TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "d2473d4a-233a-46b6-ac9a-435236a004af",
+      "stop_name": "Rua Ruy Chiossi 19, Araraquara - São Paulo, 14804-196, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d95f4efc-d969-4f98-aeb6-b6b0179bc56a",
+      "stop_name": "Avenida José Barbanti Netto 978, Araraquara - São Paulo, 14804, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "3c0fe518-051d-4629-a329-7e7c310e8de3",
+      "stop_name": "Avenida Doutor Francisco Oswaldo Castellucci 149, Araraquara - São Paulo, 14804-058, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4fbe82d2-6e7e-473a-b2c1-76dd369fa84d",
+      "stop_name": "Avenida Doutor Francisco Oswaldo Castellucci Araraquara - São Paulo, 14804-396, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "13e4aa73-a4df-4894-9772-76a251b608da",
+      "stop_name": "Avenida Doutor Francisco Oswaldo Castellucci Araraquara - São Paulo, 14804-396, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "31433fdf-a7b3-491a-a23f-4adfbd9d038f",
+      "stop_name": "Avenida Doutor Francisco Oswaldo Castellucci 844, Araraquara - São Paulo, 14804-396, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "7db350b9-90ba-4a5a-8156-1e60b6040ac2",
+      "stop_name": "Avenida Doutor Francisco Oswaldo Castellucci 1163, Araraquara - São Paulo, 14804-396, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "9c801545-ff3b-48cf-8349-dcbc9c3e7c8a",
+      "stop_name": "Avenida Doutor Francisco Oswaldo Castellucci Araraquara - São Paulo, 14804-396, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "37a2dafe-541f-455a-9327-4e6653c60600",
+      "stop_name": "Rua Doutor Mário Opice 41, Araraquara - São Paulo, 14804-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "bf2fe82c-2ec6-412d-8ced-c59698fdc512",
+      "stop_name": "Avenida Professor Eugênio Francisco Malaman 1533, Araraquara - São Paulo, 14802-080, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e86842eb-05f2-42c4-9ccd-399eb3bf3747",
+      "stop_name": "Rua Comendador Pedro Morganti 4134, Araraquara - São Paulo, 14802-140, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e2347589-874e-41d7-99b3-f130af9136d0",
+      "stop_name": "Rua Comendador Pedro Morganti Araraquara - São Paulo, 14801-395, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e25bf675-c696-413b-9b9f-17bf300f4dfa",
+      "stop_name": "Avenida Juiz De Direito Doutor João Pires De Camargo 1045, Araraquara - São Paulo, 14802-030, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c96b977c-e63e-4eed-9a5a-500993aa3c29",
+      "stop_name": "Rua Expedicionários Do Brasil 3194, Araraquara - São Paulo, 14802-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "adabd7a8-4581-44b0-8fcb-abc3da1fdd4a",
+      "stop_name": "Rua Expedicionários Do Brasil 3194, Araraquara - São Paulo, 14802-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b3ee97bb-7f18-49c6-b798-57fabf2d3938",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 812, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "22981ca0-3c6e-432d-b1a0-6cdc4fd1026d",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 303, Araraquara - São Paulo, 14801-250, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "af81cef3-8aaf-464a-9ffc-b16ebba42810",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 95, Araraquara - São Paulo, 14801-250, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "83ad82eb-0b5e-4738-84e0-ca94b3376ac1",
+      "stop_name": "Rua São Bento 2149, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "259c7847-1d04-4927-92da-241af15e2522",
+      "stop_name": "Rua São Bento 2149, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "3b12a616-b4d8-4ac0-824c-c9cecd87e800",
+      "stop_name": "Avenida Cristóvão Colombo 396, Araraquara - São Paulo, 14801-200, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "a0f14fe3-b37e-4ade-8016-8563edd6b450",
+      "stop_name": "Rua São Bento 1380, Araraquara - São Paulo, 14801-300, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "54c80b3c-3f7d-43f1-8e9a-beff213387da",
+      "stop_name": "Avenida José Bonifácio 346, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "8e20bb96-61cd-4600-b594-7aee0a370e01",
+      "stop_name": "Rua São Bento 909, Araraquara - São Paulo, 14801-300, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "bb7c9b3f-ea7a-4444-bba9-cb85bf1698c1",
+      "stop_name": "Avenida Portugal 248, Araraquara - São Paulo, 14801-075, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": []
+    }
+  ]
+}

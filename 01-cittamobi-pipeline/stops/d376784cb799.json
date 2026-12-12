@@ -1,0 +1,73 @@
+{
+  "line_id": "d376784cb799",
+  "num_linha": "VC01",
+  "headsign": "TERMINAL / SANTANA",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "233a6a21-b796-4de6-ac8d-f95a20012350",
+      "stop_name": "Rua Nove De Julho 443, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "85398583-44fd-46c3-b5ea-0e086df62636",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "380d83ad-4b9f-4787-a35d-70f89550109b",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b1041a37-5c68-4007-8440-2027e6ee70ce",
+      "stop_name": "Avenida Barroso 524, Araraquara - São Paulo, 14801-160, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "f4d6675e-4c88-4ec5-9d3f-6d30be8898a3",
+      "stop_name": "Avenida Barroso 469, Araraquara - São Paulo, 14810-160, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "8bb62f5e-2cdc-41c7-be70-8cc7a2b8ef71",
+      "stop_name": "Avenida Barroso 866, Araraquara - São Paulo, 14801-160, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "00d32f52-eabb-4cee-b3d8-5793cd0e2e40",
+      "stop_name": "Avenida Barroso 1253, Araraquara - São Paulo, 14801-160, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "f7ebae1d-fee1-437a-82fe-689f6c404c13",
+      "stop_name": "Avenida Barroso 1355, Araraquara - São Paulo, 14801-160, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "46caf5fa-54b3-4d55-a1eb-7639b89fb55e",
+      "stop_name": "Rua João Gurgel 2591, Araraquara - São Paulo, 14801-405, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e14403ec-4b4a-4f60-95d7-1069529425d1",
+      "stop_name": "Rua João Gurgel 2861, Araraquara - São Paulo, 14801-405, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4d280738-e7da-444b-a0c3-16b043b451a4",
+      "stop_name": "Avenida São Geraldo 1557, Araraquara - São Paulo, 14801-210, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "0642727d-54ce-4eeb-8aa1-aef019116b18",
+      "stop_name": "Rua Dos Libaneses 2594, Araraquara - São Paulo, 14801-165, Brasil",
+      "schedule": []
+    }
+  ]
+}

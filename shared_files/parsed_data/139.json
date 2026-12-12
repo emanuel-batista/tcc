@@ -1,0 +1,118 @@
+{
+  "route_id": "139",
+  "route_name": "FUNDAÇÃO CASA / CR",
+  "scraped_at": "2026-05-26T15:37:33.995Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "CENTRO (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA",
+        "times": [
+          "06:30",
+          "07:35",
+          "12:08",
+          "15:30",
+          "16:55",
+          "18:00"
+        ]
+      },
+      {
+        "direction": "FUNDA&Ccedil;&Atilde;O CASA / CENTRO (AV S&Atilde;O PAULO)",
+        "times": [
+          "07:45",
+          "11:30",
+          "12:25",
+          "18:10"
+        ]
+      },
+      {
+        "direction": "RANDON / CENTRO (AV S&Atilde;O PAULO)",
+        "times": [
+          "12:35",
+          "15:50",
+          "17:10"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "TERMINAL (AV. PORTUGAL)",
+        "times": [
+          "12:30",
+          "15:30"
+        ]
+      },
+      {
+        "direction": "FUNDA&Ccedil;&Atilde;O CASA",
+        "times": [
+          "13:00",
+          "16:00"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO)",
+      "streets": [
+        "&nbsp;Via de Acesso Abdo Najm",
+        "Avenida Jo&atilde;o Batista de Oliveira",
+        "Alameda Paulista",
+        "Avenida Dr. Leite de Moraes",
+        "Rua Padre Luciano",
+        "Avenida S&atilde;o Paulo (Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL (AV PORTUGAL) / FUNDA&Ccedil;&Atilde;O CASA",
+      "streets": [
+        "&nbsp;Avenida Portugal",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida Santo Ant&ocirc;nio",
+        "Avenida Jo&atilde;o Batista de Oliveira",
+        "Via de Acesso Abdo Najm",
+        "Rua Pedro Sanches Alcar&aacute;s",
+        "Avenida Hor&aacute;cio Campus Martinez",
+        "Rua Alcides de Lorenzo",
+        "Avenida Jos&eacute; Gorla",
+        "Funda&ccedil;&atilde;o Casa."
+      ]
+    },
+    {
+      "direction": "FUNDA&Ccedil;&Atilde;O CASA / CR",
+      "streets": [
+        "&nbsp;Avenida Jos&eacute; Gorla",
+        "RuaAlides de Lorenzo",
+        "Avenida Hor&aacute;cio Campos Martinez",
+        "Rua Pedro Sanches Alcar&aacute;s",
+        "Avenida Sem Nome",
+        "CR."
+      ]
+    },
+    {
+      "direction": "CR / FUNDA&Ccedil;&Atilde;O CASA",
+      "streets": [
+        "&nbsp;Avenida Sem Nome",
+        "Rua Pedro Sanches Alcar&aacute;s",
+        "Avenida Hor&aacute;cio Campos Martinez",
+        "Rua Alcides de Lorenzo",
+        "Avenida Jos&eacute; Gorla",
+        "Funda&ccedil;&atilde;o Casa."
+      ]
+    },
+    {
+      "direction": "FUNDA&Ccedil;&Atilde;O CASA / TERMINAL (AV S&Atilde;O PAULO)",
+      "streets": [
+        "&nbsp;Avenida Jos&eacute; Gorla",
+        "Rua Alcides de Lorenzo",
+        "Avenida Horacio Campos Martinez",
+        "Rua Pedro Sanches Alcar&aacute;s",
+        "Via de Acesso Abdo Najm",
+        "Avenida Jo&atilde;o Batista de Oliveira",
+        "Alameda Paulista",
+        "Avenida Dr. Leite de Moraes",
+        "Rua Padre Luciano",
+        "Avenida S&atilde;o Paulo (Terminal)."
+      ]
+    }
+  ]
+}

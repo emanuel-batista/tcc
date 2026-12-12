@@ -1,0 +1,314 @@
+{
+  "line_id": "875c5a957bd0",
+  "num_linha": "VP28",
+  "headsign": "TERMINAL / ASS. BELA VISTA",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "abe8d309-621d-49c3-8216-a49aaf257db4",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 150, Araraquara - São Paulo, 14807, Brasil",
+      "schedule": [
+        "11:30",
+        "16:25",
+        "18:45"
+      ]
+    },
+    {
+      "stop_id": "0df73f7a-cb8b-46c5-822e-e30985156666",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 170, Araraquara - São Paulo, 14807-120, Brasil",
+      "schedule": [
+        "11:30",
+        "16:25",
+        "18:45"
+      ]
+    },
+    {
+      "stop_id": "00c1a63c-7282-489a-9032-f2272b3a298a",
+      "stop_name": "Rua Capitão José Sabino Sampaio 344, Araraquara - São Paulo, 14807-060, Brasil",
+      "schedule": [
+        "11:32",
+        "16:27",
+        "18:47"
+      ]
+    },
+    {
+      "stop_id": "ba505ce4-bb53-4e77-9ff5-68380a0979e1",
+      "stop_name": "Rua Nove De Julho 181, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "11:33",
+        "16:28",
+        "18:48"
+      ]
+    },
+    {
+      "stop_id": "2d61539c-b82f-46b3-9308-42ce5c4ff771",
+      "stop_name": "Rua Nove De Julho 443, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "11:34",
+        "16:29",
+        "18:49"
+      ]
+    },
+    {
+      "stop_id": "a0d07291-4135-4e63-a524-d63254f152e8",
+      "stop_name": "Avenida Sete De Setembro 234, Araraquara - São Paulo, 14807-005, Brasil",
+      "schedule": [
+        "11:36",
+        "16:31",
+        "18:51"
+      ]
+    },
+    {
+      "stop_id": "132c1c27-7e91-4b17-86a0-77289083dfbe",
+      "stop_name": "Avenida Sete De Setembro 499, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "11:37",
+        "16:32",
+        "18:52"
+      ]
+    },
+    {
+      "stop_id": "ca18a117-74e2-4adc-807e-364e1be6ce0d",
+      "stop_name": "Avenida Sete De Setembro 1088, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "11:38",
+        "16:33",
+        "18:53"
+      ]
+    },
+    {
+      "stop_id": "3b418bda-d1d9-4984-bf88-7315e255527a",
+      "stop_name": "Avenida Sete De Setembro 1441, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "11:39",
+        "16:34",
+        "18:54"
+      ]
+    },
+    {
+      "stop_id": "3ef1e49d-30ec-4f91-a604-3a09389f478f",
+      "stop_name": "Avenida Presidente Vargas 1746, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "11:40",
+        "16:35",
+        "18:55"
+      ]
+    },
+    {
+      "stop_id": "2ab76378-55bf-458d-96ba-40d335b8ac0a",
+      "stop_name": "Avenida Presidente Vargas 1770, Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "11:41",
+        "16:36",
+        "18:56"
+      ]
+    },
+    {
+      "stop_id": "a931dd5e-0c9b-4c40-b499-ca79d3e6d174",
+      "stop_name": "Avenida Sorocaba 154, Araraquara - São Paulo, 14800-050, Brasil",
+      "schedule": [
+        "11:42",
+        "16:37",
+        "18:57"
+      ]
+    },
+    {
+      "stop_id": "6c32cec1-85c2-4210-b35b-ebeadf7c97e9",
+      "stop_name": "Rua Professor Francisco Degni 55, Araraquara - São Paulo, 14800-900, Brasil",
+      "schedule": [
+        "11:43",
+        "16:38",
+        "18:58"
+      ]
+    },
+    {
+      "stop_id": "1a267f39-2961-4570-9330-18836ff8b10e",
+      "stop_name": "Via De Acesso Rubens José Bombardi Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "11:44",
+        "16:39",
+        "18:59"
+      ]
+    },
+    {
+      "stop_id": "28fe4bff-cd13-4c17-9c3e-a57dc9ab483c",
+      "stop_name": "Via De Acesso Rubens José Bombardi Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "11:44",
+        "16:39",
+        "18:59"
+      ]
+    },
+    {
+      "stop_id": "e1814d94-b407-4fa2-93d6-04a18669fbd2",
+      "stop_name": "Rodovia Vicinal Abílio Augusto Corrêa 200, Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "11:45",
+        "16:40",
+        "19:00"
+      ]
+    },
+    {
+      "stop_id": "403d704e-e39b-4950-91ab-29dea57cb0ff",
+      "stop_name": "Rodovia Vicinal Abílio Augusto Corrêa Araraquara - São Paulo, 14700-000, Brasil",
+      "schedule": [
+        "11:46",
+        "16:41",
+        "19:01"
+      ]
+    },
+    {
+      "stop_id": "30e8c27c-2a56-4e9e-888c-850a5de1a08b",
+      "stop_name": "Rodovia Vicinal Abílio Augusto Corrêa Araraquara - São Paulo, 14700-000, Brasil",
+      "schedule": [
+        "11:47",
+        "16:42",
+        "19:02"
+      ]
+    },
+    {
+      "stop_id": "7b4a2651-8457-4c0d-8b30-98862890c430",
+      "stop_name": "Vicinal Abilio Augusto Correia 43 7, Araraquara - São Paulo, 14700-000, Brasil",
+      "schedule": [
+        "11:53",
+        "16:48",
+        "19:08"
+      ]
+    },
+    {
+      "stop_id": "15180018-9e26-4fa5-8473-1f3b89376e7a",
+      "stop_name": "Ara-040 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "11:58",
+        "16:53",
+        "19:13"
+      ]
+    },
+    {
+      "stop_id": "8011731a-89f5-4094-a25a-9ad65db715c0",
+      "stop_name": "Ara-040 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "11:59",
+        "16:54",
+        "19:14"
+      ]
+    },
+    {
+      "stop_id": "316f7b0a-5e6c-4598-95e1-33472c86f158",
+      "stop_name": "Ara-040 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "11:59",
+        "16:54",
+        "19:14"
+      ]
+    },
+    {
+      "stop_id": "194f0abd-e177-46f8-abac-d07204808b4b",
+      "stop_name": "Ara-040 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "11:59",
+        "16:54",
+        "19:14"
+      ]
+    },
+    {
+      "stop_id": "c53a986a-9d75-42cd-ba1e-03df58798ed2",
+      "stop_name": "Ara-040 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "12:00",
+        "16:55",
+        "19:15"
+      ]
+    },
+    {
+      "stop_id": "faa10782-63f3-4084-8242-d15fbe6cc050",
+      "stop_name": "Ara-040 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "12:00",
+        "16:55",
+        "19:15"
+      ]
+    },
+    {
+      "stop_id": "362548df-4a29-41a7-bf4d-597334230edd",
+      "stop_name": "Ara-040 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "12:01",
+        "16:56",
+        "19:16"
+      ]
+    },
+    {
+      "stop_id": "5e223940-d30f-46d1-9d42-2d756936eb03",
+      "stop_name": "Ara-040 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "12:03",
+        "16:58",
+        "19:18"
+      ]
+    },
+    {
+      "stop_id": "39882c3c-0797-448e-832b-a55f7a2b43b3",
+      "stop_name": "Ara-040 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "12:05",
+        "17:00",
+        "19:20"
+      ]
+    },
+    {
+      "stop_id": "dcef58c3-ba25-4f90-85b1-3d253d7f879f",
+      "stop_name": "Avenida Dois Araraquara - São Paulo, 14800-890, Brasil",
+      "schedule": [
+        "12:05",
+        "17:00",
+        "19:20"
+      ]
+    },
+    {
+      "stop_id": "3102f10f-7360-4cbc-b45f-72592b71e553",
+      "stop_name": "Avenida Dois Araraquara - São Paulo, 14800-890, Brasil",
+      "schedule": [
+        "12:06",
+        "17:01",
+        "19:21"
+      ]
+    },
+    {
+      "stop_id": "cb4bd183-1563-49ef-8886-a213f262239a",
+      "stop_name": "Avenida Dois Araraquara - São Paulo, 14800-890, Brasil",
+      "schedule": [
+        "12:07",
+        "17:02",
+        "19:22"
+      ]
+    },
+    {
+      "stop_id": "b5abe322-6d12-448e-9613-f13e22fcbc92",
+      "stop_name": "Avenida Dois Araraquara - São Paulo, 14800-890, Brasil",
+      "schedule": [
+        "12:07",
+        "17:02",
+        "19:22"
+      ]
+    },
+    {
+      "stop_id": "dd41496a-866a-4ec8-8008-132138d66621",
+      "stop_name": "Rua 7 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "12:08",
+        "17:03",
+        "19:23"
+      ]
+    },
+    {
+      "stop_id": "3fa112f4-baa4-43a0-a3b7-38b3b4543c70",
+      "stop_name": "Rua 8 Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "12:09",
+        "17:04",
+        "19:24"
+      ]
+    }
+  ]
+}

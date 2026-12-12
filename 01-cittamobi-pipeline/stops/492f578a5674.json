@@ -1,0 +1,255 @@
+{
+  "line_id": "492f578a5674",
+  "num_linha": "VP26",
+  "headsign": "TAMOIO / TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "a409aab1-96e9-4231-b375-96e6a825b05d",
+      "stop_name": "Avenida Otto Ernani Muller Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "07:27",
+        "08:52",
+        "11:42",
+        "14:32",
+        "20:32",
+        "21:37",
+        "22:42"
+      ]
+    },
+    {
+      "stop_id": "1d95c6dd-c80e-4dcb-ae50-a59615936659",
+      "stop_name": "Rua Ângelo Argenton Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "07:27",
+        "08:52",
+        "11:42",
+        "14:32",
+        "20:32",
+        "21:37",
+        "22:42"
+      ]
+    },
+    {
+      "stop_id": "43ca3ce4-fee4-4210-9886-29d02c1ae857",
+      "stop_name": "Rua Imaculada Conceição Araraquara - São Paulo, 14801-400, Brasil",
+      "schedule": [
+        "07:29",
+        "08:54",
+        "11:44",
+        "14:34",
+        "20:34",
+        "21:39",
+        "22:44"
+      ]
+    },
+    {
+      "stop_id": "c57bd91d-ba2b-4d87-b041-6a6b0ceab383",
+      "stop_name": "Avenida Bernardino Arantes De Almeida 74, Araraquara - São Paulo, 14800-540, Brasil",
+      "schedule": [
+        "07:30",
+        "08:55",
+        "11:45",
+        "14:35",
+        "20:35",
+        "21:40",
+        "22:45"
+      ]
+    },
+    {
+      "stop_id": "579b3ddf-f4c2-4a7d-95cd-0c900d569341",
+      "stop_name": "Avenida Bernardino Arantes De Almeida 310, Araraquara - São Paulo, 14800-540, Brasil",
+      "schedule": [
+        "07:30",
+        "08:55",
+        "11:45",
+        "14:35",
+        "20:35",
+        "21:40",
+        "22:45"
+      ]
+    },
+    {
+      "stop_id": "813cf702-717a-4824-8d9c-ca1cc4597f14",
+      "stop_name": "Rua Dos Libaneses 263, Araraquara - São Paulo, 14800-165, Brasil",
+      "schedule": [
+        "07:31",
+        "08:56",
+        "11:46",
+        "14:36",
+        "20:36",
+        "21:41",
+        "22:46"
+      ]
+    },
+    {
+      "stop_id": "a2f961fb-9c9c-44a3-8d78-57e2547ba144",
+      "stop_name": "Avenida Bernardino Arantes De Almeida 655, Araraquara - São Paulo, 14800-540, Brasil",
+      "schedule": [
+        "07:31",
+        "08:56",
+        "11:46",
+        "14:36",
+        "20:36",
+        "21:41",
+        "22:46"
+      ]
+    },
+    {
+      "stop_id": "38593a6c-66b8-4245-abee-7cb1227f01ca",
+      "stop_name": "Rua Victor Lacorte 303, Araraquara - São Paulo, 14800-120, Brasil",
+      "schedule": [
+        "07:32",
+        "08:57",
+        "11:47",
+        "14:37",
+        "20:37",
+        "21:42",
+        "22:47"
+      ]
+    },
+    {
+      "stop_id": "0595b3fb-a8dd-40e5-984f-329563d73bb4",
+      "stop_name": "Avenida Francisco Sampaio Peixoto 687, Araraquara - São Paulo, 14800-530, Brasil",
+      "schedule": [
+        "07:32",
+        "08:57",
+        "11:47",
+        "14:37",
+        "20:37",
+        "21:42",
+        "22:47"
+      ]
+    },
+    {
+      "stop_id": "4c179e70-773f-434e-bfe6-6c4834537dc6",
+      "stop_name": "Avenida Francisco Sampaio Peixoto 503, Araraquara - São Paulo, 14800-530, Brasil",
+      "schedule": [
+        "07:33",
+        "08:58",
+        "11:48",
+        "14:38",
+        "20:38",
+        "21:43",
+        "22:48"
+      ]
+    },
+    {
+      "stop_id": "910f685d-87cc-436c-bbe8-62094044390e",
+      "stop_name": "Rua Imaculada Conceição Araraquara - São Paulo, 14801-400, Brasil",
+      "schedule": [
+        "07:34",
+        "08:59",
+        "11:49",
+        "14:39",
+        "20:39",
+        "21:44",
+        "22:49"
+      ]
+    },
+    {
+      "stop_id": "fd21f730-1de6-4545-9681-b1e781c066e5",
+      "stop_name": "Avenida José Cezarini 271, Araraquara - São Paulo, 14800-510, Brasil",
+      "schedule": [
+        "07:35",
+        "09:00",
+        "11:50",
+        "14:40",
+        "20:40",
+        "21:45",
+        "22:50"
+      ]
+    },
+    {
+      "stop_id": "49e0297b-1e5e-4a68-9f35-1709ec522d7f",
+      "stop_name": "Avenida José Cezarini 79, Araraquara - São Paulo, 14800-510, Brasil",
+      "schedule": [
+        "07:35",
+        "09:00",
+        "11:50",
+        "14:40",
+        "20:40",
+        "21:45",
+        "22:50"
+      ]
+    },
+    {
+      "stop_id": "870cab32-5bd7-41f4-b696-4f5c7048d6ac",
+      "stop_name": "Avenida Júlio Ursolino Pedroso Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "07:37",
+        "09:02",
+        "11:52",
+        "14:42",
+        "20:42",
+        "21:47",
+        "22:52"
+      ]
+    },
+    {
+      "stop_id": "fef41be6-914b-4e8d-beab-d915231f7350",
+      "stop_name": "Rua Voluntários Da Pátria Araraquara - São Paulo, 14801-320, Brasil",
+      "schedule": [
+        "07:38",
+        "09:03",
+        "11:53",
+        "14:43",
+        "20:43",
+        "21:48",
+        "22:53"
+      ]
+    },
+    {
+      "stop_id": "0df73f7a-cb8b-46c5-822e-e30985156666",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 170, Araraquara - São Paulo, 14807-120, Brasil",
+      "schedule": [
+        "07:39",
+        "09:04",
+        "11:54",
+        "14:44",
+        "20:44",
+        "21:49",
+        "22:54"
+      ]
+    },
+    {
+      "stop_id": "e0397d56-d2ca-4987-bf8d-431450b2fc13",
+      "stop_name": "Rua Antônio Prado 144, Araraquara - São Paulo, 14801-270, Brasil",
+      "schedule": [
+        "07:43",
+        "09:08",
+        "11:58",
+        "14:48",
+        "20:48",
+        "21:53",
+        "22:58"
+      ]
+    },
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": [
+        "07:45",
+        "09:10",
+        "12:00",
+        "14:50",
+        "20:50",
+        "21:55",
+        "23:00"
+      ]
+    },
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "07:50",
+        "09:15",
+        "12:05",
+        "14:55",
+        "20:55",
+        "22:00",
+        "23:05"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "route_id": "130",
+  "route_name": "CORUJÃO LESTE",
+  "scraped_at": "2026-05-26T15:37:16.050Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "CORUJ&Atilde;O LESTE&nbsp;(AV S&Atilde;O PAULO)",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "CORUJ&Atilde;O LESTE&nbsp;(AV S&Atilde;O PAULO)",
+        "times": [
+          "23:00",
+          "00:00"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "CORUJ&Atilde;O LESTE&nbsp;(AV S&Atilde;O PAULO)",
+        "times": [
+          "23:00",
+          "00:00"
+        ]
+      }
+    ]
+  },
+  "itineraries": []
+}

@@ -1,0 +1,462 @@
+{
+  "route_id": "147",
+  "route_name": "MARIA LUIZA / VICTORIO DE SANTI",
+  "scraped_at": "2026-05-26T15:37:47.559Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "JD. MARIA LUIZA / CENTRO&nbsp; (AV PORTUGAL)",
+        "times": [
+          "05:15",
+          "05:45",
+          "06:15",
+          "06:46",
+          "07:17",
+          "07:48",
+          "08:19",
+          "08:50",
+          "09:20",
+          "10:00",
+          "10:40",
+          "11:20",
+          "12:00",
+          "12:40",
+          "13:20",
+          "14:00",
+          "14:40",
+          "15:20",
+          "15:51",
+          "16:22",
+          "16:53",
+          "17:24",
+          "17:55",
+          "18:26",
+          "19:05",
+          "19:46",
+          "20:46",
+          "21:46",
+          "22:41"
+        ]
+      },
+      {
+        "direction": "CENTRO (AV PORTUGAL) / VICT&Oacute;RIO&nbsp;DE SANTI",
+        "times": [
+          "05:47",
+          "06:18",
+          "06:48",
+          "07:19",
+          "07:50",
+          "08:21",
+          "08:52",
+          "09:52",
+          "10:32",
+          "11:12",
+          "11:52",
+          "12:32",
+          "13:12",
+          "13:52",
+          "14:32",
+          "15:12",
+          "15:52",
+          "16:24",
+          "16:55",
+          "17:26",
+          "17:57",
+          "18:28",
+          "18:59",
+          "19:38",
+          "20:17",
+          "21:17",
+          "22:17",
+          "23:12"
+        ]
+      },
+      {
+        "direction": "VICT&Oacute;RIO&nbsp;DE SANTI / CENTRO (AV S&Atilde;O PAULO)",
+        "times": [
+          "05:15",
+          "05:45",
+          "06:15",
+          "06:45",
+          "07:15",
+          "07:47",
+          "08:20",
+          "09:00",
+          "09:40",
+          "10:20",
+          "11:00",
+          "11:40",
+          "12:20",
+          "13:00",
+          "13:40",
+          "14:20",
+          "15:00",
+          "15:40",
+          "16:20",
+          "16:54",
+          "17:25",
+          "17:56",
+          "18:41",
+          "19:39",
+          "20:44",
+          "21:44",
+          "22:44"
+        ]
+      },
+      {
+        "direction": "CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA",
+        "times": [
+          "05:43",
+          "06:13",
+          "06:43",
+          "07:13",
+          "07:43",
+          "08:15",
+          "08:48",
+          "09:28",
+          "10:08",
+          "10:48",
+          "11:28",
+          "12:08",
+          "12:48",
+          "13:28",
+          "14:08",
+          "14:48",
+          "15:28",
+          "16:08",
+          "16:48",
+          "17:22",
+          "17:53",
+          "18:24",
+          "19:09",
+          "20:06",
+          "21:11",
+          "22:11",
+          "23:10"
+        ]
+      },
+      {
+        "direction": "HOR&Aacute;RIOS DE ATENDIMENTO DO CORUJ&Atilde;O REGI&Atilde;O ATENDIDA&nbsp;PELO CORUJ&Atilde;O OESTE",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "JD. MARIA LUIZA / CENTRO&nbsp; (AV PORTUGAL)",
+        "times": [
+          "05:15",
+          "06:11",
+          "07:11",
+          "08:11",
+          "09:11",
+          "10:11",
+          "11:11",
+          "12:11",
+          "13:11",
+          "14:14",
+          "15:17",
+          "16:20",
+          "17:23",
+          "18:26",
+          "19:29",
+          "20:32",
+          "21:38",
+          "22:33"
+        ]
+      },
+      {
+        "direction": "CENTRO (AV PORTUGAL) / VICT&Oacute;RIO&nbsp;DE SANTI",
+        "times": [
+          "05:45",
+          "06:41",
+          "07:41",
+          "09:41",
+          "10:41",
+          "11:41",
+          "12:41",
+          "13:41",
+          "14:44",
+          "15:47",
+          "16:50",
+          "17:53",
+          "18:56",
+          "19:59",
+          "21:02",
+          "22:08"
+        ]
+      },
+      {
+        "direction": "VICTORIO&nbsp;DE SANTI / CENTRO (AV S&Atilde;O PAULO)",
+        "times": [
+          "05:15",
+          "06:14",
+          "07:10",
+          "08:10",
+          "09:10",
+          "10:10",
+          "11:10",
+          "12:10",
+          "13:10",
+          "14:10",
+          "15:13",
+          "16:16",
+          "17:19",
+          "18:22",
+          "19:25",
+          "20:28",
+          "21:35"
+        ]
+      },
+      {
+        "direction": "CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA",
+        "times": [
+          "05:43",
+          "06:42",
+          "07:38",
+          "08:38",
+          "09:38",
+          "10:38",
+          "11:38",
+          "12:38",
+          "13:38",
+          "14:38",
+          "15:41",
+          "16:44",
+          "17:47",
+          "18:50",
+          "19:53",
+          "20:56",
+          "22:03"
+        ]
+      },
+      {
+        "direction": "HOR&Aacute;RIOS DE ATENDIMENTO DO CORUJ&Atilde;O REGI&Atilde;O ATENDIDA&nbsp;PELO CORUJ&Atilde;O OESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "JD. MARIA LUIZA / CENTRO (AV PORTUGAL)",
+        "times": [
+          "05:13",
+          "07:10",
+          "08:10",
+          "09:10",
+          "10:10",
+          "11:20",
+          "12:20",
+          "13:20",
+          "14:20",
+          "15:20",
+          "16:20",
+          "17:20",
+          "19:10",
+          "21:00",
+          "22:45"
+        ]
+      },
+      {
+        "direction": "CENTRO (AV PORTUGAL) / VICT&Oacute;RIO&nbsp;DE SANTI",
+        "times": [
+          "05:43",
+          "07:40",
+          "08:40",
+          "09:40",
+          "11:50",
+          "12:50",
+          "13:50",
+          "14:50",
+          "15:50",
+          "17:50",
+          "19:40",
+          "21:30"
+        ]
+      },
+      {
+        "direction": "VICT&Oacute;RIO&nbsp;DE SANTI / CENTRO (AV S&Atilde;O PAULO)",
+        "times": [
+          "06:14",
+          "08:15",
+          "09:15",
+          "10:25",
+          "12:15",
+          "13:25",
+          "14:25",
+          "15:25",
+          "16:25",
+          "18:13",
+          "20:03",
+          "21:53"
+        ]
+      },
+      {
+        "direction": "CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA",
+        "times": [
+          "06:40",
+          "07:40",
+          "08:40",
+          "09:40",
+          "10:50",
+          "11:40",
+          "12:40",
+          "13:50",
+          "14:50",
+          "15:50",
+          "16:50",
+          "18:35",
+          "20:25",
+          "22:15"
+        ]
+      },
+      {
+        "direction": "HOR&Aacute;RIOS DE ATENDIMENTO DO CORUJ&Atilde;O REGI&Atilde;O ATENDIDA&nbsp;PELO CORUJ&Atilde;O OESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "JD. MARIA LUIZA / CENTRO (AV PORTUGAL)",
+      "streets": [
+        "Rua Dr. Jos&eacute; Augusto de Arruda&nbsp;Botelho(Ponto Final)",
+        "Avenida Sargento Vital M. B. Lopes",
+        "Rua Paschoal Meaulo",
+        "&nbsp; Avenida Orlando Schitini",
+        "Rua Jurandyr Gon&ccedil;alves Ferreira",
+        "Avenida Silvio Cruz",
+        "Rua &Aacute;lvaro Alves da Silva",
+        "Avenida Orlando Schitini",
+        "Rua Jos&eacute; Barbieri Neto",
+        "Rua Vereador M&aacute;rio Ananias",
+        "Rua Henrique Lupo",
+        "Avenida Corina David",
+        "Rua Rolando Lupo",
+        "Avenida Orestes Pieroni Gobbo",
+        "Avenida Walter Medeiros Mauro",
+        "Avenida Benito Barbieri",
+        "Rua Napole&atilde;o Selmi Dei",
+        "Avenida Bento de Abreu",
+        "Rua S&atilde;o Bento",
+        "Avenida Portugal (Centro)"
+      ]
+    },
+    {
+      "direction": "CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI",
+      "streets": [
+        "Avenida Portugal",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida Padre Jos&eacute; de Anchieta",
+        "Avenida Alberto Santos Dumont",
+        "Rua Papa Paulo VI",
+        "Avenida Papa Pio X",
+        "Rua Adalgiza Delbon Michetti",
+        "Avenida Alfredo Gabriel Haddad",
+        "Avenida Papa Paulo VI",
+        "Avenida Joaquim Fazolaro",
+        "Rua Luiz Soler",
+        "Avenida Cairbar Schutel",
+        "Rua M&aacute;rio Barbugli",
+        "Avenida Celso Pereira Barbosa",
+        "Rua Geraldo Petitto",
+        "Avenida Orlando Jayme Donato",
+        "Rua Lav&iacute;nio de Arruda Falc&atilde;o",
+        "Avenida Humberto Biagioni",
+        "Avenida Moacir Berwerte",
+        "Rua Milton Falcoski",
+        "Avenida Francisco Zavatti",
+        "Rua Dr. Jadwiga Niedzielski",
+        "Rua Ant&ocirc;nio Pedroso Pimentel",
+        "Avenida Francisco Zavatti (Ponto final)"
+      ]
+    },
+    {
+      "direction": "V. DE SANTI / CENTRO (AV S&Atilde;O PAULO)",
+      "streets": [
+        "Avenida Francisco Zavatti",
+        "Avenida Milton Falcoski",
+        "Avenida Moacir Berwerte",
+        "Avenida Humberto Biagioni",
+        "Rua Lavineo de Arruda Falc&atilde;o",
+        "Avenida Orlando Jayme Donato",
+        "Rua Ant&ocirc;nio Maria Brand&atilde;o",
+        "Avenida Celso Pereira Barbosa",
+        "Rua M&aacute;rio Barbugli",
+        "Avenida Caibar Schutel",
+        "Rua Lu&iacute;s Soler",
+        "Avenida Ant&ocirc;nio de Pereira de Carvalho",
+        "Rua Benevenuto Colombo",
+        "Rua Papa Jo&atilde;o XXIII",
+        "Avenida Alberto Santos Dumont",
+        "Avenida Padre Jos&eacute; de Anchieta",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida S&atilde;o Paulo (Centro)"
+      ]
+    },
+    {
+      "direction": "CENTRO (AV S&Atilde;O PAULO) / JD. MARIA LUIZA",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Bento de Abreu",
+        "Rua Napole&atilde;o Selmi Dei",
+        "Avenida Armando Corr&ecirc;a de Siqueira",
+        "Rua Domingos Barbieri",
+        "Avenida Benito Barbieri",
+        "Rua Walter Medeiros Mauro",
+        "Rua Henrique Lupo",
+        "Avenida Luiza Helena de Barros",
+        "Rua Geraldo Gon&ccedil;alves",
+        "Avenida Dra. Corina David",
+        "Rua Henrique Lupo",
+        "Rua Jos&eacute; Barbieri Neto",
+        "Avenida Orlando Schitini",
+        "Rua Dr. Jos&eacute; Augusto de Arruda&nbsp;Botelho (Ponto Final)."
+      ]
+    },
+    {
+      "direction": "CENTRO (AV S&Atilde;O PAULO) / V. DE SANTI",
+      "streets": [
+        "Avenida Portugal",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida Padre Jos&eacute; de Anchieta",
+        "Avenida Alberto Santos Dumont",
+        "Rua Papa Paulo VI",
+        "Avenida Papa Pio X",
+        "Rua Adalgiza Delbon Michetti",
+        "Avenida Alfredo Gabriel Haddad",
+        "Avenida Papa Paulo VI",
+        "Avenida Joaquim Fazolaro",
+        "Rua Luiz Soler",
+        "Avenida Cairbar Schutel",
+        "Rua M&aacute;rio Barbugli",
+        "Avenida Celso Pereira Barbosa",
+        "Rua Paulo Geraldo de Mori",
+        "Avenida Benedito Aquino",
+        "Avenida Alberto Santos Dumont",
+        "Rua Jos&eacute; Fioravanti Borchi",
+        "Avenida Ant&ocirc;nio Cavallari",
+        "Avenida Celso Pereira Barbosa",
+        "Rua Geraldo Petitto",
+        "Avenida Orlando Jayme Donato",
+        "&nbsp;Rua Lav&iacute;nio de Arruda Falc&atilde;o",
+        "Avenida Humberto Biagioni",
+        "Avenida Moacir Berwerth",
+        "Rua Milton Falcoski",
+        "Avenida Francisco Zavatti",
+        "Rua Dr. Jadwiga Niedzielski",
+        "Rua&nbsp;Ant&ocirc;nio Pedroso Pimentel",
+        "Avenida Francisco Zavatti (Ponto final)"
+      ]
+    }
+  ]
+}

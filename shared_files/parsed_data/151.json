@@ -1,0 +1,115 @@
+{
+  "route_id": "151",
+  "route_name": "RAFAELA (Via Oitis)",
+  "scraped_at": "2026-05-26T15:37:58.917Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "",
+        "times": [
+          "05:35",
+          "06:30",
+          "07:05",
+          "07:40",
+          "12:32",
+          "15:00",
+          "16:55",
+          "17:15"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:50",
+          "06:40",
+          "07:15",
+          "07:52",
+          "15:25",
+          "17:05",
+          "17:25"
+        ]
+      },
+      {
+        "direction": "HOR&Aacute;RIOS ATENDIMENTO CORUJ&Atilde;O (NORTE, SUL, LESTE E OESTE)",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": []
+  },
+  "itineraries": [
+    {
+      "direction": "TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA (VIA OITIS)",
+      "streets": [
+        "Avenida Portugal",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida Padre Jose Anchieta",
+        "Avenida Eng&ordm; Camilo Dinucci",
+        "Avenida Jo&atilde;o Ramos da Costa",
+        "Rua Bernardo Monteiro",
+        "Rua Luciana Maria Machado (Ponto Final)."
+      ]
+    },
+    {
+      "direction": "RAFAELA (VIA OITIS) / TERMINAL",
+      "streets": [
+        "Rua Marcos Rogerio Pierini Nunes",
+        "&nbsp;Rua Airton Senna da Silva",
+        "Rua Francisco Carlos Merlos",
+        "Rua Walter Rodrigues Mour&atilde;o",
+        "Avenida Jos&eacute; Nogueira Neves",
+        "Rua Leonilda Santarelli Braga",
+        "Avenida Maria Ant&ocirc;nia Camargo de Oliveira",
+        "Avenida Djalma Dutra",
+        "Rua 9 de Julho",
+        "Avenida Portugal (Terminal)."
+      ]
+    },
+    {
+      "direction": "RAFAELA/ DISTRIBUIDORA",
+      "streets": [
+        "Rua Luciana Maria Machado",
+        "Rua Tr&ecirc;s",
+        "Rua Airton Senna da Silva",
+        "Rua Francisco Carlos Merlos",
+        "Rua Walter Rodrigues Mour&atilde;o",
+        "Avenida Atanazio Fernandes Junior",
+        "Rua dos Ip&ecirc;s",
+        "Avenida Aroeiras (Ponto Final)."
+      ]
+    },
+    {
+      "direction": "DISTRIBUIDORA/TERMINAL",
+      "streets": [
+        "Avenida Aroeiras",
+        "Rua Airton Senna da Silva",
+        "Rua Francisco Carlos Merlos",
+        "Rua Walter Rodrigues Mour&atilde;o",
+        "Avenida Jos&eacute; Nogueira Neves",
+        "Rua Leonilda Santarelli Braga",
+        "Avenida Maria Ant&ocirc;nia Camargo de Oliveira",
+        "Av Djalma Dutra",
+        "Rua 9 de Julho",
+        "Avenida Portugal (Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL&nbsp;(AV PORTUGAL) / RAFAELA",
+      "streets": [
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida Santo Ant&ocirc;nio",
+        "Rua Naym Jorge (RECANTO FELIZ)",
+        "Rua Alexandre Rodrigues dos Santos",
+        "Rua Ant&ocirc;nio Picaroni",
+        "Avenida Dr Leite de Moraes",
+        "Rua Padre Luciano",
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Portugal (Terminal)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "route_id": "156",
+  "route_name": "SÃO JOSÉ( Via CEDEFACE/Hospital dos Olhos/Unidade de retaguarda do Melhado)/ SANTA ANGELINA (Via Cambuy)",
+  "scraped_at": "2026-05-26T15:38:05.795Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "S&Atilde;O JOS&Eacute; (VIA RODOVI&Aacute;RIA) / CENTRO (AV S&Atilde;O PAULO)",
+        "times": [
+          "05:03",
+          "05:50",
+          "06:40",
+          "07:30",
+          "08:20",
+          "09:10",
+          "10:00",
+          "10:50",
+          "11:40",
+          "12:30",
+          "13:20",
+          "14:10",
+          "15:00",
+          "15:50",
+          "16:40",
+          "17:30",
+          "18:27",
+          "19:27",
+          "20:27",
+          "21:27"
+        ]
+      },
+      {
+        "direction": "CENTRO (AV S&Atilde;O PAULO) / SANTA ANGELINA (VIA CAMBUY)",
+        "times": [
+          "05:21",
+          "06:08",
+          "06:58",
+          "07:48",
+          "08:38",
+          "09:28",
+          "10:18",
+          "11:08",
+          "11:58",
+          "12:48",
+          "13:38",
+          "14:28",
+          "15:18",
+          "16:08",
+          "16:58",
+          "17:48",
+          "18:45",
+          "19:45",
+          "20:45",
+          "21:45",
+          "23:10"
+        ]
+      },
+      {
+        "direction": "SANTA ANGELINA (VIA CAMBUY) CENTRO (AV PORTUGAL)",
+        "times": [
+          "05:01",
+          "05:50",
+          "06:37",
+          "07:27",
+          "08:17",
+          "09:07",
+          "09:57",
+          "10:47",
+          "11:37",
+          "12:27",
+          "13:17",
+          "14:07",
+          "14:57",
+          "15:47",
+          "16:37",
+          "17:27",
+          "18:17",
+          "19:14",
+          "20:14",
+          "21:14",
+          "22:15",
+          "23:35"
+        ]
+      },
+      {
+        "direction": "CENTRO (AV PORTUGAL) / S&Atilde;O JOS&Eacute; (VIA RODOVI&Aacute;RIA)",
+        "times": [
+          "05:30",
+          "06:18",
+          "07:05",
+          "07:55",
+          "08:45",
+          "09:35",
+          "10:25",
+          "11:15",
+          "12:05",
+          "12:55",
+          "13:45",
+          "14:35",
+          "15:25",
+          "16:15",
+          "17:05",
+          "17:55",
+          "18:45",
+          "19:42",
+          "21:05",
+          "22:40"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;S&Atilde;O JOS&Eacute; ATENDIDA PELO CORUJ&Atilde;O LESTE, REGI&Atilde;O SANTA ANGELINA ATENDIDA PELO CORUJ&Atilde;O OESTE",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "S&Atilde;O JOSE / TERMINAL",
+        "times": [
+          "05:45",
+          "07:15",
+          "08:15",
+          "09:15",
+          "10:15",
+          "11:10",
+          "12:10",
+          "13:10",
+          "14:10",
+          "15:10",
+          "15:50",
+          "16:30",
+          "18:00",
+          "19:30",
+          "21:00"
+        ]
+      },
+      {
+        "direction": "TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY",
+        "times": [
+          "06:02",
+          "07:32",
+          "08:32",
+          "09:32",
+          "11:27",
+          "12:27",
+          "13:27",
+          "14:27",
+          "15:27",
+          "16:47",
+          "18:17",
+          "19:47",
+          "21:17"
+        ]
+      },
+      {
+        "direction": "SANTA&nbsp;ANGELINA / TERMINAL",
+        "times": [
+          "05:01",
+          "06:29",
+          "07:59",
+          "08:59",
+          "10:19",
+          "11:54",
+          "12:54",
+          "13:54",
+          "14:54",
+          "15:54",
+          "17:14",
+          "18:44",
+          "20:14",
+          "21:42"
+        ]
+      },
+      {
+        "direction": "TERMINAL / S&Atilde;O JOS&Eacute;",
+        "times": [
+          "05:26",
+          "06:54",
+          "08:24",
+          "09:24",
+          "10:44",
+          "11:30",
+          "12:19",
+          "13:19",
+          "14:19",
+          "15:19",
+          "16:19",
+          "17:39",
+          "19:09",
+          "20:39",
+          "22:02"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;S&Atilde;O JOS&Eacute; ATENDIDA PELO CORUJ&Atilde;O LESTE, REGI&Atilde;O SANTA ANGELINA ATENDIDA PELO CORUJ&Atilde;O OESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "S&Atilde;O JOSE / TERMINAL",
+        "times": [
+          "05:45",
+          "07:15",
+          "08:15",
+          "09:15",
+          "10:15",
+          "11:10",
+          "12:10",
+          "13:10",
+          "14:10",
+          "15:10",
+          "15:50",
+          "16:30",
+          "18:00",
+          "19:30",
+          "21:00"
+        ]
+      },
+      {
+        "direction": "TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY",
+        "times": [
+          "06:00",
+          "07:32",
+          "08:32",
+          "09:32",
+          "10:30",
+          "11:27",
+          "12:27",
+          "13:27",
+          "14:27",
+          "15:27",
+          "16:47",
+          "18:17",
+          "19:47",
+          "21:17"
+        ]
+      },
+      {
+        "direction": "SANTA ANGELINA / TERMINAL",
+        "times": [
+          "05:01",
+          "06:29",
+          "07:59",
+          "08:59",
+          "10:19",
+          "11:54",
+          "12:54",
+          "13:54",
+          "14:54",
+          "15:54",
+          "17:14",
+          "18:44",
+          "20:14",
+          "21:42"
+        ]
+      },
+      {
+        "direction": "TERMINAL / S&Atilde;O JOS&Eacute;",
+        "times": [
+          "05:26",
+          "06:54",
+          "08:24",
+          "09:24",
+          "10:44",
+          "11:30",
+          "12:19",
+          "13:19",
+          "14:19",
+          "15:19",
+          "16:19",
+          "17:39",
+          "19:09",
+          "20:39",
+          "22:02"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;S&Atilde;O JOS&Eacute; ATENDIDA PELO CORUJ&Atilde;O LESTE, REGI&Atilde;O SANTA ANGELINA ATENDIDA PELO CORUJ&Atilde;O OESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "S&Atilde;O JOS&Eacute; / TERMINAL via RODOVIARIA",
+      "streets": [
+        "Rua&nbsp;Victor Lacorte",
+        "Avenida Pedro Aranha do Amaral",
+        "Rua Jo&atilde;o Gurgel",
+        "Avenida Sebasti&atilde;o Lacerda Corr&ecirc;a",
+        "Rua Carlos Gomes",
+        "Avenida J&uacute;lio Ursulino Pedroso",
+        "Rua Volunt&aacute;rios da P&aacute;tria",
+        "Avenida M&aacute;rio Ybarra de Almeida",
+        "Rua Padre Duarte",
+        "Avenida 15 de Novembro",
+        "Rua 9 de Julho",
+        "Avenida Brasil",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida S&atilde;o Paulo (Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL / SANTA&nbsp;ANGELINA via CAMBUY",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua&nbsp;9 de Julho",
+        "Avenida Barroso",
+        "Rua Volunt&aacute;rios da P&aacute;tria",
+        "Avenida Prof&ordm; Francisco Eug&ecirc;nio Malaman",
+        "Rua 9 de Julho",
+        "Pr&eacute;dios CDHU",
+        "Rua 9 de Julho",
+        "Avenida Genaro Granata",
+        "Rua Ant&ocirc;nio B. Chiossi",
+        "Rua Jo&atilde;o E. Rodrigues Primiano",
+        "Avenida Abel Am&eacute;rico Machado Fronteneli de Oliveira",
+        "Rua Ant&ocirc;nio Fernandes",
+        "Avenida Manoel Tavares de Campos",
+        "Rua C&acirc;ndido de Pires",
+        "Avenida Jandy Borsari",
+        "Rua Ant&ocirc;nio Fernandes",
+        "Avenida Dom Carlos Camelo",
+        "Rua Dr. Genaro Granata (Ponto Final)"
+      ]
+    },
+    {
+      "direction": "SANTA&nbsp;ANGELINA / TERMINAL",
+      "streets": [
+        "Avenida Genaro Granata",
+        "Rua 9 de Julho",
+        "Rua Dr. F&aacute;bio Abrita",
+        "Rua Jo&atilde;o Peroni",
+        "Avenida Erasmo Biassioli",
+        "Avenida Ad&aacute;cio da Mata",
+        "Rua Oz&oacute;rio Souza Melo",
+        "Avenida Vicente Guaglianoni",
+        "Rua Padre Duarte",
+        "Avenida Mari&acirc;ngela Pucci Ananias",
+        "Rua Euclides dos Santos",
+        "Avenida M&aacute;rio Arantes de Almeida",
+        "Rua Carlos Gomes",
+        "Avenida Jos&eacute; Bonif&aacute;cio",
+        "Rua S&atilde;o Bento",
+        "Avenida Portugal (Terminal)"
+      ]
+    },
+    {
+      "direction": "TERMINAL / S&Atilde;O JOS&Eacute;(Via Rodovi&aacute;ria/CEDEFACE/Hospital dos Olhos/Unidade de Retaguarda do Melhado)",
+      "streets": [
+        "Avenida Portugal",
+        "Rua Ant&ocirc;nio Prado",
+        "&nbsp;Avenida Sete de Setembro",
+        "Rua Carlos Gomes",
+        "&nbsp;Rua J&uacute;lio Ursulino Pedroso",
+        "&nbsp;Rua Volunt&aacute;rios da Patria",
+        "Rua Miguel Cortez",
+        "Av.Luiz Raias",
+        "(CEDEFACE)",
+        "Rua Leonilda Santarelli Braga",
+        "Av. Jos&eacute; Nogueira Neves",
+        "Rua Mauricio Onofre Cardilli",
+        "Av. Maria Ant&ocirc;nia Camargo de Oliveira",
+        "Av. Julio Ursulino Pedroso",
+        "&nbsp; Rua Volunt&aacute;rios da P&aacute;tria",
+        "Avenida&nbsp;Ant&ocirc;nio de P&aacute;dua Correa",
+        "&nbsp;Rua Imaculada Concei&ccedil;&atilde;o",
+        "&nbsp;Avenida&nbsp;Bernardino Arantes de Almeida.&nbsp;Rua Victor Lacorte",
+        "&nbsp;Av.&nbsp;Bartolomeu Micelli",
+        "&nbsp;Rua Ant&ocirc;nio Manoel Gon&ccedil;alves",
+        "&nbsp;Avenida&nbsp;Jos&eacute; Cezarini",
+        "&nbsp;Rua Victor Lacorte (Ponto Final)."
+      ]
+    }
+  ]
+}

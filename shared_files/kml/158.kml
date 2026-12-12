@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Selmi Dei/Vila dos Ibirás</name>
+    <description/>
+    <Style id="icon-1899-0288D1-labelson-nodesc">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="line-9C27B0-3519-nodesc-normal">
+      <LineStyle>
+        <color>ffb0279c</color>
+        <width>3.519</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Style id="line-9C27B0-3519-nodesc-highlight">
+      <LineStyle>
+        <color>ffb0279c</color>
+        <width>5.2785</width>
+      </LineStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <StyleMap id="line-9C27B0-3519-nodesc">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-9C27B0-3519-nodesc-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-9C27B0-3519-nodesc-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Camada sem título</name>
+      <Placemark>
+        <name>Selmi Dei/Vila dos Ibirás</name>
+        <styleUrl>#line-9C27B0-3519-nodesc</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            -48.1520841,-21.717915,0
+            -48.1518802,-21.7177057,0
+            -48.1524488,-21.7171276,0
+            -48.1533393,-21.7163202,0
+            -48.1539831,-21.7156225,0
+            -48.1547555,-21.7147852,0
+            -48.1556031,-21.7138981,0
+            -48.155925,-21.7136091,0
+            -48.1574163,-21.7120342,0
+            -48.1577811,-21.7120143,0
+            -48.1590364,-21.7130908,0
+            -48.1584785,-21.7136489,0
+            -48.1576952,-21.7144164,0
+            -48.1569657,-21.7151341,0
+            -48.1562361,-21.7159215,0
+            -48.1556246,-21.715772,0
+            -48.1549379,-21.7158916,0
+            -48.1546161,-21.7159913,0
+            -48.154321,-21.7161757,0
+            -48.1540528,-21.7163701,0
+            -48.1536022,-21.7168335,0
+            -48.152701,-21.7177705,0
+            -48.1523255,-21.7181442,0
+            -48.1521216,-21.7179549,0
+          </coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>Ponto integração </name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            -48.1520841,-21.717915,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

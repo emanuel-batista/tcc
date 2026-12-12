@@ -1,0 +1,53 @@
+# Variáveis de Ambiente e Chaves de API
+.env
+*.env
+.env.*
+!.env.example
+!*.env.example
+
+# Ambientes Virtuais Python
+.venv/
+venv/
+env/
+ENV/
+.Python
+
+# Caches e Bytecodes Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Caches de Matplotlib e Ferramentas Gráficas
+.matplotlib_cache/
+.config/
+
+# Backups e Logs Temporários
+stops_geocoded_backup_*.json
+*.backup.json
+temp_logs/
+*.log
+erro_busca.png
+
+# Binários pesados e artefatos de build do OTP
+04-otp-engine/*.jar
+04-otp-engine/*.pbf
+04-otp-engine/*.obj
+04-otp-engine/*.zip
+04-otp-engine/pfaedle/
+*.zip
+!03-gtfs-feed/araraquara-gtfs.zip
+
+# Configurações de IDE e Sistema Operacional
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# temp
+
+temp/*

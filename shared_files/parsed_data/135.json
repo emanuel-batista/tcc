@@ -1,0 +1,231 @@
+{
+  "route_id": "135",
+  "route_name": "DUMONT",
+  "scraped_at": "2026-05-26T15:37:27.278Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "",
+        "times": [
+          "05:10",
+          "06:09",
+          "07:13",
+          "08:05",
+          "09:20",
+          "10:00",
+          "11:45",
+          "13:35",
+          "14:15",
+          "16:35",
+          "18:55"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:29",
+          "06:30",
+          "07:35",
+          "09:00",
+          "09:40",
+          "11:19",
+          "12:08",
+          "13:08",
+          "13:55",
+          "15:30",
+          "16:15",
+          "16:55",
+          "17:30",
+          "18:05",
+          "18:35"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "07:45",
+          "11:30",
+          "12:25",
+          "18:20"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "12:35",
+          "15:50",
+          "17:10"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "17:40"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O SUL",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "DUMONT / TERMINAL (AV S&Atilde;O PAULO)",
+        "times": [
+          "09:06",
+          "11:12",
+          "13:18",
+          "15:24",
+          "16:27",
+          "19:36",
+          "21:34"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV PORTUGAL) / DUMONT",
+        "times": [
+          "05:41",
+          "08:39",
+          "10:45",
+          "12:51",
+          "14:57",
+          "16:00",
+          "19:09",
+          "21:09"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O SUL",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "DUMONT / TERMINAL (AV S&Atilde;O PAULO) 6:14DS / 8:15DS",
+        "times": [
+          "10:25",
+          "12:15",
+          "14:25",
+          "16:25",
+          "19:30",
+          "21:25"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV PORTUGAL) / DUMONT 5:43DS / 7:40DS / 9:40DS",
+        "times": [
+          "11:50",
+          "15:50",
+          "19:05",
+          "21:00"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O SUL",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "DUMONT / TERMINAL (AV S&Atilde;O PAULO)",
+      "streets": [
+        "Avenida Ant&ocirc;nio Martiniano de Oliveira",
+        "Rua Paulo Geraldo de Mori",
+        "Rua&nbsp;Ant&ocirc;nio Cavallari",
+        "Rua&nbsp;L&uacute;cia D&acute;Angelo",
+        "Avenida Rivadavia Autullo",
+        "Avenida Jos&eacute; Fioravanti Borchi",
+        "Avenida Alberto Santos Dumont",
+        "Rua Argemiro Gon&ccedil;alves da Rocha",
+        "Rua Geraldo&nbsp;Campos Penteado",
+        "Rua Jos&eacute; Carmona",
+        "Avenida Catarina Succini Bocucci",
+        "Rua Benedito de Arruda Falc&atilde;o",
+        "Rua Jos&eacute; Correa da Silva",
+        "Avenida Alfredo Gabriel Haddad",
+        "Rua Paulo Elias Ant&ocirc;nio",
+        "Avenida Alberto Santos Dumont",
+        "Rua Raul de Oliveira&nbsp;Bueno",
+        "Avenida Nassif Damus",
+        "Rua Matheus de N&oacute;bile",
+        "Avenida Padre Manoel da N&oacute;brega",
+        "Pra&ccedil;a Pedro Cruz",
+        "&nbsp;Rua Ant&ocirc;nio Prado",
+        "Avenida S&atilde;o Paulo (Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL (AV PORTUGAL) / DUMONT",
+      "streets": [
+        "Avenida Portugal",
+        "Rua&nbsp;Ant&ocirc;nio Prado",
+        "Avenida Padre Jos&eacute; de Anchieta",
+        "Rua Padre Manoel da N&oacute;brega",
+        "Rua Matheus de N&oacute;bile",
+        "Avenida Nassif Damus",
+        "Rua Raul de Oliveira&nbsp;Bueno",
+        "Avenida Alberto Santos Dumont",
+        "Rua Paulo Elias Ant&ocirc;nio",
+        "Avenida Alfredo Gabriel Haddad",
+        "Rua Jos&eacute; Correa&nbsp;da Silva",
+        "Avenida Benedito de Arruda Falc&atilde;o",
+        "Avenida Catarina Bocucci",
+        "Rua Jos&eacute; Carmona",
+        "Rua Geraldo&nbsp;Campos Penteado",
+        "Avenida Alberto Santos Dumont",
+        "Avenida Jo&atilde;o Pierini",
+        "Rua Lucia D&acute;Angelo",
+        "Rua Ant&ocirc;nio Cavallari",
+        "Avenida Celso Pereira Barbosa",
+        "Rua Bruno &Oacute;pice Junior",
+        "Avenida Ant&ocirc;nio Martiniano de Oliveira (Ponto final)."
+      ]
+    },
+    {
+      "direction": "TERMINAL (AV PORTUGAL)/ VICT&Oacute;RIO DE SANTI VIA DUMONT",
+      "streets": [
+        "Avenida Portugal",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida Padre Jos&eacute; de Anchieta",
+        "Avenida Alberto Santos Dumont",
+        "Rua Papa Paulo VI",
+        "Avenida Papa Pio X",
+        "Rua Adalgiza Delbon Micheti",
+        "Avenida Alfredo Gabriel Haddad",
+        "Avenida.Papa Paulo VI",
+        "Avenida Joaquim Fazolaro",
+        "Rua Luiz Soler",
+        "Avenida Cairbar Schutel",
+        "Rua M&aacute;rio Barbugli",
+        "Avenida Celso Pereira Barbosa",
+        "Rua Paulo Geraldo de Mori",
+        "Avenida Benedito Aquino",
+        "Avenida Alberto Santos Dumont",
+        "Rua Jos&eacute; Fioravanti Borchi",
+        "Avenida Ant&ocirc;nio Cavallari",
+        "Avenida Celso Pereira Barbosa",
+        "Rua Geraldo Petitto",
+        "Avenida Orlando Jayme Donato",
+        "&nbsp;Rua Lav&iacute;nio de Arruda Falc&atilde;o",
+        "Avenida Humberto Biagioni",
+        "Avenida Moacir Berwerte",
+        "Rua Milton Falcoski",
+        "Avenida Francisco Zavatti",
+        "Rua Dr. Jabwiga Niedzielskde",
+        "Rua&nbsp;Ant&ocirc;nio Pedroso Pimentel",
+        "Avenida Francisco Zavatti (Ponto final)."
+      ]
+    }
+  ]
+}

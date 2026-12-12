@@ -1,0 +1,163 @@
+{
+  "line_id": "fdbcf8935a0b",
+  "num_linha": "VC03",
+  "headsign": "TERMINAL/FAB. LUPO",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "233a6a21-b796-4de6-ac8d-f95a20012350",
+      "stop_name": "Rua Nove De Julho 443, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "85398583-44fd-46c3-b5ea-0e086df62636",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "380d83ad-4b9f-4787-a35d-70f89550109b",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "950cc2ec-65eb-4228-b065-c9a851fe1c15",
+      "stop_name": "Rua Nove De Julho Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "24806c82-0b29-4233-b6c2-f44acec3da81",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "dd6c469b-e973-47f8-8a55-bc91df7e0414",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c37b4ddc-61f4-4fd7-a4dc-d4e0b596fa40",
+      "stop_name": "Rua Nove De Julho 1794, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "ad43444c-9592-4612-bdc8-a97efc5b49af",
+      "stop_name": "Rua Nove De Julho 2139, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "5029b71b-31f0-4ed1-9c50-4f8f6ae5fb9f",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 205, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e563d74a-00d5-475b-ba1d-753e78fb09eb",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 303, Araraquara - São Paulo, 14801-250, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4033187f-434f-46bd-bf2b-e461db5ebe79",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 812, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "1e60f751-db5d-42c4-af49-639d10a4b6b9",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 776, Araraquara - São Paulo, 14802-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "59222e07-eabc-4126-afab-c4f36cf5457a",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 1207, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "151b99ea-616e-42db-b770-f69ec31fc3b1",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 1419, Araraquara - São Paulo, 14801-250, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "5e946550-77d3-4c42-9a71-35f267c22fc3",
+      "stop_name": "Avenida Alberto Benassi 200, Araraquara - São Paulo, 14804-300, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "2d3aa4eb-7221-4e25-9846-1151f37e0618",
+      "stop_name": "Avenida Alberto Benassi 3000, Araraquara - São Paulo, 14804-300, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "9c1a9a28-11c2-4a14-8465-9331a7c421e5",
+      "stop_name": "Avenida Doutor Giuseppe Aufiero Sobrinho Araraquara - São Paulo, 14804, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b64ea199-0bfe-4fce-ab4a-f2836d854970",
+      "stop_name": "Avenida Doutor Giuseppe Aufiero Sobrinho Araraquara - São Paulo, 14804, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b7e50276-f836-45d7-8346-8ef983fbce16",
+      "stop_name": "Rua Luiz Paulilo Araraquara - São Paulo, 14804-193, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "0a3f2ccf-81b3-4e1d-babb-96fa0763cb0d",
+      "stop_name": "Rua Luiz Paulilo Araraquara - São Paulo, 14804-193, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "3528b79a-e78b-4322-9ded-c8e5d89105ca",
+      "stop_name": "Rua Luiz Paulilo Araraquara - São Paulo, 14804-193, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "363be88d-c347-4298-8781-d5107a360fc1",
+      "stop_name": "Avenida Domingos Sorbo Araraquara - São Paulo, 14804, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "db4f4850-bd79-49b0-8a44-695e8ef2252d",
+      "stop_name": "Avenida Doutor Eiriri Carvalho De Vasconcelos 197, Araraquara - São Paulo, 14804-360, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "87f4b05b-c754-424e-b3de-76184690c2b0",
+      "stop_name": "Rua Arnaldo De Oliveira Araraquara - São Paulo, 14804-190, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e83b9696-5a88-47b2-a9d4-07d70ba44cb4",
+      "stop_name": "Rua Arnaldo De Oliveira Araraquara - São Paulo, 14804-190, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "b46d06ae-18eb-4396-8649-9e7eb0f4c562",
+      "stop_name": "Avenida Doutor Giuseppe Aufiero Sobrinho Araraquara - São Paulo, 14804, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4efbee93-7d57-47ff-a820-9aec6ef44af0",
+      "stop_name": "Avenida Doutor Giuseppe Aufiero Sobrinho Araraquara - São Paulo, 14804, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "137ce95d-1e41-422d-ab9e-1077d2fd3029",
+      "stop_name": "Avenida Alberto Benassi 2570, Araraquara - São Paulo, 14804-300, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "123a0331-617b-4ae9-9ed1-b2152a7e6503",
+      "stop_name": "Avenida Alberto Benassi 2570, Araraquara - São Paulo, 14804-300, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "6073823e-4b1a-4680-a6ab-fd5b27be1172",
+      "stop_name": "Avenida João Baptista Mendes Ferraz Araraquara - São Paulo, 14800-000, Brasil",
+      "schedule": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "line_id": "52557b46de70",
+  "num_linha": "VC14",
+  "headsign": "TERMINAL / SACHS / MARKA",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "13:20"
+      ]
+    },
+    {
+      "stop_id": "e0397d56-d2ca-4987-bf8d-431450b2fc13",
+      "stop_name": "Rua Antônio Prado 144, Araraquara - São Paulo, 14801-270, Brasil",
+      "schedule": [
+        "13:21"
+      ]
+    },
+    {
+      "stop_id": "1055a75a-c1b4-4f7b-9e0b-05d2f0a34c3c",
+      "stop_name": "Avenida Sete De Setembro 60, Araraquara - São Paulo, 14801-010, Brasil",
+      "schedule": [
+        "13:22"
+      ]
+    },
+    {
+      "stop_id": "a0d07291-4135-4e63-a524-d63254f152e8",
+      "stop_name": "Avenida Sete De Setembro 234, Araraquara - São Paulo, 14807-005, Brasil",
+      "schedule": [
+        "13:23"
+      ]
+    },
+    {
+      "stop_id": "2eef7cdb-7e29-4d14-8463-efbbbdab7a69",
+      "stop_name": "Rua Dona Maria Janasi Biagioni 150, Araraquara - São Paulo, 14800-380, Brasil",
+      "schedule": [
+        "13:23"
+      ]
+    },
+    {
+      "stop_id": "187294ce-1a08-469f-bcd8-ffb38bc34977",
+      "stop_name": "Rua Dona Maria Janasi Biagioni 17, Araraquara - São Paulo, 14800-380, Brasil",
+      "schedule": [
+        "13:24"
+      ]
+    },
+    {
+      "stop_id": "873742c5-2e9b-4642-a49f-6a80de449bb9",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 331, Araraquara - São Paulo, 14800-370, Brasil",
+      "schedule": [
+        "13:25"
+      ]
+    },
+    {
+      "stop_id": "1abd81d0-dea4-4c58-a938-a9c785ca5bed",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 170, Araraquara - São Paulo, 14807-120, Brasil",
+      "schedule": [
+        "13:25"
+      ]
+    },
+    {
+      "stop_id": "126e5bd1-1a8f-400d-a2dc-973427d7dbaa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 150, Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "13:26"
+      ]
+    },
+    {
+      "stop_id": "f3f62659-ba99-48ee-9ada-331518244efb",
+      "stop_name": "Rua Domingos Zanin 600, Araraquara - São Paulo, 14800-250, Brasil",
+      "schedule": [
+        "13:28"
+      ]
+    },
+    {
+      "stop_id": "22857991-1ed1-4109-b525-0ba3b4745f09",
+      "stop_name": "Rua Domingos Zanin 264, Araraquara - São Paulo, 14800-250, Brasil",
+      "schedule": [
+        "13:29"
+      ]
+    },
+    {
+      "stop_id": "20386e19-3327-47f7-80be-b54153169122",
+      "stop_name": "Rua Sachs Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "13:31"
+      ]
+    },
+    {
+      "stop_id": "d9e87a46-b22d-4c85-a771-51e6d7451e50",
+      "stop_name": "Rodovia Washington Luís, Araraquara - São Paulo, 14800-000, Brasil",
+      "schedule": [
+        "13:35"
+      ]
+    }
+  ]
+}

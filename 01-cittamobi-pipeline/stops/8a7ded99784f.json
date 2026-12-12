@@ -1,0 +1,78 @@
+{
+  "line_id": "8a7ded99784f",
+  "num_linha": "VC14",
+  "headsign": "RAFAELA/TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "19b3f568-fa82-4811-b155-74efe8f605c2",
+      "stop_name": "Rua Ayrton Senna Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "17:05"
+      ]
+    },
+    {
+      "stop_id": "45142b77-2b28-4e24-ae1d-32ca8c2a0a1d",
+      "stop_name": "Rua Ayrton Senna Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "17:07"
+      ]
+    },
+    {
+      "stop_id": "a14246ea-7152-48c9-a815-3d110ead7b48",
+      "stop_name": "Avenida Aroeiras 1001, Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "17:08"
+      ]
+    },
+    {
+      "stop_id": "bf88a4ed-e8a0-4f6e-a253-58c0c636b59c",
+      "stop_name": "Avenida José Nogueira Neves 1009, Araraquara - São Paulo, 14807-034, Brasil",
+      "schedule": [
+        "17:09"
+      ]
+    },
+    {
+      "stop_id": "0bbe2be3-ff80-43cb-b81c-ea352f70119c",
+      "stop_name": "Rua Leonilda Santarelli Braga 331, Araraquara - São Paulo, 14807-096, Brasil",
+      "schedule": [
+        "17:10"
+      ]
+    },
+    {
+      "stop_id": "abe8d309-621d-49c3-8216-a49aaf257db4",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 150, Araraquara - São Paulo, 14807, Brasil",
+      "schedule": [
+        "17:11"
+      ]
+    },
+    {
+      "stop_id": "0df73f7a-cb8b-46c5-822e-e30985156666",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 170, Araraquara - São Paulo, 14807-120, Brasil",
+      "schedule": [
+        "17:12"
+      ]
+    },
+    {
+      "stop_id": "00c1a63c-7282-489a-9032-f2272b3a298a",
+      "stop_name": "Rua Capitão José Sabino Sampaio 344, Araraquara - São Paulo, 14807-060, Brasil",
+      "schedule": [
+        "17:13"
+      ]
+    },
+    {
+      "stop_id": "ba505ce4-bb53-4e77-9ff5-68380a0979e1",
+      "stop_name": "Rua Nove De Julho 181, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "17:15"
+      ]
+    },
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "17:18"
+      ]
+    }
+  ]
+}

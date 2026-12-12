@@ -1,0 +1,144 @@
+{
+  "line_id": "c0aa9e4a1f30",
+  "num_linha": "VC13",
+  "headsign": "TERMINAL/FUNDAÇÃO CASA",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "11:19",
+        "18:05"
+      ]
+    },
+    {
+      "stop_id": "59fc46a4-25f4-4956-aed3-140aa4136cf6",
+      "stop_name": "Avenida Santo Antônio 266, Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": [
+        "11:20",
+        "18:06"
+      ]
+    },
+    {
+      "stop_id": "453e1889-5e2e-4973-aa14-5f3668abecbe",
+      "stop_name": "Avenida Santo Antônio Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": [
+        "11:21",
+        "18:07"
+      ]
+    },
+    {
+      "stop_id": "78311735-d0e8-4e65-8d64-781938f195a0",
+      "stop_name": "Avenida Santo Antônio 901, Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": [
+        "11:21",
+        "18:07"
+      ]
+    },
+    {
+      "stop_id": "dbcf7f04-6c19-4c0b-bbeb-33ccdf7991ad",
+      "stop_name": "Avenida João Batista De Oliveira 266, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "11:22",
+        "18:08"
+      ]
+    },
+    {
+      "stop_id": "cc53089b-8704-432e-b5c4-a7bd1d6e40b8",
+      "stop_name": "Avenida João Baptista De Oliveira 593, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "11:22",
+        "18:08"
+      ]
+    },
+    {
+      "stop_id": "dd1d7207-cc53-41c8-a87d-79da5f6d868a",
+      "stop_name": "Avenida João Baptista De Oliveira 593, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "11:23",
+        "18:09"
+      ]
+    },
+    {
+      "stop_id": "a7a2252c-ea2b-4731-983b-90add149caf5",
+      "stop_name": "Avenida João Baptista De Oliveira 871, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "11:24",
+        "18:10"
+      ]
+    },
+    {
+      "stop_id": "d14067fe-da9f-4a51-b071-6158503bf07d",
+      "stop_name": "Avenida Moacyr Florio 49, Araraquara - São Paulo, 14811-020, Brasil",
+      "schedule": [
+        "11:25",
+        "18:11"
+      ]
+    },
+    {
+      "stop_id": "f2f882d3-2eba-4f93-bace-ed44bc5e5fcc",
+      "stop_name": "Avenida João Baptista De Oliveira 889, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "11:26",
+        "18:12"
+      ]
+    },
+    {
+      "stop_id": "d265b555-603d-41fc-80c3-a2b6f5842024",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "11:26",
+        "18:12"
+      ]
+    },
+    {
+      "stop_id": "b6785c8c-40ce-4bd9-887b-47787ca07fcb",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "11:27",
+        "18:13"
+      ]
+    },
+    {
+      "stop_id": "38812484-4171-4578-a263-6ca9cae92580",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "11:27",
+        "18:13"
+      ]
+    },
+    {
+      "stop_id": "ca2edf7b-90ad-49e4-a401-9023f75ebaf9",
+      "stop_name": "Avenida Abdo Najn Araraquara - São Paulo, 14811, Brasil",
+      "schedule": [
+        "11:28",
+        "18:14"
+      ]
+    },
+    {
+      "stop_id": "9d5a0b36-86c5-48fe-ac65-6514fad9606d",
+      "stop_name": "Dispositivo Viário Clemente Marcolino Soares Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "11:30",
+        "18:16"
+      ]
+    },
+    {
+      "stop_id": "47f91112-8783-4779-affd-91260ff607b0",
+      "stop_name": "Avenida José Kina Araraquara - São Paulo, 14808, Brasil",
+      "schedule": [
+        "11:30",
+        "18:16"
+      ]
+    },
+    {
+      "stop_id": "bc0eaa89-052a-4c0c-816d-01de7a77dbea",
+      "stop_name": "Av. José Gorla, 145",
+      "schedule": [
+        "11:34",
+        "18:20"
+      ]
+    }
+  ]
+}

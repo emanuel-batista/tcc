@@ -1,0 +1,314 @@
+{
+  "line_id": "68cda15263d0",
+  "num_linha": "VC19",
+  "headsign": "MARIA LUIZA/TERMINAL(CHÁCARA FLORA)",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": [
+        "05:43",
+        "12:08",
+        "14:48"
+      ]
+    },
+    {
+      "stop_id": "233a6a21-b796-4de6-ac8d-f95a20012350",
+      "stop_name": "Rua Nove De Julho 443, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "05:44",
+        "12:09",
+        "14:49"
+      ]
+    },
+    {
+      "stop_id": "85398583-44fd-46c3-b5ea-0e086df62636",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "05:46",
+        "12:11",
+        "14:51"
+      ]
+    },
+    {
+      "stop_id": "380d83ad-4b9f-4787-a35d-70f89550109b",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "05:47",
+        "12:12",
+        "14:52"
+      ]
+    },
+    {
+      "stop_id": "950cc2ec-65eb-4228-b065-c9a851fe1c15",
+      "stop_name": "Rua Nove De Julho Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "05:49",
+        "12:14",
+        "14:54"
+      ]
+    },
+    {
+      "stop_id": "24806c82-0b29-4233-b6c2-f44acec3da81",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "05:50",
+        "12:15",
+        "14:55"
+      ]
+    },
+    {
+      "stop_id": "dd6c469b-e973-47f8-8a55-bc91df7e0414",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "05:50",
+        "12:15",
+        "14:55"
+      ]
+    },
+    {
+      "stop_id": "c37b4ddc-61f4-4fd7-a4dc-d4e0b596fa40",
+      "stop_name": "Rua Nove De Julho 1794, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "05:51",
+        "12:16",
+        "14:56"
+      ]
+    },
+    {
+      "stop_id": "ad43444c-9592-4612-bdc8-a97efc5b49af",
+      "stop_name": "Rua Nove De Julho 2139, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "05:52",
+        "12:17",
+        "14:57"
+      ]
+    },
+    {
+      "stop_id": "c0096ae2-c91d-4a36-ad10-7bc4f8190d66",
+      "stop_name": "Avenida Bento De Abreu 472, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": [
+        "05:54",
+        "12:19",
+        "14:59"
+      ]
+    },
+    {
+      "stop_id": "9a03812c-067a-45b0-9675-e410ddb64152",
+      "stop_name": "Avenida Bento De Abreu 638, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": [
+        "05:54",
+        "12:19",
+        "14:59"
+      ]
+    },
+    {
+      "stop_id": "48d38932-e0f7-4984-86a3-d0408298d18f",
+      "stop_name": "Avenida Bento De Abreu 958, Araraquara - São Paulo, 14802-396, Brasil",
+      "schedule": [
+        "05:55",
+        "12:20",
+        "15:00"
+      ]
+    },
+    {
+      "stop_id": "a5af540c-561d-4aa2-855e-a87e554a8537",
+      "stop_name": "Avenida Bento De Abreu 1055, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": [
+        "05:55",
+        "12:20",
+        "15:00"
+      ]
+    },
+    {
+      "stop_id": "7b78d7dd-e0b6-4f77-85c1-d9c5902f6352",
+      "stop_name": "Rua Napoleão Selmi-Dei 234, Araraquara - São Paulo, 14802-500, Brasil",
+      "schedule": [
+        "05:57",
+        "12:22",
+        "15:02"
+      ]
+    },
+    {
+      "stop_id": "99561913-36b9-43f7-84a1-ee971a00d636",
+      "stop_name": "Rua Napoleão Selmi-Dei 626, Araraquara - São Paulo, 14802-500, Brasil",
+      "schedule": [
+        "05:58",
+        "12:23",
+        "15:03"
+      ]
+    },
+    {
+      "stop_id": "524d1e12-fdff-4b8d-b2b5-821c9b980128",
+      "stop_name": "Rua José Do Amaral Velosa 345, Araraquara - São Paulo, 14806-035, Brasil",
+      "schedule": [
+        "05:58",
+        "12:23",
+        "15:03"
+      ]
+    },
+    {
+      "stop_id": "d64a8177-520f-4f83-a6c7-48ccb9af9a3f",
+      "stop_name": "Avenida Benito Barbieri 805, Araraquara - São Paulo, 14802-570, Brasil",
+      "schedule": [
+        "05:59",
+        "12:24",
+        "15:04"
+      ]
+    },
+    {
+      "stop_id": "8552de8b-e7e7-4ff9-9af0-9af0b8cd740d",
+      "stop_name": "Rua Doutor Walter Medeiros Mauro Araraquara - São Paulo, 14802-470, Brasil",
+      "schedule": [
+        "06:00",
+        "12:25",
+        "15:05"
+      ]
+    },
+    {
+      "stop_id": "99f968c5-1442-48bd-be56-f6db418c4d5f",
+      "stop_name": "Rua Henrique Lupo Araraquara - São Paulo, 14802-440, Brasil",
+      "schedule": [
+        "06:01",
+        "12:26",
+        "15:06"
+      ]
+    },
+    {
+      "stop_id": "78bd30cf-f0b6-4721-8dc1-093cd409741d",
+      "stop_name": "Avenida Luiza Helena De Barros 653, Araraquara - São Paulo, 14802-540, Brasil",
+      "schedule": [
+        "06:01",
+        "12:26",
+        "15:06"
+      ]
+    },
+    {
+      "stop_id": "30d0d350-1582-4958-a82c-3e6fe9979888",
+      "stop_name": "Rua Geraldo Gonçalves Araraquara - São Paulo, 14802, Brasil",
+      "schedule": [
+        "06:01",
+        "12:26",
+        "15:06"
+      ]
+    },
+    {
+      "stop_id": "2cb2a91d-e6f9-49d4-aab6-d80655bb4357",
+      "stop_name": "Rua José Barbieri Neto Araraquara - São Paulo, 14805-000, Brasil",
+      "schedule": [
+        "06:04",
+        "12:29",
+        "15:09"
+      ]
+    },
+    {
+      "stop_id": "41e5ac8e-a1b9-4474-a08f-73f64aa544b1",
+      "stop_name": "Rua José Barbieri Neto Araraquara - São Paulo, 14805-000, Brasil",
+      "schedule": [
+        "06:05",
+        "12:30",
+        "15:10"
+      ]
+    },
+    {
+      "stop_id": "76d2542a-683d-4314-a3ad-a7f43720b722",
+      "stop_name": "Rua José Barbieri Neto Araraquara - São Paulo, 14805-000, Brasil",
+      "schedule": [
+        "06:05",
+        "12:30",
+        "15:10"
+      ]
+    },
+    {
+      "stop_id": "a88994f9-1c2c-427e-9a04-b027ad791db9",
+      "stop_name": "Rua José Barbieri Neto Araraquara - São Paulo, 14805-000, Brasil",
+      "schedule": [
+        "06:06",
+        "12:31",
+        "15:11"
+      ]
+    },
+    {
+      "stop_id": "3381e216-cd28-49c6-9cb5-32fdfcc145eb",
+      "stop_name": "Rua José Barbieri Neto Araraquara - São Paulo, 14805-000, Brasil",
+      "schedule": [
+        "06:06",
+        "12:31",
+        "15:11"
+      ]
+    },
+    {
+      "stop_id": "e4243995-5e2f-4872-8014-ee3198b509c3",
+      "stop_name": "Dispositivo Viário João Ultramari Araraquara - São Paulo, 14805, Brasil",
+      "schedule": [
+        "06:07",
+        "12:32",
+        "15:12"
+      ]
+    },
+    {
+      "stop_id": "8363b1e3-f815-4053-9101-06910ce5ac3f",
+      "stop_name": "Rua José Barbieri Neto Araraquara - São Paulo, 14805-000, Brasil",
+      "schedule": [
+        "06:08",
+        "12:33",
+        "15:13"
+      ]
+    },
+    {
+      "stop_id": "c1fa6041-160c-4e40-b026-373497f69a2e",
+      "stop_name": "Rua Vereador Mário Ananias 1617, Araraquara - São Paulo, 14805-304, Brasil",
+      "schedule": [
+        "06:10",
+        "12:35",
+        "15:15"
+      ]
+    },
+    {
+      "stop_id": "ab2e8368-3af0-4095-8029-7ac549846324",
+      "stop_name": "Avenida Fortunato Anselmo Pagliarini 1100, Araraquara - São Paulo, 14805-330, Brasil",
+      "schedule": [
+        "06:11",
+        "12:36",
+        "15:16"
+      ]
+    },
+    {
+      "stop_id": "cfa9c064-9604-4d95-83f9-0c71387d76e4",
+      "stop_name": "Rua José Barbieri Neto 2780, Araraquara - São Paulo, 14805-000, Brasil",
+      "schedule": [
+        "06:13",
+        "12:38",
+        "15:18"
+      ]
+    },
+    {
+      "stop_id": "75eb5aef-bcf2-4ba3-99b6-e0be8faee64b",
+      "stop_name": "Rua Doutor José Augusto De Arruda Botelho Araraquara - São Paulo, 14805, Brasil",
+      "schedule": [
+        "06:17",
+        "12:42",
+        "15:22"
+      ]
+    },
+    {
+      "stop_id": "fe9a2f03-f580-4c95-b969-83d0bb39a1ff",
+      "stop_name": "Rua Doutor José Augusto De Arruda Botelho Araraquara - São Paulo, 14805, Brasil",
+      "schedule": [
+        "06:17",
+        "12:42",
+        "15:22"
+      ]
+    },
+    {
+      "stop_id": "eb195593-5aa3-42d5-808c-e8ef14a35c55",
+      "stop_name": "Avenida Sargento Policial Militar Vital Maria Bueno Lopes Araraquara - São Paulo, 14805, Brasil",
+      "schedule": [
+        "06:19",
+        "12:44",
+        "15:24"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "route_id": "126",
+  "route_name": "BUENO (Via Chácara Flora)",
+  "scraped_at": "2026-05-26T15:37:11.632Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "",
+        "times": [
+          "05:30",
+          "07:10",
+          "08:50",
+          "11:15",
+          "13:10",
+          "14:50",
+          "16:35",
+          "18:40",
+          "20:00",
+          "23:10"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "06:20",
+          "08:00",
+          "09:40",
+          "12:15",
+          "14:10",
+          "15:40",
+          "17:30",
+          "19:25",
+          "20:35",
+          "23:50"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA",
+        "times": [
+          "05:30",
+          "06:50",
+          "08:10",
+          "12:10",
+          "16:10",
+          "18:00"
+        ]
+      },
+      {
+        "direction": "BUENO DE ANDRADA / TERMINAL (AV PORTUGAL)",
+        "times": [
+          "06:10",
+          "07:30",
+          "09:00",
+          "13:00",
+          "17:00",
+          "18:50"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA",
+        "times": [
+          "05:30",
+          "12:10",
+          "16:10"
+        ]
+      },
+      {
+        "direction": "BUENO DE ANDRADA / TERMINAL (AV PORTUGAL)",
+        "times": [
+          "06:10",
+          "13:00",
+          "17:00"
+        ]
+      },
+      {
+        "direction": "TERMINAL / BUENO via ASSENTAMENTO",
+        "times": [
+          "06:10",
+          "13:00"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "TERMINAL (AV S&Atilde;O PAULO) / BUENO DE ANDRADA",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Bento de Abreu",
+        "Rua Napole&atilde;o Selmi Dei",
+        "Rua Jos&eacute; Barbieri Neto",
+        "Vicinal Graciano R. Afonso",
+        "Avenida Nilo Rodrigues da Silva",
+        "&nbsp;Bueno de Andrada (Ponto final)"
+      ]
+    },
+    {
+      "direction": "BUENO DE ANDRADA / TERMINAL (AV PORTUGAL)",
+      "streets": [
+        "Avenida Nilo Rodrigues da Silva",
+        "Vicinal Graciano R. Afonso",
+        "Rua Jos&eacute; Barbieri Neto",
+        "Avenida Orlando Schitini",
+        "Rua Dr. Jos&eacute; Augusto A. Botelho",
+        "Avenida Alfeu Gon&ccedil;alves Belchior",
+        "Rua Janu&aacute;rio de Freitas Jesus",
+        "Avenida Orlando Schitini",
+        "Rua Jos&eacute; Barbieri Neto",
+        "Rua Napole&atilde;o Selmi Dei",
+        "Avenida Bento de Abreu",
+        "Rua S&atilde;o Bento",
+        "Avenida Portugal (Terminal)&nbsp;"
+      ]
+    },
+    {
+      "direction": "TERMINAL (AV S&Atilde;O PAULO) / CHACARA FLORA (via BUENO)",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Bento de Abreu",
+        "Rua Napole&atilde;o Selmi Dei",
+        "Rua Jos&eacute; Barbieri Neto",
+        "Avenida Antonio Carvalho Neto",
+        "Rua Pedro Arroyo",
+        "Avenida Clarice Caratti Pagliarini",
+        "Rua Darvis Bassi",
+        "Rua Luis Lavitolla",
+        "Rua Florentino Blundi",
+        "Avenida Mauricio B. Girasol",
+        "Rua Vereador Mario Ananias",
+        "Estrada Municipal at&eacute; sair na Rotat&oacute;ria Barbanti Neto seguindo pela Vicinal Graciano",
+        "Rua Afonso at&eacute; Bueno de Andrada pela Avenida Nilo Rodrigues da Silva (Ponto final)"
+      ]
+    },
+    {
+      "direction": "BUENO DE ANDRADA / TERMINAL (AV PORTUGAL)",
+      "streets": [
+        "Avenida Nilo Rodrigues",
+        "Vicinal Graciano R. Afonso",
+        "Rua Jose Barbieri Neto",
+        "Avenida Orlando Schitini (Maria Luiza)",
+        "Rua Dr. Jos&eacute; Augusto A. Botelho",
+        "Avenida Alfeu Gon&ccedil;alves Belchior",
+        "Rua Janu&aacute;rio de Freitas Jesus",
+        "Avenida Orlando Schitini",
+        "Rua Jos&eacute; Barbieri Neto",
+        "Rua Napole&atilde;o Selmi Dei",
+        "Avenida Bento de Abreu",
+        "Rua S&atilde;o Bento",
+        "Avenida Portugal (Terminal)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "line_id": "de72aa4103d0",
+  "num_linha": "VP23",
+  "headsign": "IBIRAS / SELMI DEI",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "ba36fa53-da3a-4912-a160-d4046b32815b",
+      "stop_name": "Rua Oswaldo Santos Ferreira Araraquara - São Paulo, 14806, Brasil",
+      "schedule": [
+        "13:15",
+        "17:20",
+        "18:35"
+      ]
+    },
+    {
+      "stop_id": "0901a44d-4329-455a-8666-8905875ccd6a",
+      "stop_name": "Rua Bento Marques Da Silva Araraquara - São Paulo, 14809, Brasil",
+      "schedule": [
+        "13:16",
+        "17:21",
+        "18:36"
+      ]
+    },
+    {
+      "stop_id": "8da942d7-bad3-4b6a-8a36-eef663b3aa78",
+      "stop_name": "Avenida Sebastião Gonçalves Ferreira Araraquara - São Paulo, 14806-388, Brasil",
+      "schedule": [
+        "13:17",
+        "17:22",
+        "18:37"
+      ]
+    },
+    {
+      "stop_id": "80627a3b-d723-4ee8-82b4-577fd231a9be",
+      "stop_name": "Rua Silvio Friollo Araraquara - São Paulo, 14809, Brasil",
+      "schedule": [
+        "13:17",
+        "17:22",
+        "18:37"
+      ]
+    },
+    {
+      "stop_id": "2fcd0f6b-8445-4767-a8ef-f3b764b17302",
+      "stop_name": "Avenida Cristiane Andreza Astorino Destefano Araraquara - São Paulo, 14809, Brasil",
+      "schedule": [
+        "13:18",
+        "17:23",
+        "18:38"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "line_id": "84ec8b8ef074",
+  "num_linha": "VC11",
+  "headsign": "TERMINAL / CAMPUS",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": [
+        "06:15",
+        "07:30"
+      ]
+    },
+    {
+      "stop_id": "233a6a21-b796-4de6-ac8d-f95a20012350",
+      "stop_name": "Rua Nove De Julho 443, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "06:16",
+        "07:31"
+      ]
+    },
+    {
+      "stop_id": "85398583-44fd-46c3-b5ea-0e086df62636",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "06:18",
+        "07:33"
+      ]
+    },
+    {
+      "stop_id": "380d83ad-4b9f-4787-a35d-70f89550109b",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "06:19",
+        "07:34"
+      ]
+    },
+    {
+      "stop_id": "b1041a37-5c68-4007-8440-2027e6ee70ce",
+      "stop_name": "Avenida Barroso 524, Araraquara - São Paulo, 14801-160, Brasil",
+      "schedule": [
+        "06:20",
+        "07:35"
+      ]
+    },
+    {
+      "stop_id": "f4d6675e-4c88-4ec5-9d3f-6d30be8898a3",
+      "stop_name": "Avenida Barroso 469, Araraquara - São Paulo, 14810-160, Brasil",
+      "schedule": [
+        "06:21",
+        "07:36"
+      ]
+    },
+    {
+      "stop_id": "8bb62f5e-2cdc-41c7-be70-8cc7a2b8ef71",
+      "stop_name": "Avenida Barroso 866, Araraquara - São Paulo, 14801-160, Brasil",
+      "schedule": [
+        "06:22",
+        "07:37"
+      ]
+    },
+    {
+      "stop_id": "78aefc53-0090-42be-86dc-96475df22bf8",
+      "stop_name": "Rua Expedicionários Do Brasil 1767, Araraquara - São Paulo, 14801-360, Brasil",
+      "schedule": [
+        "06:24",
+        "07:39"
+      ]
+    },
+    {
+      "stop_id": "baa05781-c500-40d7-b7aa-45d6cda2738f",
+      "stop_name": "Rua Expedicionários Do Brasil 1767, Araraquara - São Paulo, 14801-360, Brasil",
+      "schedule": [
+        "06:24",
+        "07:39"
+      ]
+    },
+    {
+      "stop_id": "655bccb5-9066-41c3-89bd-cc467d2d8157",
+      "stop_name": "Rua Expedicionários Do Brasil 1407, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:25",
+        "07:40"
+      ]
+    },
+    {
+      "stop_id": "02ac6540-4619-472c-8a78-f9d587092285",
+      "stop_name": "Rua Expedicionários Do Brasil 1224, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:26",
+        "07:41"
+      ]
+    },
+    {
+      "stop_id": "ca18a117-74e2-4adc-807e-364e1be6ce0d",
+      "stop_name": "Avenida Sete De Setembro 1088, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:27",
+        "07:42"
+      ]
+    },
+    {
+      "stop_id": "3b418bda-d1d9-4984-bf88-7315e255527a",
+      "stop_name": "Avenida Sete De Setembro 1441, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:28",
+        "07:43"
+      ]
+    },
+    {
+      "stop_id": "3ef1e49d-30ec-4f91-a604-3a09389f478f",
+      "stop_name": "Avenida Presidente Vargas 1746, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:29",
+        "07:44"
+      ]
+    },
+    {
+      "stop_id": "2ab76378-55bf-458d-96ba-40d335b8ac0a",
+      "stop_name": "Avenida Presidente Vargas 1770, Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "06:30",
+        "07:45"
+      ]
+    },
+    {
+      "stop_id": "f7aa569e-3113-4f79-b3fc-f09c255fa542",
+      "stop_name": "Avenida Presidente Vargas 2275, Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "06:30",
+        "07:45"
+      ]
+    },
+    {
+      "stop_id": "df539b5e-cc20-40b8-a244-5763fed3f0bd",
+      "stop_name": "Avenida Presidente Vargas 2581, Araraquara - São Paulo, 14800-005, Brasil",
+      "schedule": [
+        "06:31",
+        "07:46"
+      ]
+    },
+    {
+      "stop_id": "a617a953-922f-4a54-a510-7c6767358b4e",
+      "stop_name": "Avenida Presidente Vargas 2643, Araraquara - São Paulo, 14800-005, Brasil",
+      "schedule": [
+        "06:31",
+        "07:46"
+      ]
+    },
+    {
+      "stop_id": "85752a93-e248-49b2-9495-35372e5f25f5",
+      "stop_name": "Rua Do Estado Araraquara - São Paulo, 14811-073, Brasil",
+      "schedule": [
+        "06:32",
+        "07:47"
+      ]
+    },
+    {
+      "stop_id": "03797e95-999c-4acb-a2b0-32766219b59f",
+      "stop_name": "Rua Professor Francisco Degni 57, Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "06:33",
+        "07:48"
+      ]
+    },
+    {
+      "stop_id": "6c32cec1-85c2-4210-b35b-ebeadf7c97e9",
+      "stop_name": "Rua Professor Francisco Degni 55, Araraquara - São Paulo, 14800-900, Brasil",
+      "schedule": [
+        "06:33",
+        "07:48"
+      ]
+    },
+    {
+      "stop_id": "b8217280-17bc-4268-a249-764cceedafaa",
+      "stop_name": "Av. Prof. Francisco Degni, 330",
+      "schedule": [
+        "06:33",
+        "07:48"
+      ]
+    },
+    {
+      "stop_id": "1a267f39-2961-4570-9330-18836ff8b10e",
+      "stop_name": "Via De Acesso Rubens José Bombardi Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "06:35",
+        "07:50"
+      ]
+    },
+    {
+      "stop_id": "28fe4bff-cd13-4c17-9c3e-a57dc9ab483c",
+      "stop_name": "Via De Acesso Rubens José Bombardi Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "06:35",
+        "07:50"
+      ]
+    },
+    {
+      "stop_id": "9efd9b64-e28a-4416-b4a9-9b0e8aab2b95",
+      "stop_name": "Trevo Lucas De Arruda Serra Neto Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "06:37",
+        "07:52"
+      ]
+    },
+    {
+      "stop_id": "732638d9-4f9c-4f19-97e7-652376baef82",
+      "stop_name": "Rodovia Comandante João Ribeiro De Barros 250, Araraquara - São Paulo, 14800-700, Brasil",
+      "schedule": [
+        "06:38",
+        "07:53"
+      ]
+    },
+    {
+      "stop_id": "1b596de0-5f4a-41b3-8218-800a56ced56e",
+      "stop_name": "Rodovia Comandante João Ribeiro De Barros 250, Araraquara - São Paulo, 14800-700, Brasil",
+      "schedule": [
+        "06:38",
+        "07:53"
+      ]
+    },
+    {
+      "stop_id": "924bc006-5cfa-4f74-b59e-b867542b2564",
+      "stop_name": "Interligação Vereador Elias Damus Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "06:39",
+        "07:54"
+      ]
+    },
+    {
+      "stop_id": "ef660e4c-8471-41a7-985d-01de9098358a",
+      "stop_name": "Interligação Vereador Elias Damus Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "06:41",
+        "07:56"
+      ]
+    }
+  ]
+}

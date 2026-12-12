@@ -1,0 +1,98 @@
+{
+  "line_id": "c55d90f964d0",
+  "num_linha": "VP09",
+  "headsign": "TERMINAL / SHOPPING",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "233a6a21-b796-4de6-ac8d-f95a20012350",
+      "stop_name": "Rua Nove De Julho 443, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "85398583-44fd-46c3-b5ea-0e086df62636",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "380d83ad-4b9f-4787-a35d-70f89550109b",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "950cc2ec-65eb-4228-b065-c9a851fe1c15",
+      "stop_name": "Rua Nove De Julho Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "24806c82-0b29-4233-b6c2-f44acec3da81",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "dd6c469b-e973-47f8-8a55-bc91df7e0414",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c37b4ddc-61f4-4fd7-a4dc-d4e0b596fa40",
+      "stop_name": "Rua Nove De Julho 1794, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "ad43444c-9592-4612-bdc8-a97efc5b49af",
+      "stop_name": "Rua Nove De Julho 2139, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "5029b71b-31f0-4ed1-9c50-4f8f6ae5fb9f",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 205, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e563d74a-00d5-475b-ba1d-753e78fb09eb",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 303, Araraquara - São Paulo, 14801-250, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4033187f-434f-46bd-bf2b-e461db5ebe79",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 812, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "1e60f751-db5d-42c4-af49-639d10a4b6b9",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 776, Araraquara - São Paulo, 14802-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "59222e07-eabc-4126-afab-c4f36cf5457a",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 1207, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "151b99ea-616e-42db-b770-f69ec31fc3b1",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 1419, Araraquara - São Paulo, 14801-250, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "5e946550-77d3-4c42-9a71-35f267c22fc3",
+      "stop_name": "Avenida Alberto Benassi 200, Araraquara - São Paulo, 14804-300, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "2d3aa4eb-7221-4e25-9846-1151f37e0618",
+      "stop_name": "Avenida Alberto Benassi 3000, Araraquara - São Paulo, 14804-300, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "fedd8001-13fb-4dbb-808d-03f4e9b2ea65",
+      "stop_name": "Avenida Rodrigo Fernando Grillo 457, Araraquara - São Paulo, 14801-534, Brasil",
+      "schedule": []
+    }
+  ]
+}

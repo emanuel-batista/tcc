@@ -1,0 +1,123 @@
+{
+  "line_id": "6408e06d8f13",
+  "num_linha": "VC09",
+  "headsign": "FONTE (UPA) / TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "a5af540c-561d-4aa2-855e-a87e554a8537",
+      "stop_name": "Avenida Bento De Abreu 1055, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "71df9280-a7ae-4f81-b2c9-4409285bb098",
+      "stop_name": "Rua Napoleão Selmi-Dei 123, Araraquara - São Paulo, 14802-630, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "17e74e5e-d656-4ff0-9f35-98191ef98712",
+      "stop_name": "Avenida Luiz Alberto 789, Araraquara - São Paulo, 14806-005, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "33276fc5-4a19-4014-a031-a7ba441be521",
+      "stop_name": "Avenida Luiz Alberto 390, Araraquara - São Paulo, 14806-005, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e4baa172-47d8-4654-b3a9-cf9d1964a3f6",
+      "stop_name": "Alameda Paulista 2800, Araraquara - São Paulo, 14810-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "6f9e246e-93a0-42f4-ac1d-128748e4964b",
+      "stop_name": "Alameda Paulista Araraquara - São Paulo, 14810-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "3ff4a71a-b511-44ac-bc95-97f4493a5157",
+      "stop_name": "Alameda Paulista 1960, Araraquara - São Paulo, 14810-282, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "2887cd53-12c5-4beb-a382-1a3dfafdc342",
+      "stop_name": "Alameda Paulista 1813, Araraquara - São Paulo, 14810, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "50b8fff9-b76b-4eee-a765-aa07516875cf",
+      "stop_name": "Alameda Paulista 1488, Araraquara - São Paulo, 14810-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "7c0370bc-6e0e-4bbb-b9bb-e270caa2cdc3",
+      "stop_name": "Alameda Paulista Araraquara - São Paulo, 14810-270, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "62ab0302-e358-4ec4-b61c-b68c21b1ff06",
+      "stop_name": "Avenida Joaquim Vieira Dos Santos Araraquara - São Paulo, 14811-194, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c3a27c62-cde2-4646-b8e5-e92e08feffc3",
+      "stop_name": "Rua Pará Araraquara - São Paulo, 14811-070, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "8a0c55c7-3ec1-4b0b-b755-f2073294133f",
+      "stop_name": "Rua Pará Araraquara - São Paulo, 14811-070, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "922ec247-c428-4233-b643-1324181c3f86",
+      "stop_name": "Rua Pará 50, Araraquara - São Paulo, 14811-070, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "9ad22ba9-5674-4347-840b-7d2aef589f05",
+      "stop_name": "Avenida João Baptista De Oliveira 750, Araraquara - São Paulo, 14000-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "3f1a2d66-63c3-487c-81f2-01920c4f74aa",
+      "stop_name": "Avenida Doutor Leite De Morais 1484, Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "91a49583-411b-41bc-b4dc-c533cf0cfb1d",
+      "stop_name": "Avenida Doutor Leite De Morais 1384, Araraquara - São Paulo, 14801-120, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "33a60109-a7af-4c93-8b8a-1ac6e6b4b9be",
+      "stop_name": "Avenida Doutor Leite De Morais 1066, Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "bf345367-2e78-4e2a-a6a9-9e50d0d41240",
+      "stop_name": "Avenida Doutor Leite De Morais 892, Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d4b5fe2b-8489-4310-bbc3-c919210cfef9",
+      "stop_name": "Avenida Doutor Leite De Morais 558, Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "2377d3af-bd34-482a-84b5-4a98959e58af",
+      "stop_name": "Avenida Doutor Leite De Morais 558, Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "a6f59c0b-4d37-4c04-8ad5-f4a4117e405a",
+      "stop_name": "Avenida Doutor Leite De Morais Araraquara - São Paulo, 14810-120, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": []
+    }
+  ]
+}

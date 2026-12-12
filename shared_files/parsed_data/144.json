@@ -1,0 +1,38 @@
+{
+  "route_id": "144",
+  "route_name": "Jardim Indaiá via Serra Azul",
+  "scraped_at": "2026-05-26T15:37:45.327Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "MANH&Atilde; / NOITE (SAINDO DO TCI) &ndash; VIA SERRA AZUL",
+        "times": [
+          "05:54",
+          "06:54"
+        ]
+      },
+      {
+        "direction": "TARDE (SAINDO DO INDAI&Aacute;) &ndash; VIA SERRA AZUL",
+        "times": [
+          "17:57",
+          "18:22"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O PELO CORUJ&Atilde;O&nbsp;NORTE(OBS: Veiculo n&atilde;o desce at&eacute;&nbsp;o Serra Azul, atende pr&oacute;ximo.)",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": []
+  },
+  "itineraries": [
+    {
+      "direction": "OBSERVA&Ccedil;&Otilde;ES",
+      "streets": []
+    }
+  ]
+}

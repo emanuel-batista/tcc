@@ -1,0 +1,148 @@
+{
+  "line_id": "dbb49e11c1d3",
+  "num_linha": "VC03",
+  "headsign": "MERCEDEZ/TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "33250b36-4a95-4475-8ce4-64cdf756d178",
+      "stop_name": "Avenida Alberto Benassi Araraquara - São Paulo, 14804-300, Brasil",
+      "schedule": [
+        "17:17"
+      ]
+    },
+    {
+      "stop_id": "5ea97eea-155a-47a6-8e09-86fcca9a5cef",
+      "stop_name": "Avenida Rodrigo Fernando Grillo 3205, Araraquara - São Paulo, 14801-000, Brasil",
+      "schedule": [
+        "17:20"
+      ]
+    },
+    {
+      "stop_id": "992de334-56c9-403f-ae6c-25ad247e67f9",
+      "stop_name": "Rua Professor Doutor Octávio Medicci Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "17:20"
+      ]
+    },
+    {
+      "stop_id": "fedd8001-13fb-4dbb-808d-03f4e9b2ea65",
+      "stop_name": "Avenida Rodrigo Fernando Grillo 457, Araraquara - São Paulo, 14801-534, Brasil",
+      "schedule": [
+        "17:22"
+      ]
+    },
+    {
+      "stop_id": "bc47a4fe-f16f-40c6-80b8-9a80f9ec3b23",
+      "stop_name": "Via De Acesso Engenheiro Heitor De Souza Pinheiro Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "17:24"
+      ]
+    },
+    {
+      "stop_id": "472872b9-d70c-48a3-920b-b79741004454",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 1508, Araraquara - São Paulo, 14802-000, Brasil",
+      "schedule": [
+        "17:24"
+      ]
+    },
+    {
+      "stop_id": "22dcf928-5bc2-4ac6-9288-f847c1f4e057",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 1276, Araraquara - São Paulo, 14802-000, Brasil",
+      "schedule": [
+        "17:25"
+      ]
+    },
+    {
+      "stop_id": "255154fc-5721-4bd8-a522-0f90f4f49069",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 1207, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "17:26"
+      ]
+    },
+    {
+      "stop_id": "d3ae06cd-c56b-4707-b9af-97f52fb9f2f1",
+      "stop_name": "Rua Diógenes Muniz Barreto 236, Araraquara - São Paulo, 14802-145, Brasil",
+      "schedule": [
+        "17:27"
+      ]
+    },
+    {
+      "stop_id": "b3ee97bb-7f18-49c6-b798-57fabf2d3938",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 812, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "17:28"
+      ]
+    },
+    {
+      "stop_id": "22981ca0-3c6e-432d-b1a0-6cdc4fd1026d",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 303, Araraquara - São Paulo, 14801-250, Brasil",
+      "schedule": [
+        "17:29"
+      ]
+    },
+    {
+      "stop_id": "af81cef3-8aaf-464a-9ffc-b16ebba42810",
+      "stop_name": "Avenida Padre Francisco Salles Colturato 95, Araraquara - São Paulo, 14801-250, Brasil",
+      "schedule": [
+        "17:30"
+      ]
+    },
+    {
+      "stop_id": "83ad82eb-0b5e-4738-84e0-ca94b3376ac1",
+      "stop_name": "Rua São Bento 2149, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "17:31"
+      ]
+    },
+    {
+      "stop_id": "259c7847-1d04-4927-92da-241af15e2522",
+      "stop_name": "Rua São Bento 2149, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "17:31"
+      ]
+    },
+    {
+      "stop_id": "3b12a616-b4d8-4ac0-824c-c9cecd87e800",
+      "stop_name": "Avenida Cristóvão Colombo 396, Araraquara - São Paulo, 14801-200, Brasil",
+      "schedule": [
+        "17:33"
+      ]
+    },
+    {
+      "stop_id": "a0f14fe3-b37e-4ade-8016-8563edd6b450",
+      "stop_name": "Rua São Bento 1380, Araraquara - São Paulo, 14801-300, Brasil",
+      "schedule": [
+        "17:33"
+      ]
+    },
+    {
+      "stop_id": "54c80b3c-3f7d-43f1-8e9a-beff213387da",
+      "stop_name": "Avenida José Bonifácio 346, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": [
+        "17:35"
+      ]
+    },
+    {
+      "stop_id": "8e20bb96-61cd-4600-b594-7aee0a370e01",
+      "stop_name": "Rua São Bento 909, Araraquara - São Paulo, 14801-300, Brasil",
+      "schedule": [
+        "17:36"
+      ]
+    },
+    {
+      "stop_id": "bb7c9b3f-ea7a-4444-bba9-cb85bf1698c1",
+      "stop_name": "Avenida Portugal 248, Araraquara - São Paulo, 14801-075, Brasil",
+      "schedule": [
+        "17:37"
+      ]
+    },
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "17:38"
+      ]
+    }
+  ]
+}

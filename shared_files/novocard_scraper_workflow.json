@@ -1,0 +1,242 @@
+{
+  "name": "Novocard Scraper & Audit Trail (TCC)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "e43b1772-f38b-49db-84b2-c0e86b0933b9",
+      "name": "When clicking \"Execute Workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        100,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://novocardararaquara.com.br/linhas_horarios.php",
+        "options": {}
+      },
+      "id": "a63cdbe5-0fa4-49c7-ad8b-4c4f3919e992",
+      "name": "HTTP Request - Fetch Lines",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        280,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const html = $input.first().json.data;\nconst matches = [...html.matchAll(/<option value=\"(\\d+)\">([^<]+)<\\/option>/g)];\n\n// Filtra opções vazias ou duplicadas se houver\nreturn matches\n  .map(m => ({\n    value: m[1],\n    name: m[2].trim()\n  }))\n  .filter(item => item.value !== \"\");"
+      },
+      "id": "d047a248-18e4-498c-8cf2-49386c91a039",
+      "name": "JS - Extract Line IDs",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        460,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      },
+      "id": "50e4177d-7eb1-46a4-8461-80a5f7e6f830",
+      "name": "Split in Batches",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        680,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 2,
+        "unit": "seconds"
+      },
+      "id": "c6a282f1-6bfb-4f1b-be4c-0d32152ff758",
+      "name": "Wait (Anti-Ban)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        900,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://novocardararaquara.com.br/linhas_horarios.php",
+        "sendBody": true,
+        "contentType": "form-urlencoded",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "linha",
+              "value": "={{ $json.value }}"
+            },
+            {
+              "name": "procurar",
+              "value": "Procurar"
+            }
+          ]
+        },
+        "options": {
+          "responseFormat": "text"
+        }
+      },
+      "id": "31ee476c-3fa8-48b6-b072-cbdf962df325",
+      "name": "HTTP Request - POST Details",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        1080,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const html = $input.first().json.data;\nconst routeId = $('Split in Batches').item.json.value;\nconst routeName = $('Split in Batches').item.json.name;\n\n// 1. Isolando divs principais com regex para evitar quebra de DOM (resiliente a ordem dos atributos)\nconst divHorariosMatch = html.match(/<div[^>]*id=\"divhorarios\"[^>]*>([\\s\\S]*?)<\\/div>/);\nconst divItinerarioMatch = html.match(/<div[^>]*class=\"linhas_itinerario\"[^>]*>([\\s\\S]*?)<\\/div>/);\n\nlet schedules = {};\nlet itineraries = [];\n\nif (divHorariosMatch) {\n  const content = divHorariosMatch[1];\n  const paragraphs = content.match(/<p[\\s\\S]*?>([\\s\\S]*?)<\\/p>/g) || [];\n  let currentDayType = \"UNKNOWN\";\n  \n  paragraphs.forEach(p => {\n    let text = p.replace(/<[^>]*>/g, '').replace(/\\s+/g, ' ').trim();\n    if (!text) return;\n    \n    if (text.includes(\"DIAS ÚTEIS\") || text.includes(\"DIAS TEIS\")) {\n      currentDayType = \"WEEKDAY\";\n      schedules[currentDayType] = [];\n    } else if (text.includes(\"SÁBADOS\") || text.includes(\"SABADOS\")) {\n      currentDayType = \"SATURDAY\";\n      schedules[currentDayType] = [];\n    } else if (text.includes(\"DOMINGO\") || text.includes(\"FERIADO\")) {\n      currentDayType = \"SUNDAY\";\n      schedules[currentDayType] = [];\n    } else if (text.includes(\"LINHA SEM OPERAÇÃO\") || text.includes(\"LINHASEM OPERAÇÃO\") || text.includes(\"LINHASEM OPERAÇO\")) {\n      if (currentDayType === \"UNKNOWN\") currentDayType = \"WEEKDAY\";\n      if (!schedules[currentDayType]) schedules[currentDayType] = [];\n      schedules[currentDayType].push({ direction: \"SEM OPERAÇÃO\", times: [] });\n    } else {\n      const timeMatches = text.match(/\\d{2}:\\d{2}/g);\n      if (timeMatches) {\n        const firstTimeMatch = text.match(/\\d{2}:\\d{2}/);\n        const firstTimeIdx = text.indexOf(firstTimeMatch[0]);\n        let directionText = text.substring(0, firstTimeIdx).trim();\n        directionText = directionText.replace(/[\\/:-]$/, '').trim();\n        \n        if (!schedules[currentDayType]) schedules[currentDayType] = [];\n        schedules[currentDayType].push({\n          direction: directionText,\n          times: timeMatches\n        });\n      }\n    }\n  });\n}\n\nif (divItinerarioMatch) {\n  const content = divItinerarioMatch[1];\n  const paragraphs = content.match(/<p[\\s\\S]*?>([\\s\\S]*?)<\\/p>/g) || [];\n  \n  paragraphs.forEach(p => {\n    let text = p.replace(/<[^>]*>/g, '').replace(/\\s+/g, ' ').trim();\n    if (!text || text.toUpperCase() === \"ITINERÁRIO\" || text.toUpperCase() === \"ITINERARIO\") return;\n    \n    if (text.includes(\":\")) {\n      const parts = text.split(\":\");\n      const direction = parts[0].trim();\n      const streets = parts[1].split(\",\").map(s => s.trim()).filter(Boolean);\n      itineraries.push({\n        direction,\n        streets\n      });\n    }\n  });\n}\n\nreturn [{\n  json: {\n    route_id: routeId,\n    route_name: routeName,\n    scraped_at: new Date().toISOString(),\n    schedules,\n    itineraries,\n    raw_html: html\n  }\n}];"
+      },
+      "id": "e9b5fcf5-349c-4621-995a-6cc35bf4dfdf",
+      "name": "JS - HTML Parser",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1260,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "command": "=mkdir -p /files/raw_html /files/parsed_data && cat << 'EOF' > /files/raw_html/{{ $json.route_id }}.html\n{{ $json.raw_html }}\nEOF\ncat << 'EOF' > /files/parsed_data/{{ $json.route_id }}.json\n{{ JSON.stringify({ route_id: $json.route_id, route_name: $json.route_name, scraped_at: $json.scraped_at, schedules: $json.schedules, itineraries: $json.itineraries }, null, 2) }}\nEOF"
+      },
+      "id": "5fa23d1d-064c-4e89-8d19-4b68db6e51bf",
+      "name": "Execute Command - Save Files",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        1460,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Este nó roda ao final para ler todos os JSONs e consolidar o CSV de viagens\n// Para isso, fazemos uma chamada de script shell ou agregador no n8n\nreturn [{\n  json: {\n    message: \"Scraping concluído com sucesso e arquivos salvos em /files!\"\n  }\n}];"
+      },
+      "id": "93a61bc7-062e-4b2a-8260-639a038bf34a",
+      "name": "JS - Finish Scraper",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        900,
+        450
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute Workflow\"": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request - Fetch Lines",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request - Fetch Lines": {
+      "main": [
+        [
+          {
+            "node": "JS - Extract Line IDs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "JS - Extract Line IDs": {
+      "main": [
+        [
+          {
+            "node": "Split in Batches",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split in Batches": {
+      "main": [
+        [
+          {
+            "node": "JS - Finish Scraper",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Wait (Anti-Ban)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait (Anti-Ban)": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request - POST Details",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request - POST Details": {
+      "main": [
+        [
+          {
+            "node": "JS - HTML Parser",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "JS - HTML Parser": {
+      "main": [
+        [
+          {
+            "node": "Execute Command - Save Files",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute Command - Save Files": {
+      "main": [
+        [
+          {
+            "node": "Split in Batches",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

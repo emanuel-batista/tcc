@@ -1,0 +1,136 @@
+{
+  "route_id": "138",
+  "route_name": "FONTE / JD DAS ESTAÇÕES (Via SESI)",
+  "scraped_at": "2026-05-26T15:37:31.732Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL)",
+        "times": [
+          "05:00",
+          "06:50",
+          "08:40",
+          "10:30",
+          "12:30",
+          "14:10",
+          "16:00",
+          "17:50",
+          "19:40",
+          "23:30",
+          "06:30",
+          "08:20",
+          "10:10",
+          "12:00",
+          "13:50",
+          "15:40",
+          "17:30",
+          "19:20",
+          "23:10"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL)",
+        "times": [
+          "05:00",
+          "06:50",
+          "08:40",
+          "10:30",
+          "12:20",
+          "14:10",
+          "16:00",
+          "17:50",
+          "19:40",
+          "06:30",
+          "08:20",
+          "10:10",
+          "12:00",
+          "13:50",
+          "15:40",
+          "17:30",
+          "19:20"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL)",
+        "times": [
+          "06:50",
+          "08:40",
+          "12:20",
+          "14:10",
+          "17:50",
+          "19:40"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV PORTUGAL) / JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI)",
+        "times": [
+          "06:30",
+          "08:20",
+          "12:00",
+          "13:50",
+          "17:30",
+          "19:20"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI) / TERMINAL&nbsp;(AV PORTUGAL)",
+      "streets": [
+        "Avenida Octaviano de Arruda Campos&nbsp;(SESI)",
+        "Rua dos Bombeiros",
+        "Avenida Adelaide Ferraz de Carvalho",
+        "Rua Ant&ocirc;nio Rodrigues de Carvalho",
+        "Avenida Armando Biagione",
+        "Rua dos Bombeiros",
+        "Avenida Estrada de Ferro",
+        "Alameda Paulista",
+        "Avenida Luiz Alberto",
+        "Rua Napole&atilde;o Selmi Dei",
+        "Avenida Bento de Abreu",
+        "Rua S&atilde;o Bento",
+        "Avenida Portugal (Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL (AV PORTUGAL) / JARDIM DAS ESTA&Ccedil;&Otilde;ES(SESI)",
+      "streets": [
+        "Avenida Portugal",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida Santo Ant&ocirc;nio",
+        "Avenida Jo&atilde;o Batista de Oliveira",
+        "Rua Par&aacute;",
+        "Avenida Rio de janeiro",
+        "Alameda Paulista",
+        "Avenida Octaviano de Arruda Campos (Ponto final)."
+      ]
+    }
+  ]
+}

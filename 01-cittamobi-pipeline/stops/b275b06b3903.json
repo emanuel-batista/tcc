@@ -1,0 +1,106 @@
+{
+  "line_id": "b275b06b3903",
+  "num_linha": "VC14",
+  "headsign": "MARKA/ESC/CER/ATAC/SACHS/TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "d9e87a46-b22d-4c85-a771-51e6d7451e50",
+      "stop_name": "Rodovia Washington Luís, Araraquara - São Paulo, 14800-000, Brasil",
+      "schedule": [
+        "17:32"
+      ]
+    },
+    {
+      "stop_id": "15f6c50d-daae-44c5-987d-3936d60463c1",
+      "stop_name": "Rodovia Washington Luís Araraquara - São Paulo, 14800-000, Brasil",
+      "schedule": [
+        "17:33"
+      ]
+    },
+    {
+      "stop_id": "b2916701-9e90-4c9e-87ce-d348f3830d08",
+      "stop_name": "Rodovia Washington Luís 271, Araraquara - São Paulo, 14801-500, Brasil",
+      "schedule": [
+        "17:35"
+      ]
+    },
+    {
+      "stop_id": "8acb0076-0212-4f34-8d69-77581f25c307",
+      "stop_name": "Rua Dos Ipês Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "17:37"
+      ]
+    },
+    {
+      "stop_id": "6be4d9c7-c4ae-4432-8bd7-1862782e9d1d",
+      "stop_name": "Avenida Aroeiras 45, Araraquara - São Paulo, 14800-656, Brasil",
+      "schedule": [
+        "17:38"
+      ]
+    },
+    {
+      "stop_id": "20386e19-3327-47f7-80be-b54153169122",
+      "stop_name": "Rua Sachs Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "17:40"
+      ]
+    },
+    {
+      "stop_id": "d44d446f-8824-48a6-b0a9-cd64ace5b046",
+      "stop_name": "Rua Domingos Zanin 264, Araraquara - São Paulo, 14800-250, Brasil",
+      "schedule": [
+        "17:41"
+      ]
+    },
+    {
+      "stop_id": "92f041b6-1212-4f6f-a74e-ee0728642c8c",
+      "stop_name": "Rua Domingos Zanin Araraquara - São Paulo, 14800-250, Brasil",
+      "schedule": [
+        "17:41"
+      ]
+    },
+    {
+      "stop_id": "abe8d309-621d-49c3-8216-a49aaf257db4",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 150, Araraquara - São Paulo, 14807, Brasil",
+      "schedule": [
+        "17:43"
+      ]
+    },
+    {
+      "stop_id": "0df73f7a-cb8b-46c5-822e-e30985156666",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 170, Araraquara - São Paulo, 14807-120, Brasil",
+      "schedule": [
+        "17:44"
+      ]
+    },
+    {
+      "stop_id": "d5230183-da06-44ea-a2de-1657c184ac04",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 781, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "17:46"
+      ]
+    },
+    {
+      "stop_id": "ba505ce4-bb53-4e77-9ff5-68380a0979e1",
+      "stop_name": "Rua Nove De Julho 181, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "17:47"
+      ]
+    },
+    {
+      "stop_id": "2d61539c-b82f-46b3-9308-42ce5c4ff771",
+      "stop_name": "Rua Nove De Julho 443, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": [
+        "17:48"
+      ]
+    },
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "17:51"
+      ]
+    }
+  ]
+}

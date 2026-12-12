@@ -1,0 +1,167 @@
+{
+  "route_id": "152",
+  "route_name": "RODORIB (Via Residencial Lupo I – II, IFSP, SEST SENAT E Portal das Laranjeiras)",
+  "scraped_at": "2026-05-26T15:38:01.204Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "",
+        "times": [
+          "06:25",
+          "07:50",
+          "09:05",
+          "10:25",
+          "11:45",
+          "13:05",
+          "14:25",
+          "15:45",
+          "17:05",
+          "18:35",
+          "20:10"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:45",
+          "07:00",
+          "08:25",
+          "09:40",
+          "11:00",
+          "12:20",
+          "13:40",
+          "15:00",
+          "16:20",
+          "17:45",
+          "19:25"
+        ]
+      },
+      {
+        "direction": "PORTAL DA LARANJEIRAS/TERMINAL",
+        "times": [
+          "06:20",
+          "06:57",
+          "07:50",
+          "09:00",
+          "10:20",
+          "11:40",
+          "13:00",
+          "14:20",
+          "15:40",
+          "17:00",
+          "18:20",
+          "20:05"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O ATENDIDA PELO CORUJ&Atilde;O OESTE (OBS: N&atilde;o atende o Portal das Laranjeiras nem a LUPO)",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "FABRICA LUPO/TERMINAL (ATENDE RESIDENCIAL LUPO I &ndash; II)",
+        "times": [
+          "06:25",
+          "07:45",
+          "09:05",
+          "10:25",
+          "11:45",
+          "13:05",
+          "14:25",
+          "15:45",
+          "17:05",
+          "18:25"
+        ]
+      },
+      {
+        "direction": "TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",
+        "times": [
+          "05:40",
+          "07:00",
+          "08:20",
+          "09:40",
+          "11:00",
+          "12:20",
+          "13:40",
+          "15:00",
+          "16:20",
+          "17:40"
+        ]
+      },
+      {
+        "direction": "PORTAL DA LARANJEIRAS/TERMINAL 6:20 / 7:40 / 9:00",
+        "times": [
+          "10:20",
+          "11:40",
+          "13:00",
+          "14:20",
+          "15:40",
+          "17:00",
+          "18:20"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O ATENDIDA PELO CORUJ&Atilde;O OESTE (OBS: N&atilde;o atende o Portal das Laranjeiras nem a LUPO)",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "REGI&Atilde;O ATENDIDA PELO CORUJ&Atilde;O OESTE (OBS: N&atilde;o atende o Portal das Laranjeiras nem a LUPO)",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "FABRICA LUPO/TERMINAL (ATENDE RESIDENCIAL LUPO I &ndash; II)",
+      "streets": [
+        "Fabrica Lupo"
+      ]
+    },
+    {
+      "direction": "TERMINAL / RODORIB (F&Aacute;BRICA LUPO, VIA PORTAL DAS LARANJEIRAS, RESIDENCIAL LUPO I &ndash; II)",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Bento de Abreu",
+        "Avenida Padre Francisco Sales Culturato",
+        "Acesso Heitor de Souza Pinheiro&nbsp;(Shopping Jaragu&aacute;)",
+        "Avenida Padre Francisco Salles Culturato",
+        "Rua Dr. Giuseppe Aufiero Sobrinho",
+        "Avenida Moacir Fidenis",
+        "Rua Luiz Paulillo",
+        "Avenida Domingos Sorbo",
+        "Rua Arnaldo de Oliveira",
+        "Avenida Governador Orestes Qu&eacute;rcia (bal&atilde;o dos residenciais)",
+        "Avenida Governador Orestes Qu&eacute;rcia",
+        "Rua Dr. Giuseppe Aufiero Sobrinho",
+        "Avenida Alberto Benassi",
+        "Avenida Engenheiro Heitor S. Pinheiro",
+        "Avenida Sylvio Mascia",
+        "Rua Saverio Conde(Sest/Senat)",
+        "Avenida Manoel Nieto Lopez",
+        "Rua Tanios Zbeid",
+        "Avenida Sylvio Mascia",
+        "Rod. Washington Luiz",
+        "Retorno de Furnas",
+        "Seguindo paralelo a Washington Luiz passando pela&nbsp;VOLVO",
+        "&nbsp;Portal das Laranjeiras",
+        "&nbsp;Avenida Jo&atilde;o Baptista M. Ferraz",
+        "Marginal pista lateral SP-310",
+        "&nbsp;Fabrica Lupo (Ponto final)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "route_id": "124",
+  "route_name": "ATACADÃO",
+  "scraped_at": "2026-05-26T15:37:07.199Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "",
+        "times": [
+          "21:15"
+        ]
+      },
+      {
+        "direction": "HOR&Aacute;RIOS ATENDIMENTO CORUJ&Atilde;O (NORTE, SUL, LESTE E OESTE)",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "TERMINAL&nbsp;(AV PORTUGAL)&nbsp;/ ATACAD&Atilde;O",
+        "times": [
+          "17:15",
+          "18:50"
+        ]
+      },
+      {
+        "direction": "ATACAD&Atilde;O / TERMINAL (AV PORTUGAL)",
+        "times": [
+          "17:30",
+          "19:05",
+          "22:40"
+        ]
+      },
+      {
+        "direction": "HOR&Aacute;RIOS ATENDIMENTO CORUJ&Atilde;O (NORTE, SUL, LESTE E OESTE)",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "TERMINAL&nbsp;(AV PORTUGAL)&nbsp;/ ATACAD&Atilde;O",
+        "times": [
+          "06:05",
+          "07:45",
+          "09:45",
+          "17:00",
+          "19:10"
+        ]
+      },
+      {
+        "direction": "ATACAD&Atilde;O / TERMINAL (AV PORTUGAL)",
+        "times": [
+          "06:20",
+          "08:00",
+          "10:00",
+          "17:20",
+          "19:30",
+          "20:15"
+        ]
+      },
+      {
+        "direction": "HOR&Aacute;RIOS ATENDIMENTO CORUJ&Atilde;O (NORTE, SUL, LESTE E OESTE)",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "TERMINAL (AV PORTUGAL) / ATACAD&Atilde;O",
+      "streets": [
+        "Avenida Portugal",
+        "Rua Ant&ocirc;nio Prado",
+        "Avenida Sete de Setembro",
+        "Avenida Maria Janasi Biagioni",
+        "Avenida Maria Ant&ocirc;nio Camargo de Oliveira",
+        "Avenida Ant&ocirc;nio Nigro Sobrinho",
+        "Rua Luiz Mauri",
+        "Rua Domingos Zanin (SACHS)",
+        "Rodovia Ant&ocirc;nio Machado Sant&rsquo;Ana",
+        "Rua dos Ip&ecirc;s (Ponto final)"
+      ]
+    },
+    {
+      "direction": "ATACAD&Atilde;O / TERMINAL (AV PORTUGAL)",
+      "streets": [
+        "Rua dos Ip&ecirc;s",
+        "Avenida Aroeira",
+        "&nbsp;CERVEJARIA HEINEKEN",
+        "Avenida Aroeira",
+        "Rua Domingos Zanin",
+        "Avenida Ant&ocirc;nio Zanin",
+        "Rua Luiz Mauri",
+        "Rua Carlos Gomes",
+        "Avenida J&uacute;lio Ursulino Pedroso (RODOVI&Aacute;RIA)",
+        "Rua Volunt&aacute;rios da P&aacute;tria",
+        "Avenida Maria Ant&ocirc;nio Camargo de Oliveira",
+        "Rua Nove de Julho",
+        "Avenida Portugal (Terminal)"
+      ]
+    }
+  ]
+}

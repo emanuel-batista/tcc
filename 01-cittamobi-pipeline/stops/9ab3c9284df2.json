@@ -1,0 +1,308 @@
+{
+  "line_id": "9ab3c9284df2",
+  "num_linha": "VP18",
+  "headsign": "TERMINAL / FONTE JD.DAS ESTAÇÕES",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "06:30",
+        "08:20",
+        "10:10",
+        "12:00",
+        "13:50",
+        "15:40",
+        "17:30",
+        "19:20",
+        "23:10"
+      ]
+    },
+    {
+      "stop_id": "59fc46a4-25f4-4956-aed3-140aa4136cf6",
+      "stop_name": "Avenida Santo Antônio 266, Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": [
+        "06:31",
+        "08:21",
+        "10:11",
+        "12:01",
+        "13:51",
+        "15:41",
+        "17:31",
+        "19:21",
+        "23:11"
+      ]
+    },
+    {
+      "stop_id": "453e1889-5e2e-4973-aa14-5f3668abecbe",
+      "stop_name": "Avenida Santo Antônio Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": [
+        "06:32",
+        "08:22",
+        "10:12",
+        "12:02",
+        "13:52",
+        "15:42",
+        "17:32",
+        "19:22",
+        "23:12"
+      ]
+    },
+    {
+      "stop_id": "78311735-d0e8-4e65-8d64-781938f195a0",
+      "stop_name": "Avenida Santo Antônio 901, Araraquara - São Paulo, 14810-115, Brasil",
+      "schedule": [
+        "06:32",
+        "08:22",
+        "10:12",
+        "12:02",
+        "13:52",
+        "15:42",
+        "17:32",
+        "19:22",
+        "23:12"
+      ]
+    },
+    {
+      "stop_id": "dbcf7f04-6c19-4c0b-bbeb-33ccdf7991ad",
+      "stop_name": "Avenida João Batista De Oliveira 266, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:33",
+        "08:23",
+        "10:13",
+        "12:03",
+        "13:53",
+        "15:43",
+        "17:33",
+        "19:23",
+        "23:13"
+      ]
+    },
+    {
+      "stop_id": "cc53089b-8704-432e-b5c4-a7bd1d6e40b8",
+      "stop_name": "Avenida João Baptista De Oliveira 593, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:33",
+        "08:23",
+        "10:13",
+        "12:03",
+        "13:53",
+        "15:43",
+        "17:33",
+        "19:23",
+        "23:13"
+      ]
+    },
+    {
+      "stop_id": "b7438b93-6475-4ed3-aea0-fbfe152f6300",
+      "stop_name": "Avenida João Baptista De Oliveira 593, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:34",
+        "08:24",
+        "10:14",
+        "12:04",
+        "13:54",
+        "15:44",
+        "17:34",
+        "19:24",
+        "23:14"
+      ]
+    },
+    {
+      "stop_id": "dd1d7207-cc53-41c8-a87d-79da5f6d868a",
+      "stop_name": "Avenida João Baptista De Oliveira 593, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:35",
+        "08:25",
+        "10:15",
+        "12:05",
+        "13:55",
+        "15:45",
+        "17:35",
+        "19:25",
+        "23:15"
+      ]
+    },
+    {
+      "stop_id": "a7a2252c-ea2b-4731-983b-90add149caf5",
+      "stop_name": "Avenida João Baptista De Oliveira 871, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:35",
+        "08:25",
+        "10:15",
+        "12:05",
+        "13:55",
+        "15:45",
+        "17:35",
+        "19:25",
+        "23:15"
+      ]
+    },
+    {
+      "stop_id": "d14067fe-da9f-4a51-b071-6158503bf07d",
+      "stop_name": "Avenida Moacyr Florio 49, Araraquara - São Paulo, 14811-020, Brasil",
+      "schedule": [
+        "06:36",
+        "08:26",
+        "10:16",
+        "12:06",
+        "13:56",
+        "15:46",
+        "17:36",
+        "19:26",
+        "23:16"
+      ]
+    },
+    {
+      "stop_id": "f2f882d3-2eba-4f93-bace-ed44bc5e5fcc",
+      "stop_name": "Avenida João Baptista De Oliveira 889, Araraquara - São Paulo, 14810-118, Brasil",
+      "schedule": [
+        "06:37",
+        "08:27",
+        "10:17",
+        "12:07",
+        "13:57",
+        "15:47",
+        "17:37",
+        "19:27",
+        "23:17"
+      ]
+    },
+    {
+      "stop_id": "ca1af8ea-6c12-435f-9a76-6debd18b89fb",
+      "stop_name": "Rua Pará Araraquara - São Paulo, 14811-070, Brasil",
+      "schedule": [
+        "06:38",
+        "08:28",
+        "10:18",
+        "12:08",
+        "13:58",
+        "15:48",
+        "17:38",
+        "19:28",
+        "23:18"
+      ]
+    },
+    {
+      "stop_id": "cc3e651b-e351-458a-b9fa-6beadf6bbf63",
+      "stop_name": "Rua Pará Araraquara - São Paulo, 14811-070, Brasil",
+      "schedule": [
+        "06:38",
+        "08:28",
+        "10:18",
+        "12:08",
+        "13:58",
+        "15:48",
+        "17:38",
+        "19:28",
+        "23:18"
+      ]
+    },
+    {
+      "stop_id": "61a1f8e1-ae50-4842-bd8a-f6a7fecbd0cc",
+      "stop_name": "Rua Piaui 1432, Araraquara - São Paulo, 14811-076, Brasil",
+      "schedule": [
+        "06:39",
+        "08:29",
+        "10:19",
+        "12:09",
+        "13:59",
+        "15:49",
+        "17:39",
+        "19:29",
+        "23:19"
+      ]
+    },
+    {
+      "stop_id": "6a9f265f-6ceb-47c5-898b-50a711f1eaae",
+      "stop_name": "Alameda Paulista Araraquara - São Paulo, 14810-270, Brasil",
+      "schedule": [
+        "06:39",
+        "08:29",
+        "10:19",
+        "12:09",
+        "13:59",
+        "15:49",
+        "17:39",
+        "19:29",
+        "23:19"
+      ]
+    },
+    {
+      "stop_id": "322b8996-e949-446f-b9f1-f96b219173c9",
+      "stop_name": "Alameda Paulista 1088, Araraquara - São Paulo, 14810-193, Brasil",
+      "schedule": [
+        "06:40",
+        "08:30",
+        "10:20",
+        "12:10",
+        "14:00",
+        "15:50",
+        "17:40",
+        "19:30",
+        "23:20"
+      ]
+    },
+    {
+      "stop_id": "707adb37-f88a-4b0a-bf0d-8a8779eb6824",
+      "stop_name": "Alameda Paulista 1096, Araraquara - São Paulo, 14810-193, Brasil",
+      "schedule": [
+        "06:41",
+        "08:31",
+        "10:21",
+        "12:11",
+        "14:01",
+        "15:51",
+        "17:41",
+        "19:31",
+        "23:21"
+      ]
+    },
+    {
+      "stop_id": "73e40e3d-5af6-4cd4-8eec-cbaa984e8ab7",
+      "stop_name": "Alameda Paulista Araraquara - São Paulo, 14810-270, Brasil",
+      "schedule": [
+        "06:42",
+        "08:32",
+        "10:22",
+        "12:12",
+        "14:02",
+        "15:52",
+        "17:42",
+        "19:32",
+        "23:22"
+      ]
+    },
+    {
+      "stop_id": "9c6ca1fd-96bc-4f00-be6c-62821a2c3b75",
+      "stop_name": "Avenida Octaviano De Arruda Campos 787, Araraquara - São Paulo, 14810-225, Brasil",
+      "schedule": [
+        "06:42",
+        "08:32",
+        "10:22",
+        "12:12",
+        "14:02",
+        "15:52",
+        "17:42",
+        "19:32",
+        "23:22"
+      ]
+    },
+    {
+      "stop_id": "3fe91959-ca03-40ef-9a35-3d47737ea765",
+      "stop_name": "Avenida Octaviano De Arruda Campos 910, Araraquara - São Paulo, 14810-225, Brasil",
+      "schedule": [
+        "06:43",
+        "08:33",
+        "10:23",
+        "12:13",
+        "14:03",
+        "15:53",
+        "17:43",
+        "19:33",
+        "23:23"
+      ]
+    }
+  ]
+}

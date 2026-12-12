@@ -1,0 +1,22 @@
+{
+  "line_id": "57ccf9e2bc36",
+  "num_linha": "VP02",
+  "headsign": "ATACADÃO / TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "8acb0076-0212-4f34-8d69-77581f25c307",
+      "stop_name": "Rua Dos Ipês Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "21:15"
+      ]
+    },
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "21:26"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "line_id": "4edbe9eb043c",
+  "num_linha": "VP25",
+  "headsign": "MORUMBI / TERMINAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "87b7f567-b3dc-4ebd-8922-2912971e9da0",
+      "stop_name": "Avenida Dom Bosco Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:00",
+        "07:25",
+        "08:40",
+        "12:10",
+        "13:35",
+        "16:40",
+        "18:25",
+        "21:35",
+        "22:50"
+      ]
+    },
+    {
+      "stop_id": "47b92f20-877c-47c4-88af-369d8ec7d6b4",
+      "stop_name": "Avenida Alfredo Coelho De Oliveira 177, Araraquara - São Paulo, 14801-020, Brasil",
+      "schedule": [
+        "06:00",
+        "07:25",
+        "08:40",
+        "12:10",
+        "13:35",
+        "16:40",
+        "18:25",
+        "21:35",
+        "22:50"
+      ]
+    },
+    {
+      "stop_id": "f64df7c2-d258-4bfd-ac52-481f32192beb",
+      "stop_name": "Avenida Alfredo Coelho De Oliveira 176, Araraquara - São Paulo, 14801-020, Brasil",
+      "schedule": [
+        "06:01",
+        "07:26",
+        "08:41",
+        "12:11",
+        "13:36",
+        "16:41",
+        "18:26",
+        "21:36",
+        "22:51"
+      ]
+    },
+    {
+      "stop_id": "640e213a-0c77-4e57-bb22-ca9fbd7e64d2",
+      "stop_name": "Rua Gavião Peixoto 472, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:01",
+        "07:26",
+        "08:41",
+        "12:11",
+        "13:36",
+        "16:41",
+        "18:26",
+        "21:36",
+        "22:51"
+      ]
+    },
+    {
+      "stop_id": "867fbee9-7af5-44e5-b278-467ffcd9154f",
+      "stop_name": "Rua Gavião Peixoto 749, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:02",
+        "07:27",
+        "08:42",
+        "12:12",
+        "13:37",
+        "16:42",
+        "18:27",
+        "21:37",
+        "22:52"
+      ]
+    },
+    {
+      "stop_id": "96ee157a-4891-4d9d-966a-afb4dd78f850",
+      "stop_name": "Avenida Martinho Gerhard Rolfsen 1231, Araraquara - São Paulo, 14801-088, Brasil",
+      "schedule": [
+        "06:02",
+        "07:27",
+        "08:42",
+        "12:12",
+        "13:37",
+        "16:42",
+        "18:27",
+        "21:37",
+        "22:52"
+      ]
+    },
+    {
+      "stop_id": "142ec68b-e350-4234-8a09-b90748a1db6d",
+      "stop_name": "Avenida Martinho Gerhard Rolfsen 827, Araraquara - São Paulo, 14801-070, Brasil",
+      "schedule": [
+        "06:03",
+        "07:28",
+        "08:43",
+        "12:13",
+        "13:38",
+        "16:43",
+        "18:28",
+        "21:38",
+        "22:53"
+      ]
+    },
+    {
+      "stop_id": "c56c4cca-3c5e-4799-8eab-eeb53beb209d",
+      "stop_name": "Avenida Victor Lacorte 1509, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:04",
+        "07:29",
+        "08:44",
+        "12:14",
+        "13:39",
+        "16:44",
+        "18:29",
+        "21:39",
+        "22:54"
+      ]
+    },
+    {
+      "stop_id": "4148a79a-6eae-4d87-b52c-5c07a5bd9cb2",
+      "stop_name": "Rua Castro Alves 2163, Araraquara - São Paulo, 14800-140, Brasil",
+      "schedule": [
+        "06:05",
+        "07:30",
+        "08:45",
+        "12:15",
+        "13:40",
+        "16:45",
+        "18:30",
+        "21:40",
+        "22:55"
+      ]
+    },
+    {
+      "stop_id": "52f847e7-962b-4cab-aca2-3b3d7789edf3",
+      "stop_name": "Rua Castro Alves 2416, Araraquara - São Paulo, 14801-450, Brasil",
+      "schedule": [
+        "06:06",
+        "07:31",
+        "08:46",
+        "12:16",
+        "13:41",
+        "16:46",
+        "18:31",
+        "21:41",
+        "22:56"
+      ]
+    },
+    {
+      "stop_id": "ef71f3a6-f878-4ad5-8df3-93d65d8b8f8f",
+      "stop_name": "Avenida José Bonifácio 1734, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": [
+        "06:06",
+        "07:31",
+        "08:46",
+        "12:16",
+        "13:41",
+        "16:46",
+        "18:31",
+        "21:41",
+        "22:56"
+      ]
+    },
+    {
+      "stop_id": "5974dd93-9bbc-4c70-beef-9c053b3f7aa3",
+      "stop_name": "Avenida José Bonifácio 1487, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": [
+        "06:07",
+        "07:32",
+        "08:47",
+        "12:17",
+        "13:42",
+        "16:47",
+        "18:32",
+        "21:42",
+        "22:57"
+      ]
+    },
+    {
+      "stop_id": "f8af94e4-ebf6-41b3-ae95-eeeac6de2852",
+      "stop_name": "Avenida José Bonifácio 1387, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": [
+        "06:08",
+        "07:33",
+        "08:48",
+        "12:18",
+        "13:43",
+        "16:48",
+        "18:33",
+        "21:43",
+        "22:58"
+      ]
+    },
+    {
+      "stop_id": "9585a619-b9a3-45a2-a6a5-6ab54da83df5",
+      "stop_name": "Avenida José Bonifácio 715, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": [
+        "06:09",
+        "07:34",
+        "08:49",
+        "12:19",
+        "13:44",
+        "16:49",
+        "18:34",
+        "21:44",
+        "22:59"
+      ]
+    },
+    {
+      "stop_id": "b06e7643-39b7-4ceb-8991-d4ec01b26b1f",
+      "stop_name": "Avenida José Bonifácio 639, Araraquara - São Paulo, 14801-150, Brasil",
+      "schedule": [
+        "06:10",
+        "07:35",
+        "08:50",
+        "12:20",
+        "13:45",
+        "16:50",
+        "18:35",
+        "21:45",
+        "23:00"
+      ]
+    },
+    {
+      "stop_id": "030c7a2f-af94-4197-a071-2b7ce27002da",
+      "stop_name": "Avenida José Bonifácio 483, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": [
+        "06:10",
+        "07:35",
+        "08:50",
+        "12:20",
+        "13:45",
+        "16:50",
+        "18:35",
+        "21:45",
+        "23:00"
+      ]
+    },
+    {
+      "stop_id": "8e20bb96-61cd-4600-b594-7aee0a370e01",
+      "stop_name": "Rua São Bento 909, Araraquara - São Paulo, 14801-300, Brasil",
+      "schedule": [
+        "06:13",
+        "07:38",
+        "08:53",
+        "12:23",
+        "13:48",
+        "16:53",
+        "18:38",
+        "21:48",
+        "23:03"
+      ]
+    },
+    {
+      "stop_id": "bb7c9b3f-ea7a-4444-bba9-cb85bf1698c1",
+      "stop_name": "Avenida Portugal 248, Araraquara - São Paulo, 14801-075, Brasil",
+      "schedule": [
+        "06:14",
+        "07:39",
+        "08:54",
+        "12:24",
+        "13:49",
+        "16:54",
+        "18:39",
+        "21:49",
+        "23:04"
+      ]
+    },
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "06:15",
+        "07:40",
+        "08:55",
+        "12:25",
+        "13:50",
+        "16:55",
+        "18:40",
+        "21:50",
+        "23:05"
+      ]
+    }
+  ]
+}

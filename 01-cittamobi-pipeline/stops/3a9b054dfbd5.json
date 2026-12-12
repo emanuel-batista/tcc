@@ -1,0 +1,64 @@
+{
+  "line_id": "3a9b054dfbd5",
+  "num_linha": "VC14",
+  "headsign": "TERMINAL/RAFAELA/ATACADÃO",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "12:32"
+      ]
+    },
+    {
+      "stop_id": "a9229c58-3544-4330-8457-532103cd1f0a",
+      "stop_name": "Rua Antônio Prado 144, Araraquara - São Paulo, 14801-270, Brasil",
+      "schedule": [
+        "12:33"
+      ]
+    },
+    {
+      "stop_id": "1e81a85f-5bcb-4b68-9a27-4502da47ba19",
+      "stop_name": "Avenida Padre José Anchieta 427, Araraquara - São Paulo, 14807-150, Brasil",
+      "schedule": [
+        "12:35"
+      ]
+    },
+    {
+      "stop_id": "70c012df-730a-4878-b94f-c2d62c5c9241",
+      "stop_name": "Avenida Padre José Anchieta 881, Araraquara - São Paulo, 14807-150, Brasil",
+      "schedule": [
+        "12:35"
+      ]
+    },
+    {
+      "stop_id": "0a4d000f-eee5-419e-ba59-56477c14798a",
+      "stop_name": "Avenida Padre José Anchieta 1007, Araraquara - São Paulo, 14807-000, Brasil",
+      "schedule": [
+        "12:36"
+      ]
+    },
+    {
+      "stop_id": "1bf1205b-9d73-4149-8328-65db864df629",
+      "stop_name": "Avenida Padre José Anchieta 1508, Araraquara - São Paulo, 14807-000, Brasil",
+      "schedule": [
+        "12:37"
+      ]
+    },
+    {
+      "stop_id": "35fc5b9f-a201-43eb-8705-98c167f29dbd",
+      "stop_name": "Avenida Padre José Anchieta Araraquara - São Paulo, 14807-000, Brasil",
+      "schedule": [
+        "12:38"
+      ]
+    },
+    {
+      "stop_id": "8acb0076-0212-4f34-8d69-77581f25c307",
+      "stop_name": "Rua Dos Ipês Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "12:45"
+      ]
+    }
+  ]
+}

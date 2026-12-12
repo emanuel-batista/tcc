@@ -1,0 +1,257 @@
+{
+  "route_id": "125",
+  "route_name": "BIAGIONI (Via UPA Central)",
+  "scraped_at": "2026-05-26T15:37:09.412Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "BIAGIONI / UPA",
+        "times": [
+          "05:00",
+          "05:47",
+          "06:57",
+          "08:02",
+          "09:07",
+          "12:22",
+          "13:27",
+          "15:38",
+          "16:42",
+          "17:47",
+          "18:56"
+        ]
+      },
+      {
+        "direction": "UPA / TERMINAL (AV S&Atilde;O PAULO)",
+        "times": [
+          "05:14",
+          "06:03",
+          "07:12",
+          "08:17",
+          "09:21",
+          "12:37",
+          "13:43",
+          "15:54",
+          "16:57",
+          "18:02",
+          "19:10"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV S&Atilde;O PAULO) / UPA",
+        "times": [
+          "05:25",
+          "06:22",
+          "07:29",
+          "08:34",
+          "11:49",
+          "12:54",
+          "15:05",
+          "16:10",
+          "17:14",
+          "18:27"
+        ]
+      },
+      {
+        "direction": "UPA / BIAGIONI",
+        "times": [
+          "05:36",
+          "06:41",
+          "07:47",
+          "08:52",
+          "12:07",
+          "13:12",
+          "15:23",
+          "16:28",
+          "17:32",
+          "18:41"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "BIAGIONI / UPA",
+        "times": [
+          "06:30",
+          "08:05",
+          "09:40",
+          "11:15",
+          "13:50",
+          "15:25",
+          "17:00",
+          "18:35"
+        ]
+      },
+      {
+        "direction": "UPA / TERMINAL (AV S&Atilde;O PAULO)",
+        "times": [
+          "06:44",
+          "08:19",
+          "09:54",
+          "11:29",
+          "14:04",
+          "15:39",
+          "17:14",
+          "18:49"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV S&Atilde;O PAULO) / UPA",
+        "times": [
+          "06:05",
+          "07:40",
+          "09:15",
+          "10:50",
+          "13:25",
+          "15:00",
+          "16:35",
+          "18:10"
+        ]
+      },
+      {
+        "direction": "UPA / BIAGIONI",
+        "times": [
+          "06:15",
+          "07:50",
+          "09:25",
+          "11:00",
+          "13:35",
+          "15:10",
+          "16:45",
+          "18:20"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "BIAGIONI / UPA",
+        "times": [
+          "06:30",
+          "08:05",
+          "09:40",
+          "11:15",
+          "13:50",
+          "15:25",
+          "17:00",
+          "18:35"
+        ]
+      },
+      {
+        "direction": "UPA / TERMINAL (AV S&Atilde;O PAULO)",
+        "times": [
+          "06:44",
+          "08:19",
+          "09:54",
+          "11:29",
+          "14:04",
+          "15:39",
+          "17:14",
+          "18:49"
+        ]
+      },
+      {
+        "direction": "TERMINAL (AV S&Atilde;O PAULO) / UPA",
+        "times": [
+          "06:05",
+          "07:40",
+          "09:15",
+          "10:50",
+          "13:25",
+          "15:00",
+          "16:35",
+          "18:10"
+        ]
+      },
+      {
+        "direction": "UPA / BIAGIONI",
+        "times": [
+          "06:15",
+          "07:50",
+          "09:25",
+          "11:00",
+          "13:35",
+          "15:10",
+          "16:45",
+          "18:20"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O LESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "BIAGIONI (VIA UPA) / TERMINAL ( AV S&Atilde;O PAULO)",
+      "streets": [
+        "Rua Jos&eacute; F. da Silva",
+        "&nbsp;Avenida Adelaide Ferraz de Carvalho",
+        "Rua Jos&eacute; A. de Souza C&oacute;es",
+        "Avenida Maria Luiza Baschix",
+        "Rua Sebasti&atilde;o Lemos da Cruz",
+        "Avenida Ant&ocirc;nio Baldassari",
+        "Rua Jo&atilde;o Silveira",
+        "Avenida Est de Ferro Araraquara",
+        "Avenida Ant&ocirc;nio Orlando",
+        "Avenida Armando Garlippe",
+        "Avenida Jo&atilde;o Martins Nogueira",
+        "Rua La&eacute;rcio de Araujo",
+        "Rua Fortunato Bressan",
+        "Avenida Alameda Paulista",
+        "Avenida Luiz Alberto",
+        "Rua Dr Emilio Ribas",
+        "Avenida Jos&eacute; Parisi",
+        "Avenida Maria Antonia C. de Oliveira (UPA)",
+        "Alameda Rogerio Pinto Ferraz",
+        "Avenida Bento de Abreu",
+        "Rua S&atilde;o Bento",
+        "Avenida Portugal",
+        "Avenida S&atilde;o Paulo (Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL (AV S&Atilde;O PAULO) / (VIA UPA) BIAGIONI",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Jos&eacute; Bonif&aacute;cio",
+        "Rua Carvalho Filho",
+        "Avenida La Salle",
+        "Alameda Rog&eacute;rio P. Ferraz",
+        "Rua Am&eacute;rico Brasiliense (UPA)",
+        "Avenida Maria Antonia C. de Oliveira",
+        "Alameda Paulista",
+        "Avenida Fortunato Bressan",
+        "Rua La&eacute;rcio Ara&uacute;jo",
+        "Avenida Jo&atilde;o Martins Nogueira",
+        "Rua Armando Garlipe",
+        "Rua Antonio Orlando",
+        "Avenida Estrada de Ferro Araraquara",
+        "Rua Sebasti&atilde;o Lemos da Cruz",
+        "Avenida Maria Luiza Baschix",
+        "Avenida Manoel Marques de Jesus",
+        "Rua Edgar Pinto Machado",
+        "Avenida Jos&eacute; Roberto Fabiano",
+        "Rua Jos&eacute; F. da Silva&nbsp;(Ponto final)."
+      ]
+    }
+  ]
+}

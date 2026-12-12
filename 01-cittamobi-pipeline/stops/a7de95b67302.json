@@ -1,0 +1,122 @@
+{
+  "line_id": "a7de95b67302",
+  "num_linha": "VP26",
+  "headsign": "TERMINAL / TAMOIO",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "338b3497-b4f3-41d9-8780-aa16d15d72fa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 2908, Araraquara - São Paulo, 14801-260, Brasil",
+      "schedule": [
+        "05:45",
+        "07:10",
+        "08:35",
+        "10:00",
+        "11:25",
+        "12:50",
+        "14:15",
+        "15:40",
+        "17:05",
+        "18:55",
+        "20:15",
+        "21:20",
+        "22:25"
+      ]
+    },
+    {
+      "stop_id": "e0397d56-d2ca-4987-bf8d-431450b2fc13",
+      "stop_name": "Rua Antônio Prado 144, Araraquara - São Paulo, 14801-270, Brasil",
+      "schedule": [
+        "05:46",
+        "07:11",
+        "08:36",
+        "10:01",
+        "11:26",
+        "12:51",
+        "14:16",
+        "15:41",
+        "17:06",
+        "18:56",
+        "20:16",
+        "21:21",
+        "22:26"
+      ]
+    },
+    {
+      "stop_id": "873742c5-2e9b-4642-a49f-6a80de449bb9",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 331, Araraquara - São Paulo, 14800-370, Brasil",
+      "schedule": [
+        "05:50",
+        "07:15",
+        "08:40",
+        "10:05",
+        "11:30",
+        "12:55",
+        "14:20",
+        "15:45",
+        "17:10",
+        "19:00",
+        "20:20",
+        "21:25",
+        "22:30"
+      ]
+    },
+    {
+      "stop_id": "870cab32-5bd7-41f4-b696-4f5c7048d6ac",
+      "stop_name": "Avenida Júlio Ursolino Pedroso Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "05:51",
+        "07:16",
+        "08:41",
+        "10:06",
+        "11:31",
+        "12:56",
+        "14:21",
+        "15:46",
+        "17:11",
+        "19:01",
+        "20:21",
+        "21:26",
+        "22:31"
+      ]
+    },
+    {
+      "stop_id": "126e5bd1-1a8f-400d-a2dc-973427d7dbaa",
+      "stop_name": "Avenida Maria Antônia Camargo De Oliveira 150, Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "05:52",
+        "07:17",
+        "08:42",
+        "10:07",
+        "11:32",
+        "12:57",
+        "14:22",
+        "15:47",
+        "17:12",
+        "19:02",
+        "20:22",
+        "21:27",
+        "22:32"
+      ]
+    },
+    {
+      "stop_id": "a409aab1-96e9-4231-b375-96e6a825b05d",
+      "stop_name": "Avenida Otto Ernani Muller Araraquara - São Paulo, 14800, Brasil",
+      "schedule": [
+        "05:54",
+        "07:19",
+        "08:44",
+        "10:09",
+        "11:34",
+        "12:59",
+        "14:24",
+        "15:49",
+        "17:14",
+        "19:04",
+        "20:24",
+        "21:29",
+        "22:34"
+      ]
+    }
+  ]
+}

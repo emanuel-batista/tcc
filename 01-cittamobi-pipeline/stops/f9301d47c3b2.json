@@ -1,0 +1,153 @@
+{
+  "line_id": "f9301d47c3b2",
+  "num_linha": "VC11",
+  "headsign": "TERMINAL / DISTRITO INDUSTRIAL",
+  "operador": "Paraty Mobilidade - Sp   Araraquara",
+  "stops": [
+    {
+      "stop_id": "54ad274c-ad47-4308-81a9-1ded102fff20",
+      "stop_name": "Avenida São Paulo 66, Araraquara - São Paulo, 14801-060, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "233a6a21-b796-4de6-ac8d-f95a20012350",
+      "stop_name": "Rua Nove De Julho 443, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "85398583-44fd-46c3-b5ea-0e086df62636",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "380d83ad-4b9f-4787-a35d-70f89550109b",
+      "stop_name": "Rua Nove De Julho 841, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "950cc2ec-65eb-4228-b065-c9a851fe1c15",
+      "stop_name": "Rua Nove De Julho Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "24806c82-0b29-4233-b6c2-f44acec3da81",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "dd6c469b-e973-47f8-8a55-bc91df7e0414",
+      "stop_name": "Rua Nove De Julho 1597, Araraquara - São Paulo, 14801, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c37b4ddc-61f4-4fd7-a4dc-d4e0b596fa40",
+      "stop_name": "Rua Nove De Julho 1794, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "ad43444c-9592-4612-bdc8-a97efc5b49af",
+      "stop_name": "Rua Nove De Julho 2139, Araraquara - São Paulo, 14801-295, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c0096ae2-c91d-4a36-ad10-7bc4f8190d66",
+      "stop_name": "Avenida Bento De Abreu 472, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "9a03812c-067a-45b0-9675-e410ddb64152",
+      "stop_name": "Avenida Bento De Abreu 638, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "48d38932-e0f7-4984-86a3-d0408298d18f",
+      "stop_name": "Avenida Bento De Abreu 958, Araraquara - São Paulo, 14802-396, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "a5af540c-561d-4aa2-855e-a87e554a8537",
+      "stop_name": "Avenida Bento De Abreu 1055, Araraquara - São Paulo, 14802, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "71df9280-a7ae-4f81-b2c9-4409285bb098",
+      "stop_name": "Rua Napoleão Selmi-Dei 123, Araraquara - São Paulo, 14802-630, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4e999382-96b1-495a-9b5b-f4288b08cea6",
+      "stop_name": "Avenida Queiroz Filho 482, Araraquara - São Paulo, 14806-010, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "9c493e99-1024-43bb-a5fe-bb3474ab1a49",
+      "stop_name": "Avenida Queiroz Filho 347, Araraquara - São Paulo, 14806-010, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "5f324dd6-8cf3-43d1-b761-1c26ba88875d",
+      "stop_name": "Avenida Queiroz Filho 133, Araraquara - São Paulo, 14806, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "c10ac13f-ec71-41ab-9704-04f46ba85114",
+      "stop_name": "Avenida Manoel De Abreu Araraquara - São Paulo, 14806-500, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "526754d4-776e-44ee-a174-2944559b6d20",
+      "stop_name": "Avenida Manoel De Abreu Araraquara - São Paulo, 14806-500, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "506c6eb8-8fd7-43f2-838a-339a733e0829",
+      "stop_name": "Avenida Manoel De Abreu 1719, Araraquara - São Paulo, 14806-500, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "3b123a01-0e55-4694-843e-c4b3085f555c",
+      "stop_name": "Avenida Manoel De Abreu Araraquara - São Paulo, 14806-500, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d057223e-6dcf-4709-af90-e284a41c6554",
+      "stop_name": "Avenida Manoel De Abreu Araraquara - São Paulo, 14806-500, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d4375123-c4a5-4b51-a328-c6bd66fb0780",
+      "stop_name": "Avenida Marginal Bento Ferreira Luiz 814, Araraquara - São Paulo, 14806-590, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "d595977a-eb89-4ed3-b32f-406129787a9c",
+      "stop_name": "Avenida Manoel De Abreu Araraquara - São Paulo, 14806-500, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "276e9216-9a35-4633-a992-27d523df9308",
+      "stop_name": "Avenida Manoel De Abreu Araraquara - São Paulo, 14806-500, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "4dd4477d-8318-470e-962a-21d725ecb236",
+      "stop_name": "Avenida Manoel De Abreu Araraquara - São Paulo, 14806-500, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "e2a69d04-4617-4d04-b41e-12d1df161531",
+      "stop_name": "Avenida Brandina Saavedra Campani Araraquara - São Paulo, 14806, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "feae2fce-a17c-4212-94a2-a69e6c76412f",
+      "stop_name": "Avenida Hermínio Cristóvão 715, Américo Brasiliense - São Paulo, 14820-000, Brasil",
+      "schedule": []
+    },
+    {
+      "stop_id": "dbd3c07b-6812-4bb6-938e-10895b54d7e3",
+      "stop_name": "Avenida Sumaré 736, Américo Brasiliense - São Paulo, 14820-000, Brasil",
+      "schedule": []
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "route_id": "160",
+  "route_name": "VALE DO SOL (Via Damha)",
+  "scraped_at": "2026-05-26T15:38:12.661Z",
+  "schedules": {
+    "UNKNOWN": [
+      {
+        "direction": "VALE DO SOL / TERMINAL",
+        "times": [
+          "05:05",
+          "06:18",
+          "07:18",
+          "08:18",
+          "09:18",
+          "10:18",
+          "11:18",
+          "12:18",
+          "13:18",
+          "14:18",
+          "15:18",
+          "16:18",
+          "17:18",
+          "18:18",
+          "19:28",
+          "20:38",
+          "21:48",
+          "22:58"
+        ]
+      },
+      {
+        "direction": "",
+        "times": [
+          "05:25",
+          "06:48",
+          "07:48",
+          "08:48",
+          "09:48",
+          "10:48",
+          "11:48",
+          "12:48",
+          "13:48",
+          "14:48",
+          "15:48",
+          "16:48",
+          "17:48",
+          "18:48",
+          "20:08",
+          "21:18",
+          "22:28"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O OESTE",
+        "times": [
+          "00:00",
+          "01:00",
+          "03:30"
+        ]
+      },
+      {
+        "direction": "VALE DO SOL / TERMINAL",
+        "times": [
+          "05:05",
+          "06:20",
+          "07:15",
+          "08:10",
+          "09:05",
+          "10:00",
+          "11:00",
+          "12:00",
+          "13:00",
+          "14:00",
+          "15:00",
+          "16:00",
+          "17:10",
+          "18:30",
+          "19:30",
+          "21:00",
+          "05:25",
+          "06:45",
+          "07:45",
+          "08:35",
+          "09:30",
+          "10:30",
+          "11:30",
+          "12:30",
+          "13:30",
+          "14:30",
+          "15:30",
+          "16:30",
+          "17:40",
+          "18:50",
+          "20:00",
+          "21:30"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O OESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ],
+    "SUNDAY": [
+      {
+        "direction": "VALE DO SOL/TERMINAL",
+        "times": [
+          "05:50",
+          "07:20",
+          "08:20",
+          "09:20",
+          "10:20",
+          "11:20",
+          "12:50",
+          "13:50",
+          "14:50",
+          "15:35",
+          "16:20",
+          "17:50",
+          "19:20",
+          "20:55",
+          "22:25"
+        ]
+      },
+      {
+        "direction": "TERMINAL&nbsp;/ VALE DO SOL",
+        "times": [
+          "05:30",
+          "06:55",
+          "08:25",
+          "09:25",
+          "10:25",
+          "12:25",
+          "13:10",
+          "13:55",
+          "14:55",
+          "15:55",
+          "17:25",
+          "18:55",
+          "20:25",
+          "22:00"
+        ]
+      },
+      {
+        "direction": "REGI&Atilde;O&nbsp;ATENDIDA PELO CORUJ&Atilde;O OESTE",
+        "times": [
+          "23:00",
+          "00:00",
+          "03:30"
+        ]
+      }
+    ]
+  },
+  "itineraries": [
+    {
+      "direction": "VALE DO SOL / TERMINAL",
+      "streets": [
+        "Avenida Moacyr Camargo Barbosa",
+        "Rua Rui Chiossi",
+        "Avenida Jos&eacute; Barbanti Netto",
+        "Avenida Doutor Francisco Oswaldo Castelucci",
+        "Rua Dr. Mario Opice",
+        "Avenida Antonio Alves Araujo",
+        "Rua Gisei Yamada",
+        "Rua Comendador Pedro Morganti",
+        "Avenida Jo&atilde;o Pires de Camargo",
+        "Rua Expedicion&aacute;rios do Brasil",
+        "Avenida Padre Francisco Salles Colturato",
+        "Rua S&atilde;o Bento",
+        "Avenida Portugal (Terminal)."
+      ]
+    },
+    {
+      "direction": "TERMINAL / VALE DO SOL",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Padre Francisco Sales Culturato",
+        "Rua Di&oacute;genes Muniz Barreto",
+        "Avenida Prof. Eug&ecirc;nio Malaman",
+        "Rua Gisei Yamada",
+        "Avenida Antonio Alves Araujo",
+        "Avenida Jos&eacute; Palamone Lepre",
+        "Avenida Professor Gustavo Fleury Chamillot",
+        "Rua Ettore Berti",
+        "Avenida Deputado Federal M&aacute;rio Eug&ecirc;nio",
+        "Avenida Augusto Bernardi",
+        "Rua Juvenal Guimar&atilde;es",
+        "Rua Lino Morganti",
+        "Avenida Eng&ordm;. Prudente Fernandes Monteiro",
+        "Avenida Moacyr Camargo Barbosa (Ponto final)."
+      ]
+    },
+    {
+      "direction": "ITINER&Aacute;RIO QUANDO ATENDE AO RESIDENCIAL DAMHA",
+      "streets": [
+        "Avenida S&atilde;o Paulo",
+        "Rua 9 de Julho",
+        "Avenida Padre Francisco S. Culturato",
+        "Rua Di&oacute;genes Muniz Barreto",
+        "Avenida Prof. Eug&ecirc;nio Malaman",
+        "Rua Armando Sales de Oliveira",
+        "Rua Bento Ramalho Machado",
+        "Avenida Jos&eacute; Palamone Lepre",
+        "Rua Ettore Berti",
+        "Avenida Deputado Federal M&aacute;rio Eug&ecirc;nio",
+        "Retorno Vilage Dahma 1",
+        "Avenida Deputado Federal M&aacute;rio Eug&ecirc;nio",
+        "Avenida Augusto Bernardi",
+        "Rua Juvenal Guimar&atilde;es",
+        "Rua Lino Morganti",
+        "Avenida Eng&ordm;. Prudente Fernandes Monteiro",
+        "Avenida Moacyr Camargo Barbosa",
+        "Rua Rui Chiossi",
+        "Avenida Jos&eacute; Barbante Neto",
+        "Avenida Francisco O. Castellucci (Ponto Final)."
+      ]
+    }
+  ]
+}
